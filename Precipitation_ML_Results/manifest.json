@@ -1,0 +1,47 @@
+{
+  "scales": [
+    "daily",
+    "weekly",
+    "monthly",
+    "season_year"
+  ],
+  "cohorts": {
+    "A": "A_original_all_available",
+    "B": "B_matched_station_years",
+    "C": "C_balanced_7stations_7years"
+  },
+  "algorithms": [
+    "Linear Regression",
+    "Ridge",
+    "Lasso",
+    "Elastic Net",
+    "Random Forest",
+    "Gradient Boosting",
+    "XGBoost",
+    "Extra Trees"
+  ],
+  "feature_sets": {
+    "Baseline": [
+      "manured_pct",
+      "cropped_pct",
+      "som_mean"
+    ],
+    "Precipitation": [
+      "manured_pct",
+      "cropped_pct",
+      "som_mean",
+      "annual_precip_in"
+    ],
+    "Interaction": [
+      "manured_pct",
+      "cropped_pct",
+      "som_mean",
+      "annual_precip_in",
+      "manure_x_precip"
+    ]
+  },
+  "annual_rainfall_retrospective": true,
+  "include_discharge": false,
+  "quick_test": false,
+  "seed": 42
+}
