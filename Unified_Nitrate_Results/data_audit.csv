@@ -1,0 +1,13 @@
+cohort,scale,source_rows,modeled_rows,excluded_rows,stations,station_years,networks,reference_rows
+A,daily,29403,29403,0,14,118,6,3782
+B,daily,23967,23967,0,13,91,6,3782
+C,daily,13005,13005,0,7,49,4,3782
+A,weekly,4408,4408,0,14,118,6,2742
+B,weekly,3560,3560,0,13,91,6,2742
+C,weekly,1922,1922,0,7,49,4,2742
+A,monthly,1037,1037,0,14,118,6,1035
+B,monthly,817,817,0,13,91,6,1035
+C,monthly,440,440,0,7,49,4,1035
+A,season_year,118,118,0,14,118,6,118
+B,season_year,91,91,0,13,91,6,118
+C,season_year,49,49,0,7,49,4,118

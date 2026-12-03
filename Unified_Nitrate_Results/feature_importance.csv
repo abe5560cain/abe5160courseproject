@@ -1,0 +1,2641 @@
+cohort,scale,validation,feature_set,model,fold,feature,importance
+A,daily,Spatial,Cropped area,Ridge Regression,0,som_mean,0.02758045674337506
+A,daily,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,-0.032088966306110876
+A,daily,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.14984954680536275
+A,daily,Spatial,Cropped area,Random Forest,0,som_mean,0.0
+A,daily,Spatial,Cropped area,Random Forest,0,annual_precip_in,0.01125264457173314
+A,daily,Spatial,Cropped area,Random Forest,0,cropped_pct,0.28682848481014656
+A,daily,Spatial,Cropped area,XGBoost,0,som_mean,-0.027884293260595605
+A,daily,Spatial,Cropped area,XGBoost,0,annual_precip_in,-0.010159170537233623
+A,daily,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+A,daily,Spatial,Manured area,Ridge Regression,0,som_mean,0.0022240544258241477
+A,daily,Spatial,Manured area,Ridge Regression,0,annual_precip_in,-0.06545690005737903
+A,daily,Spatial,Manured area,Ridge Regression,0,manured_pct,0.12997978563403878
+A,daily,Spatial,Manured area,Random Forest,0,som_mean,0.0
+A,daily,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.18937961711179474
+A,daily,Spatial,Manured area,Random Forest,0,manured_pct,-0.08619422193725201
+A,daily,Spatial,Manured area,XGBoost,0,som_mean,-0.1702169154852958
+A,daily,Spatial,Manured area,XGBoost,0,annual_precip_in,-0.12815080945823767
+A,daily,Spatial,Manured area,XGBoost,0,manured_pct,0.0014635597165148322
+A,daily,Spatial,Both,Ridge Regression,0,som_mean,-0.002374702549398903
+A,daily,Spatial,Both,Ridge Regression,0,annual_precip_in,-0.08535794164163768
+A,daily,Spatial,Both,Ridge Regression,0,cropped_pct,0.12799649449870895
+A,daily,Spatial,Both,Ridge Regression,0,manured_pct,0.16621490804665262
+A,daily,Spatial,Both,Random Forest,0,som_mean,0.0
+A,daily,Spatial,Both,Random Forest,0,annual_precip_in,-0.0567660068618947
+A,daily,Spatial,Both,Random Forest,0,cropped_pct,0.17826008018063488
+A,daily,Spatial,Both,Random Forest,0,manured_pct,-0.01704111663309993
+A,daily,Spatial,Both,XGBoost,0,som_mean,-0.08037676925902826
+A,daily,Spatial,Both,XGBoost,0,annual_precip_in,-0.09671671714598862
+A,daily,Spatial,Both,XGBoost,0,cropped_pct,0.0
+A,daily,Spatial,Both,XGBoost,0,manured_pct,0.004674139552646395
+A,daily,Spatial,Cropped area,Ridge Regression,1,som_mean,0.019587552204023712
+A,daily,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,0.009164069678221587
+A,daily,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.00019220713738092124
+A,daily,Spatial,Cropped area,Random Forest,1,som_mean,0.0271143523846152
+A,daily,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.20021337826105748
+A,daily,Spatial,Cropped area,Random Forest,1,cropped_pct,0.0
+A,daily,Spatial,Cropped area,XGBoost,1,som_mean,0.016662285868251026
+A,daily,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.14261542452824352
+A,daily,Spatial,Cropped area,XGBoost,1,cropped_pct,0.0014563097521302915
+A,daily,Spatial,Manured area,Ridge Regression,1,som_mean,-0.004462178130967646
+A,daily,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.030489701461527297
+A,daily,Spatial,Manured area,Ridge Regression,1,manured_pct,-0.02998578878891071
+A,daily,Spatial,Manured area,Random Forest,1,som_mean,-0.02779869640625347
+A,daily,Spatial,Manured area,Random Forest,1,annual_precip_in,0.032235353135903345
+A,daily,Spatial,Manured area,Random Forest,1,manured_pct,-0.11018109437930763
+A,daily,Spatial,Manured area,XGBoost,1,som_mean,-0.012447545711918787
+A,daily,Spatial,Manured area,XGBoost,1,annual_precip_in,0.10058040349226231
+A,daily,Spatial,Manured area,XGBoost,1,manured_pct,0.03495247200566413
+A,daily,Spatial,Both,Ridge Regression,1,som_mean,-0.028825014367412916
+A,daily,Spatial,Both,Ridge Regression,1,annual_precip_in,0.04276590032520181
+A,daily,Spatial,Both,Ridge Regression,1,cropped_pct,0.048271937287919155
+A,daily,Spatial,Both,Ridge Regression,1,manured_pct,-0.0038029542490947144
+A,daily,Spatial,Both,Random Forest,1,som_mean,0.0037114527531388517
+A,daily,Spatial,Both,Random Forest,1,annual_precip_in,0.22722788969091626
+A,daily,Spatial,Both,Random Forest,1,cropped_pct,1.683068897880465e-05
+A,daily,Spatial,Both,Random Forest,1,manured_pct,0.0023304262178691637
+A,daily,Spatial,Both,XGBoost,1,som_mean,-0.00923060203486529
+A,daily,Spatial,Both,XGBoost,1,annual_precip_in,0.1017333844786698
+A,daily,Spatial,Both,XGBoost,1,cropped_pct,0.010721024226979884
+A,daily,Spatial,Both,XGBoost,1,manured_pct,0.037422903723480484
+A,daily,Spatial,Cropped area,Ridge Regression,2,som_mean,0.06296726770369136
+A,daily,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.20109425209600693
+A,daily,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.07200742020314325
+A,daily,Spatial,Cropped area,Random Forest,2,som_mean,-8.881784197001252e-16
+A,daily,Spatial,Cropped area,Random Forest,2,annual_precip_in,1.0344202610274535
+A,daily,Spatial,Cropped area,Random Forest,2,cropped_pct,-0.016297781805153438
+A,daily,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+A,daily,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.5403278493839876
+A,daily,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+A,daily,Spatial,Manured area,Ridge Regression,2,som_mean,0.03528880490174865
+A,daily,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.1831398529601822
+A,daily,Spatial,Manured area,Ridge Regression,2,manured_pct,0.24997117266889646
+A,daily,Spatial,Manured area,Random Forest,2,som_mean,0.0
+A,daily,Spatial,Manured area,Random Forest,2,annual_precip_in,1.4209282634580909
+A,daily,Spatial,Manured area,Random Forest,2,manured_pct,0.16487756175310464
+A,daily,Spatial,Manured area,XGBoost,2,som_mean,0.0
+A,daily,Spatial,Manured area,XGBoost,2,annual_precip_in,1.0312638755521861
+A,daily,Spatial,Manured area,XGBoost,2,manured_pct,0.15874623260087248
+A,daily,Spatial,Both,Ridge Regression,2,som_mean,0.004292585219504523
+A,daily,Spatial,Both,Ridge Regression,2,annual_precip_in,0.1985293230081031
+A,daily,Spatial,Both,Ridge Regression,2,cropped_pct,0.06999095602478637
+A,daily,Spatial,Both,Ridge Regression,2,manured_pct,0.2864276274319824
+A,daily,Spatial,Both,Random Forest,2,som_mean,0.0
+A,daily,Spatial,Both,Random Forest,2,annual_precip_in,1.387181242893779
+A,daily,Spatial,Both,Random Forest,2,cropped_pct,0.0004397915978849494
+A,daily,Spatial,Both,Random Forest,2,manured_pct,0.15953057374534355
+A,daily,Spatial,Both,XGBoost,2,som_mean,0.0
+A,daily,Spatial,Both,XGBoost,2,annual_precip_in,1.0063634852873211
+A,daily,Spatial,Both,XGBoost,2,cropped_pct,0.0
+A,daily,Spatial,Both,XGBoost,2,manured_pct,0.11318285083501915
+A,daily,Spatial,Cropped area,Ridge Regression,3,som_mean,0.029884076623815908
+A,daily,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.1981764356257257
+A,daily,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.07577943477951547
+A,daily,Spatial,Cropped area,Random Forest,3,som_mean,-0.020839379214744696
+A,daily,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.5491045094716743
+A,daily,Spatial,Cropped area,Random Forest,3,cropped_pct,0.027997002695247037
+A,daily,Spatial,Cropped area,XGBoost,3,som_mean,-0.0005036993909904494
+A,daily,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.40651302442697707
+A,daily,Spatial,Cropped area,XGBoost,3,cropped_pct,0.020858205460743868
+A,daily,Spatial,Manured area,Ridge Regression,3,som_mean,-0.011124658646326058
+A,daily,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.13714626545382336
+A,daily,Spatial,Manured area,Ridge Regression,3,manured_pct,0.07337731252288204
+A,daily,Spatial,Manured area,Random Forest,3,som_mean,-0.05968926805681418
+A,daily,Spatial,Manured area,Random Forest,3,annual_precip_in,0.506940156857644
+A,daily,Spatial,Manured area,Random Forest,3,manured_pct,-0.02449911419001734
+A,daily,Spatial,Manured area,XGBoost,3,som_mean,-0.02039882030131294
+A,daily,Spatial,Manured area,XGBoost,3,annual_precip_in,0.3852366656903132
+A,daily,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+A,daily,Spatial,Both,Ridge Regression,3,som_mean,-0.04015970784291101
+A,daily,Spatial,Both,Ridge Regression,3,annual_precip_in,0.17060556331197851
+A,daily,Spatial,Both,Ridge Regression,3,cropped_pct,0.09692952860797632
+A,daily,Spatial,Both,Ridge Regression,3,manured_pct,0.07439651175916333
+A,daily,Spatial,Both,Random Forest,3,som_mean,-0.047303279809930654
+A,daily,Spatial,Both,Random Forest,3,annual_precip_in,0.6093902566392969
+A,daily,Spatial,Both,Random Forest,3,cropped_pct,0.008555708835784456
+A,daily,Spatial,Both,Random Forest,3,manured_pct,-0.007921499256543433
+A,daily,Spatial,Both,XGBoost,3,som_mean,-0.004732585432827434
+A,daily,Spatial,Both,XGBoost,3,annual_precip_in,0.4369118165499371
+A,daily,Spatial,Both,XGBoost,3,cropped_pct,-0.01754965715887913
+A,daily,Spatial,Both,XGBoost,3,manured_pct,0.0
+A,daily,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+A,daily,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.19008285335691952
+A,daily,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+A,daily,Spatial,Cropped area,Random Forest,4,som_mean,0.0
+A,daily,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.8984391043468599
+A,daily,Spatial,Cropped area,Random Forest,4,cropped_pct,0.0
+A,daily,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+A,daily,Spatial,Cropped area,XGBoost,4,annual_precip_in,0.2866783220063091
+A,daily,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+A,daily,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+A,daily,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.3765695069357739
+A,daily,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+A,daily,Spatial,Manured area,Random Forest,4,som_mean,1.4802973661668753e-16
+A,daily,Spatial,Manured area,Random Forest,4,annual_precip_in,1.0312424910345153
+A,daily,Spatial,Manured area,Random Forest,4,manured_pct,1.4802973661668753e-16
+A,daily,Spatial,Manured area,XGBoost,4,som_mean,0.0
+A,daily,Spatial,Manured area,XGBoost,4,annual_precip_in,0.5828344004458769
+A,daily,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+A,daily,Spatial,Both,Ridge Regression,4,som_mean,0.0
+A,daily,Spatial,Both,Ridge Regression,4,annual_precip_in,0.016051881837632287
+A,daily,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+A,daily,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+A,daily,Spatial,Both,Random Forest,4,som_mean,0.0
+A,daily,Spatial,Both,Random Forest,4,annual_precip_in,1.0257278221575674
+A,daily,Spatial,Both,Random Forest,4,cropped_pct,0.0
+A,daily,Spatial,Both,Random Forest,4,manured_pct,0.0
+A,daily,Spatial,Both,XGBoost,4,som_mean,0.0
+A,daily,Spatial,Both,XGBoost,4,annual_precip_in,0.7098494356097228
+A,daily,Spatial,Both,XGBoost,4,cropped_pct,0.0
+A,daily,Spatial,Both,XGBoost,4,manured_pct,0.0
+A,daily,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+A,daily,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,-0.05131921820689748
+A,daily,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+A,daily,Spatial,Cropped area,Random Forest,5,som_mean,1.4802973661668753e-16
+A,daily,Spatial,Cropped area,Random Forest,5,annual_precip_in,0.16570597996561073
+A,daily,Spatial,Cropped area,Random Forest,5,cropped_pct,2.9605947323337506e-16
+A,daily,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+A,daily,Spatial,Cropped area,XGBoost,5,annual_precip_in,0.14491813180359184
+A,daily,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+A,daily,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+A,daily,Spatial,Manured area,Ridge Regression,5,annual_precip_in,-0.05958234372875415
+A,daily,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+A,daily,Spatial,Manured area,Random Forest,5,som_mean,0.0
+A,daily,Spatial,Manured area,Random Forest,5,annual_precip_in,0.11161563552897051
+A,daily,Spatial,Manured area,Random Forest,5,manured_pct,0.0
+A,daily,Spatial,Manured area,XGBoost,5,som_mean,0.0
+A,daily,Spatial,Manured area,XGBoost,5,annual_precip_in,0.17959444614174158
+A,daily,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+A,daily,Spatial,Both,Ridge Regression,5,som_mean,0.0
+A,daily,Spatial,Both,Ridge Regression,5,annual_precip_in,0.038379435673531415
+A,daily,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+A,daily,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+A,daily,Spatial,Both,Random Forest,5,som_mean,0.0
+A,daily,Spatial,Both,Random Forest,5,annual_precip_in,0.16736389379356073
+A,daily,Spatial,Both,Random Forest,5,cropped_pct,0.0
+A,daily,Spatial,Both,Random Forest,5,manured_pct,0.0
+A,daily,Spatial,Both,XGBoost,5,som_mean,0.0
+A,daily,Spatial,Both,XGBoost,5,annual_precip_in,0.1646494870555514
+A,daily,Spatial,Both,XGBoost,5,cropped_pct,0.0
+A,daily,Spatial,Both,XGBoost,5,manured_pct,0.0
+A,daily,Temporal,Cropped area,Ridge Regression,0,som_mean,0.05743403218836759
+A,daily,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.016478428260518818
+A,daily,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.08020952926159097
+A,daily,Temporal,Cropped area,Random Forest,0,som_mean,0.09188566839963119
+A,daily,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.34637313883425264
+A,daily,Temporal,Cropped area,Random Forest,0,cropped_pct,0.1895294159424997
+A,daily,Temporal,Cropped area,XGBoost,0,som_mean,0.24812689738967078
+A,daily,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.3105459830454178
+A,daily,Temporal,Cropped area,XGBoost,0,cropped_pct,0.09027669418240425
+A,daily,Temporal,Manured area,Ridge Regression,0,som_mean,0.006893831530063288
+A,daily,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.003978322611236725
+A,daily,Temporal,Manured area,Ridge Regression,0,manured_pct,0.1405157499407951
+A,daily,Temporal,Manured area,Random Forest,0,som_mean,-0.05432224419217668
+A,daily,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.2656643253872826
+A,daily,Temporal,Manured area,Random Forest,0,manured_pct,0.48389135203401096
+A,daily,Temporal,Manured area,XGBoost,0,som_mean,0.04341670353887631
+A,daily,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.25497481814523076
+A,daily,Temporal,Manured area,XGBoost,0,manured_pct,0.28249107152778014
+A,daily,Temporal,Both,Ridge Regression,0,som_mean,-0.012579681346620575
+A,daily,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.005061596012221929
+A,daily,Temporal,Both,Ridge Regression,0,cropped_pct,0.0990138904641474
+A,daily,Temporal,Both,Ridge Regression,0,manured_pct,0.1733091886410086
+A,daily,Temporal,Both,Random Forest,0,som_mean,-0.015120729579310321
+A,daily,Temporal,Both,Random Forest,0,annual_precip_in,-0.2543358024808491
+A,daily,Temporal,Both,Random Forest,0,cropped_pct,0.010401500933311306
+A,daily,Temporal,Both,Random Forest,0,manured_pct,0.44719604508500765
+A,daily,Temporal,Both,XGBoost,0,som_mean,0.0025452885750188634
+A,daily,Temporal,Both,XGBoost,0,annual_precip_in,-0.2768995045414397
+A,daily,Temporal,Both,XGBoost,0,cropped_pct,0.029091300660473607
+A,daily,Temporal,Both,XGBoost,0,manured_pct,0.3864550858813791
+A,daily,Temporal,Cropped area,Ridge Regression,1,som_mean,0.12915648288900158
+A,daily,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.02927104457773429
+A,daily,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.09933631489317829
+A,daily,Temporal,Cropped area,Random Forest,1,som_mean,0.7972993259703337
+A,daily,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.1706776045124577
+A,daily,Temporal,Cropped area,Random Forest,1,cropped_pct,0.08957845000155314
+A,daily,Temporal,Cropped area,XGBoost,1,som_mean,0.454404027587632
+A,daily,Temporal,Cropped area,XGBoost,1,annual_precip_in,0.2060761808124488
+A,daily,Temporal,Cropped area,XGBoost,1,cropped_pct,0.0007966102579273956
+A,daily,Temporal,Manured area,Ridge Regression,1,som_mean,0.018024545662990683
+A,daily,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.0326857653553582
+A,daily,Temporal,Manured area,Ridge Regression,1,manured_pct,0.33133534550075866
+A,daily,Temporal,Manured area,Random Forest,1,som_mean,0.06253213341411741
+A,daily,Temporal,Manured area,Random Forest,1,annual_precip_in,-0.03371647897483202
+A,daily,Temporal,Manured area,Random Forest,1,manured_pct,0.8187078473942137
+A,daily,Temporal,Manured area,XGBoost,1,som_mean,0.08454723536437525
+A,daily,Temporal,Manured area,XGBoost,1,annual_precip_in,0.09313002052602881
+A,daily,Temporal,Manured area,XGBoost,1,manured_pct,0.5075350661449224
+A,daily,Temporal,Both,Ridge Regression,1,som_mean,0.001242373545664292
+A,daily,Temporal,Both,Ridge Regression,1,annual_precip_in,0.03912102857425056
+A,daily,Temporal,Both,Ridge Regression,1,cropped_pct,0.19379421759208984
+A,daily,Temporal,Both,Ridge Regression,1,manured_pct,0.45126749221882934
+A,daily,Temporal,Both,Random Forest,1,som_mean,-0.002893160845570305
+A,daily,Temporal,Both,Random Forest,1,annual_precip_in,0.007129882473273212
+A,daily,Temporal,Both,Random Forest,1,cropped_pct,-0.0025757282993736177
+A,daily,Temporal,Both,Random Forest,1,manured_pct,0.9817078551859714
+A,daily,Temporal,Both,XGBoost,1,som_mean,0.03131820669318097
+A,daily,Temporal,Both,XGBoost,1,annual_precip_in,0.2011480030033773
+A,daily,Temporal,Both,XGBoost,1,cropped_pct,0.025755233389485415
+A,daily,Temporal,Both,XGBoost,1,manured_pct,0.603961035826088
+B,daily,Spatial,Cropped area,Ridge Regression,0,som_mean,-0.0033688200993401787
+B,daily,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.13931863677064715
+B,daily,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.0151884043205337
+B,daily,Spatial,Cropped area,Random Forest,0,som_mean,0.0
+B,daily,Spatial,Cropped area,Random Forest,0,annual_precip_in,-0.13260287879138546
+B,daily,Spatial,Cropped area,Random Forest,0,cropped_pct,0.024786055612232055
+B,daily,Spatial,Cropped area,XGBoost,0,som_mean,0.00032986839612325625
+B,daily,Spatial,Cropped area,XGBoost,0,annual_precip_in,-0.007332356149862533
+B,daily,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+B,daily,Spatial,Manured area,Ridge Regression,0,som_mean,-0.0028012701906480566
+B,daily,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.11497770999016736
+B,daily,Spatial,Manured area,Ridge Regression,0,manured_pct,-0.06346356481143722
+B,daily,Spatial,Manured area,Random Forest,0,som_mean,4.440892098500626e-16
+B,daily,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.14603732515899623
+B,daily,Spatial,Manured area,Random Forest,0,manured_pct,-0.019326724837679166
+B,daily,Spatial,Manured area,XGBoost,0,som_mean,-0.05779235701978047
+B,daily,Spatial,Manured area,XGBoost,0,annual_precip_in,-0.20063135939648888
+B,daily,Spatial,Manured area,XGBoost,0,manured_pct,0.0009455831845600985
+B,daily,Spatial,Both,Ridge Regression,0,som_mean,0.0015789104704433399
+B,daily,Spatial,Both,Ridge Regression,0,annual_precip_in,0.13215644909444876
+B,daily,Spatial,Both,Ridge Regression,0,cropped_pct,0.034586606272647646
+B,daily,Spatial,Both,Ridge Regression,0,manured_pct,-0.051135336179401435
+B,daily,Spatial,Both,Random Forest,0,som_mean,-4.440892098500626e-16
+B,daily,Spatial,Both,Random Forest,0,annual_precip_in,-0.15304611360730616
+B,daily,Spatial,Both,Random Forest,0,cropped_pct,0.04492000620773847
+B,daily,Spatial,Both,Random Forest,0,manured_pct,-0.004363282110251572
+B,daily,Spatial,Both,XGBoost,0,som_mean,-0.030156137148539337
+B,daily,Spatial,Both,XGBoost,0,annual_precip_in,-0.05971378684988412
+B,daily,Spatial,Both,XGBoost,0,cropped_pct,0.0
+B,daily,Spatial,Both,XGBoost,0,manured_pct,0.0
+B,daily,Spatial,Cropped area,Ridge Regression,1,som_mean,0.002359262317814063
+B,daily,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,0.15317642563820458
+B,daily,Spatial,Cropped area,Ridge Regression,1,cropped_pct,-0.0015843238414475398
+B,daily,Spatial,Cropped area,Random Forest,1,som_mean,0.05661233727274295
+B,daily,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.3548868156054878
+B,daily,Spatial,Cropped area,Random Forest,1,cropped_pct,-0.0104783425851848
+B,daily,Spatial,Cropped area,XGBoost,1,som_mean,-0.01636731561041449
+B,daily,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.34386615187704556
+B,daily,Spatial,Cropped area,XGBoost,1,cropped_pct,-0.01254612986159609
+B,daily,Spatial,Manured area,Ridge Regression,1,som_mean,-0.001250590434505335
+B,daily,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.1917127803174994
+B,daily,Spatial,Manured area,Ridge Regression,1,manured_pct,-0.03570539570250345
+B,daily,Spatial,Manured area,Random Forest,1,som_mean,0.061367421274678126
+B,daily,Spatial,Manured area,Random Forest,1,annual_precip_in,0.3919012444745351
+B,daily,Spatial,Manured area,Random Forest,1,manured_pct,-0.010099353268190262
+B,daily,Spatial,Manured area,XGBoost,1,som_mean,-0.047091288991670144
+B,daily,Spatial,Manured area,XGBoost,1,annual_precip_in,0.17079318164710866
+B,daily,Spatial,Manured area,XGBoost,1,manured_pct,-0.007880942990688311
+B,daily,Spatial,Both,Ridge Regression,1,som_mean,-0.0034441014316740257
+B,daily,Spatial,Both,Ridge Regression,1,annual_precip_in,0.19991666491149296
+B,daily,Spatial,Both,Ridge Regression,1,cropped_pct,0.032891874979208126
+B,daily,Spatial,Both,Ridge Regression,1,manured_pct,-0.012085135756338813
+B,daily,Spatial,Both,Random Forest,1,som_mean,0.03654949197635619
+B,daily,Spatial,Both,Random Forest,1,annual_precip_in,0.3772682094549092
+B,daily,Spatial,Both,Random Forest,1,cropped_pct,-0.00561656141969961
+B,daily,Spatial,Both,Random Forest,1,manured_pct,-0.004152424656477323
+B,daily,Spatial,Both,XGBoost,1,som_mean,-0.029928516748096417
+B,daily,Spatial,Both,XGBoost,1,annual_precip_in,0.19826832541315062
+B,daily,Spatial,Both,XGBoost,1,cropped_pct,-0.0027000401968907775
+B,daily,Spatial,Both,XGBoost,1,manured_pct,0.011191505112700728
+B,daily,Spatial,Cropped area,Ridge Regression,2,som_mean,0.04305286434481648
+B,daily,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.08573290593281602
+B,daily,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.030069538374116078
+B,daily,Spatial,Cropped area,Random Forest,2,som_mean,0.0
+B,daily,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.5946204106473164
+B,daily,Spatial,Cropped area,Random Forest,2,cropped_pct,-0.003062190713447007
+B,daily,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+B,daily,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.47002858141789555
+B,daily,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+B,daily,Spatial,Manured area,Ridge Regression,2,som_mean,0.018073826505292878
+B,daily,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.08995939744511494
+B,daily,Spatial,Manured area,Ridge Regression,2,manured_pct,0.1725462473851279
+B,daily,Spatial,Manured area,Random Forest,2,som_mean,2.9605947323337506e-16
+B,daily,Spatial,Manured area,Random Forest,2,annual_precip_in,0.7978376249979622
+B,daily,Spatial,Manured area,Random Forest,2,manured_pct,0.10805874569648684
+B,daily,Spatial,Manured area,XGBoost,2,som_mean,0.0
+B,daily,Spatial,Manured area,XGBoost,2,annual_precip_in,0.6099549280729816
+B,daily,Spatial,Manured area,XGBoost,2,manured_pct,0.05214989228688586
+B,daily,Spatial,Both,Ridge Regression,2,som_mean,0.0035400577946654486
+B,daily,Spatial,Both,Ridge Regression,2,annual_precip_in,0.08761097143488916
+B,daily,Spatial,Both,Ridge Regression,2,cropped_pct,0.03307323125142666
+B,daily,Spatial,Both,Ridge Regression,2,manured_pct,0.19346606273653308
+B,daily,Spatial,Both,Random Forest,2,som_mean,2.9605947323337506e-16
+B,daily,Spatial,Both,Random Forest,2,annual_precip_in,0.7564153791889789
+B,daily,Spatial,Both,Random Forest,2,cropped_pct,1.289978951109679e-05
+B,daily,Spatial,Both,Random Forest,2,manured_pct,0.10192261054161304
+B,daily,Spatial,Both,XGBoost,2,som_mean,0.0
+B,daily,Spatial,Both,XGBoost,2,annual_precip_in,0.5585123948214714
+B,daily,Spatial,Both,XGBoost,2,cropped_pct,0.0
+B,daily,Spatial,Both,XGBoost,2,manured_pct,0.03239898166560732
+B,daily,Spatial,Cropped area,Ridge Regression,3,som_mean,0.03219743157390598
+B,daily,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.22575711027389275
+B,daily,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.03798105323443135
+B,daily,Spatial,Cropped area,Random Forest,3,som_mean,-0.07722699505488843
+B,daily,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.5143049234116428
+B,daily,Spatial,Cropped area,Random Forest,3,cropped_pct,0.027532267252933895
+B,daily,Spatial,Cropped area,XGBoost,3,som_mean,-0.012879542613078332
+B,daily,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.4804429536162294
+B,daily,Spatial,Cropped area,XGBoost,3,cropped_pct,0.02654668691983142
+B,daily,Spatial,Manured area,Ridge Regression,3,som_mean,-0.0524163878817309
+B,daily,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.1710772965314741
+B,daily,Spatial,Manured area,Ridge Regression,3,manured_pct,0.08931961075632093
+B,daily,Spatial,Manured area,Random Forest,3,som_mean,-0.04142942392062091
+B,daily,Spatial,Manured area,Random Forest,3,annual_precip_in,0.5688775728487164
+B,daily,Spatial,Manured area,Random Forest,3,manured_pct,-0.00034376237976270946
+B,daily,Spatial,Manured area,XGBoost,3,som_mean,-0.028916745021216144
+B,daily,Spatial,Manured area,XGBoost,3,annual_precip_in,0.48818397608280756
+B,daily,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+B,daily,Spatial,Both,Ridge Regression,3,som_mean,-0.05787432626876828
+B,daily,Spatial,Both,Ridge Regression,3,annual_precip_in,0.18762793651900708
+B,daily,Spatial,Both,Ridge Regression,3,cropped_pct,0.05825883443997437
+B,daily,Spatial,Both,Ridge Regression,3,manured_pct,0.09051140081771436
+B,daily,Spatial,Both,Random Forest,3,som_mean,-0.03734991939984026
+B,daily,Spatial,Both,Random Forest,3,annual_precip_in,0.5793403394348773
+B,daily,Spatial,Both,Random Forest,3,cropped_pct,0.012148215931317097
+B,daily,Spatial,Both,Random Forest,3,manured_pct,0.0034311612485042886
+B,daily,Spatial,Both,XGBoost,3,som_mean,-0.00744178030225943
+B,daily,Spatial,Both,XGBoost,3,annual_precip_in,0.4936245175338647
+B,daily,Spatial,Both,XGBoost,3,cropped_pct,-0.014913193800164315
+B,daily,Spatial,Both,XGBoost,3,manured_pct,0.0
+B,daily,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+B,daily,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.539606980616956
+B,daily,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+B,daily,Spatial,Cropped area,Random Forest,4,som_mean,-2.9605947323337506e-16
+B,daily,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.9748539324278345
+B,daily,Spatial,Cropped area,Random Forest,4,cropped_pct,0.0
+B,daily,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+B,daily,Spatial,Cropped area,XGBoost,4,annual_precip_in,-0.03527427145900619
+B,daily,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+B,daily,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+B,daily,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.5211667064910311
+B,daily,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+B,daily,Spatial,Manured area,Random Forest,4,som_mean,4.440892098500626e-16
+B,daily,Spatial,Manured area,Random Forest,4,annual_precip_in,1.4519089868819661
+B,daily,Spatial,Manured area,Random Forest,4,manured_pct,0.0
+B,daily,Spatial,Manured area,XGBoost,4,som_mean,0.0
+B,daily,Spatial,Manured area,XGBoost,4,annual_precip_in,0.8916618398868689
+B,daily,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+B,daily,Spatial,Both,Ridge Regression,4,som_mean,0.0
+B,daily,Spatial,Both,Ridge Regression,4,annual_precip_in,0.05688205726542991
+B,daily,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+B,daily,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+B,daily,Spatial,Both,Random Forest,4,som_mean,1.4802973661668753e-16
+B,daily,Spatial,Both,Random Forest,4,annual_precip_in,1.3899038587921142
+B,daily,Spatial,Both,Random Forest,4,cropped_pct,2.9605947323337506e-16
+B,daily,Spatial,Both,Random Forest,4,manured_pct,2.9605947323337506e-16
+B,daily,Spatial,Both,XGBoost,4,som_mean,0.0
+B,daily,Spatial,Both,XGBoost,4,annual_precip_in,0.928588850701761
+B,daily,Spatial,Both,XGBoost,4,cropped_pct,0.0
+B,daily,Spatial,Both,XGBoost,4,manured_pct,0.0
+B,daily,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+B,daily,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,-0.1067881841892692
+B,daily,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+B,daily,Spatial,Cropped area,Random Forest,5,som_mean,0.0
+B,daily,Spatial,Cropped area,Random Forest,5,annual_precip_in,-0.08393153502414459
+B,daily,Spatial,Cropped area,Random Forest,5,cropped_pct,0.0
+B,daily,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+B,daily,Spatial,Cropped area,XGBoost,5,annual_precip_in,0.017805539892459993
+B,daily,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+B,daily,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+B,daily,Spatial,Manured area,Ridge Regression,5,annual_precip_in,-0.07201855945281348
+B,daily,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+B,daily,Spatial,Manured area,Random Forest,5,som_mean,-4.440892098500626e-16
+B,daily,Spatial,Manured area,Random Forest,5,annual_precip_in,-0.12434112075528765
+B,daily,Spatial,Manured area,Random Forest,5,manured_pct,-2.9605947323337506e-16
+B,daily,Spatial,Manured area,XGBoost,5,som_mean,0.0
+B,daily,Spatial,Manured area,XGBoost,5,annual_precip_in,0.01609191158279888
+B,daily,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+B,daily,Spatial,Both,Ridge Regression,5,som_mean,0.0
+B,daily,Spatial,Both,Ridge Regression,5,annual_precip_in,0.03311110877550568
+B,daily,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+B,daily,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+B,daily,Spatial,Both,Random Forest,5,som_mean,0.0
+B,daily,Spatial,Both,Random Forest,5,annual_precip_in,-0.126443164339242
+B,daily,Spatial,Both,Random Forest,5,cropped_pct,0.0
+B,daily,Spatial,Both,Random Forest,5,manured_pct,0.0
+B,daily,Spatial,Both,XGBoost,5,som_mean,0.0
+B,daily,Spatial,Both,XGBoost,5,annual_precip_in,0.03384567879335846
+B,daily,Spatial,Both,XGBoost,5,cropped_pct,0.0
+B,daily,Spatial,Both,XGBoost,5,manured_pct,0.0
+B,daily,Temporal,Cropped area,Ridge Regression,0,som_mean,0.10675380469703437
+B,daily,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.022729750253341525
+B,daily,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.03559700088825224
+B,daily,Temporal,Cropped area,Random Forest,0,som_mean,0.04576318070425275
+B,daily,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.41460670100144714
+B,daily,Temporal,Cropped area,Random Forest,0,cropped_pct,0.32329194312264004
+B,daily,Temporal,Cropped area,XGBoost,0,som_mean,0.11681455866808932
+B,daily,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.2561755408824847
+B,daily,Temporal,Cropped area,XGBoost,0,cropped_pct,0.2614028763131128
+B,daily,Temporal,Manured area,Ridge Regression,0,som_mean,-0.01949684881514842
+B,daily,Temporal,Manured area,Ridge Regression,0,annual_precip_in,0.0011043341882534345
+B,daily,Temporal,Manured area,Ridge Regression,0,manured_pct,0.24547284335555256
+B,daily,Temporal,Manured area,Random Forest,0,som_mean,-0.046188490448476394
+B,daily,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.208121044238904
+B,daily,Temporal,Manured area,Random Forest,0,manured_pct,0.36156228402109747
+B,daily,Temporal,Manured area,XGBoost,0,som_mean,-0.024928422574951686
+B,daily,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.2406179253720794
+B,daily,Temporal,Manured area,XGBoost,0,manured_pct,0.4005007012422392
+B,daily,Temporal,Both,Ridge Regression,0,som_mean,-0.03867572977402597
+B,daily,Temporal,Both,Ridge Regression,0,annual_precip_in,0.005852154567863366
+B,daily,Temporal,Both,Ridge Regression,0,cropped_pct,0.05332448838916962
+B,daily,Temporal,Both,Ridge Regression,0,manured_pct,0.2679913883749479
+B,daily,Temporal,Both,Random Forest,0,som_mean,-0.028664945763354172
+B,daily,Temporal,Both,Random Forest,0,annual_precip_in,-0.27643874575326066
+B,daily,Temporal,Both,Random Forest,0,cropped_pct,-0.006695641281605269
+B,daily,Temporal,Both,Random Forest,0,manured_pct,0.35195146564953816
+B,daily,Temporal,Both,XGBoost,0,som_mean,-0.01811378908140397
+B,daily,Temporal,Both,XGBoost,0,annual_precip_in,-0.2504048201864795
+B,daily,Temporal,Both,XGBoost,0,cropped_pct,0.009182103770000616
+B,daily,Temporal,Both,XGBoost,0,manured_pct,0.3723339976099617
+B,daily,Temporal,Cropped area,Ridge Regression,1,som_mean,0.07247943744586498
+B,daily,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,-0.010999415540569787
+B,daily,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.015245473661381551
+B,daily,Temporal,Cropped area,Random Forest,1,som_mean,0.9574071346746796
+B,daily,Temporal,Cropped area,Random Forest,1,annual_precip_in,-0.0055181198718292634
+B,daily,Temporal,Cropped area,Random Forest,1,cropped_pct,-0.022301174877823016
+B,daily,Temporal,Cropped area,XGBoost,1,som_mean,0.3619399335722299
+B,daily,Temporal,Cropped area,XGBoost,1,annual_precip_in,-0.007885913245646284
+B,daily,Temporal,Cropped area,XGBoost,1,cropped_pct,0.07259051288131795
+B,daily,Temporal,Manured area,Ridge Regression,1,som_mean,4.009433505084795e-05
+B,daily,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.0034811303815696823
+B,daily,Temporal,Manured area,Ridge Regression,1,manured_pct,0.17344994059890148
+B,daily,Temporal,Manured area,Random Forest,1,som_mean,-0.02790884021005195
+B,daily,Temporal,Manured area,Random Forest,1,annual_precip_in,0.04990198946201282
+B,daily,Temporal,Manured area,Random Forest,1,manured_pct,0.9998740283827966
+B,daily,Temporal,Manured area,XGBoost,1,som_mean,-0.05542737979784048
+B,daily,Temporal,Manured area,XGBoost,1,annual_precip_in,-0.07076195187249734
+B,daily,Temporal,Manured area,XGBoost,1,manured_pct,0.5431085797753533
+B,daily,Temporal,Both,Ridge Regression,1,som_mean,0.027300970328213214
+B,daily,Temporal,Both,Ridge Regression,1,annual_precip_in,0.024353806647208504
+B,daily,Temporal,Both,Ridge Regression,1,cropped_pct,0.08761167962400156
+B,daily,Temporal,Both,Ridge Regression,1,manured_pct,0.3032534093754308
+B,daily,Temporal,Both,Random Forest,1,som_mean,-0.03837359147220957
+B,daily,Temporal,Both,Random Forest,1,annual_precip_in,0.042636155073758175
+B,daily,Temporal,Both,Random Forest,1,cropped_pct,-0.008663490504992044
+B,daily,Temporal,Both,Random Forest,1,manured_pct,1.0094227677516516
+B,daily,Temporal,Both,XGBoost,1,som_mean,-0.061240427904207216
+B,daily,Temporal,Both,XGBoost,1,annual_precip_in,-0.038420666798982595
+B,daily,Temporal,Both,XGBoost,1,cropped_pct,0.04091625372162522
+B,daily,Temporal,Both,XGBoost,1,manured_pct,0.5174215402219428
+C,daily,Spatial,Cropped area,Ridge Regression,0,som_mean,0.0
+C,daily,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.18613859539256325
+C,daily,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.0
+C,daily,Spatial,Cropped area,Random Forest,0,som_mean,0.0
+C,daily,Spatial,Cropped area,Random Forest,0,annual_precip_in,0.5499069636073068
+C,daily,Spatial,Cropped area,Random Forest,0,cropped_pct,0.0
+C,daily,Spatial,Cropped area,XGBoost,0,som_mean,0.0
+C,daily,Spatial,Cropped area,XGBoost,0,annual_precip_in,0.6428835329740821
+C,daily,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+C,daily,Spatial,Manured area,Ridge Regression,0,som_mean,0.0
+C,daily,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.3153016522230132
+C,daily,Spatial,Manured area,Ridge Regression,0,manured_pct,0.0
+C,daily,Spatial,Manured area,Random Forest,0,som_mean,-4.440892098500626e-16
+C,daily,Spatial,Manured area,Random Forest,0,annual_precip_in,0.7445508851550993
+C,daily,Spatial,Manured area,Random Forest,0,manured_pct,-2.9605947323337506e-16
+C,daily,Spatial,Manured area,XGBoost,0,som_mean,0.0
+C,daily,Spatial,Manured area,XGBoost,0,annual_precip_in,0.6918407745205596
+C,daily,Spatial,Manured area,XGBoost,0,manured_pct,0.0
+C,daily,Spatial,Both,Ridge Regression,0,som_mean,0.0
+C,daily,Spatial,Both,Ridge Regression,0,annual_precip_in,0.0
+C,daily,Spatial,Both,Ridge Regression,0,cropped_pct,0.0
+C,daily,Spatial,Both,Ridge Regression,0,manured_pct,0.0
+C,daily,Spatial,Both,Random Forest,0,som_mean,1.4802973661668753e-16
+C,daily,Spatial,Both,Random Forest,0,annual_precip_in,0.7828364174742162
+C,daily,Spatial,Both,Random Forest,0,cropped_pct,1.4802973661668753e-16
+C,daily,Spatial,Both,Random Forest,0,manured_pct,1.4802973661668753e-16
+C,daily,Spatial,Both,XGBoost,0,som_mean,0.0
+C,daily,Spatial,Both,XGBoost,0,annual_precip_in,0.6237395365133307
+C,daily,Spatial,Both,XGBoost,0,cropped_pct,0.0
+C,daily,Spatial,Both,XGBoost,0,manured_pct,0.0
+C,daily,Spatial,Cropped area,Ridge Regression,1,som_mean,0.0
+C,daily,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,-0.10465859024473811
+C,daily,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.0
+C,daily,Spatial,Cropped area,Random Forest,1,som_mean,0.0
+C,daily,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.7587854831053239
+C,daily,Spatial,Cropped area,Random Forest,1,cropped_pct,0.0
+C,daily,Spatial,Cropped area,XGBoost,1,som_mean,0.0
+C,daily,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.8128417226958075
+C,daily,Spatial,Cropped area,XGBoost,1,cropped_pct,0.0
+C,daily,Spatial,Manured area,Ridge Regression,1,som_mean,0.0
+C,daily,Spatial,Manured area,Ridge Regression,1,annual_precip_in,-0.11719071854622243
+C,daily,Spatial,Manured area,Ridge Regression,1,manured_pct,0.0
+C,daily,Spatial,Manured area,Random Forest,1,som_mean,0.0
+C,daily,Spatial,Manured area,Random Forest,1,annual_precip_in,0.705907654197774
+C,daily,Spatial,Manured area,Random Forest,1,manured_pct,0.0
+C,daily,Spatial,Manured area,XGBoost,1,som_mean,0.0
+C,daily,Spatial,Manured area,XGBoost,1,annual_precip_in,0.729889020633006
+C,daily,Spatial,Manured area,XGBoost,1,manured_pct,0.0
+C,daily,Spatial,Both,Ridge Regression,1,som_mean,0.0
+C,daily,Spatial,Both,Ridge Regression,1,annual_precip_in,-0.1133701225706778
+C,daily,Spatial,Both,Ridge Regression,1,cropped_pct,0.0
+C,daily,Spatial,Both,Ridge Regression,1,manured_pct,0.0
+C,daily,Spatial,Both,Random Forest,1,som_mean,0.0
+C,daily,Spatial,Both,Random Forest,1,annual_precip_in,0.7096862982113913
+C,daily,Spatial,Both,Random Forest,1,cropped_pct,0.0
+C,daily,Spatial,Both,Random Forest,1,manured_pct,0.0
+C,daily,Spatial,Both,XGBoost,1,som_mean,0.0
+C,daily,Spatial,Both,XGBoost,1,annual_precip_in,0.7688526645910102
+C,daily,Spatial,Both,XGBoost,1,cropped_pct,0.0
+C,daily,Spatial,Both,XGBoost,1,manured_pct,0.0
+C,daily,Spatial,Cropped area,Ridge Regression,2,som_mean,-0.0042823263391270254
+C,daily,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.2275653713480786
+C,daily,Spatial,Cropped area,Ridge Regression,2,cropped_pct,-0.0560566892285174
+C,daily,Spatial,Cropped area,Random Forest,2,som_mean,-0.09756108923784268
+C,daily,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.32320062456636567
+C,daily,Spatial,Cropped area,Random Forest,2,cropped_pct,0.007954910558797787
+C,daily,Spatial,Cropped area,XGBoost,2,som_mean,0.061933297332683455
+C,daily,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.5813449805625259
+C,daily,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+C,daily,Spatial,Manured area,Ridge Regression,2,som_mean,0.034050940493485005
+C,daily,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.2243793661550324
+C,daily,Spatial,Manured area,Ridge Regression,2,manured_pct,-0.015839221288815875
+C,daily,Spatial,Manured area,Random Forest,2,som_mean,-0.03153797346823225
+C,daily,Spatial,Manured area,Random Forest,2,annual_precip_in,0.3353394309189269
+C,daily,Spatial,Manured area,Random Forest,2,manured_pct,-2.9605947323337506e-16
+C,daily,Spatial,Manured area,XGBoost,2,som_mean,0.06086918329188418
+C,daily,Spatial,Manured area,XGBoost,2,annual_precip_in,0.5875047076530823
+C,daily,Spatial,Manured area,XGBoost,2,manured_pct,0.0
+C,daily,Spatial,Both,Ridge Regression,2,som_mean,0.0051062116189770634
+C,daily,Spatial,Both,Ridge Regression,2,annual_precip_in,0.22986650607671835
+C,daily,Spatial,Both,Ridge Regression,2,cropped_pct,-0.04258492881859066
+C,daily,Spatial,Both,Ridge Regression,2,manured_pct,-0.004313222950637592
+C,daily,Spatial,Both,Random Forest,2,som_mean,-0.03518440749655557
+C,daily,Spatial,Both,Random Forest,2,annual_precip_in,0.34360231335184405
+C,daily,Spatial,Both,Random Forest,2,cropped_pct,0.007912988779649558
+C,daily,Spatial,Both,Random Forest,2,manured_pct,5.921189464667501e-16
+C,daily,Spatial,Both,XGBoost,2,som_mean,0.061933297332683455
+C,daily,Spatial,Both,XGBoost,2,annual_precip_in,0.5813449805625259
+C,daily,Spatial,Both,XGBoost,2,cropped_pct,0.0
+C,daily,Spatial,Both,XGBoost,2,manured_pct,0.0
+C,daily,Spatial,Cropped area,Ridge Regression,3,som_mean,0.0
+C,daily,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.0
+C,daily,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.0
+C,daily,Spatial,Cropped area,Random Forest,3,som_mean,8.881784197001252e-16
+C,daily,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.08669622216106736
+C,daily,Spatial,Cropped area,Random Forest,3,cropped_pct,0.0
+C,daily,Spatial,Cropped area,XGBoost,3,som_mean,0.0
+C,daily,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.20391958980781988
+C,daily,Spatial,Cropped area,XGBoost,3,cropped_pct,0.0
+C,daily,Spatial,Manured area,Ridge Regression,3,som_mean,0.0
+C,daily,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.4603485111889459
+C,daily,Spatial,Manured area,Ridge Regression,3,manured_pct,0.0
+C,daily,Spatial,Manured area,Random Forest,3,som_mean,-1.4802973661668753e-16
+C,daily,Spatial,Manured area,Random Forest,3,annual_precip_in,-0.056773783590700067
+C,daily,Spatial,Manured area,Random Forest,3,manured_pct,-4.440892098500626e-16
+C,daily,Spatial,Manured area,XGBoost,3,som_mean,0.0
+C,daily,Spatial,Manured area,XGBoost,3,annual_precip_in,0.2874180933070119
+C,daily,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+C,daily,Spatial,Both,Ridge Regression,3,som_mean,0.0
+C,daily,Spatial,Both,Ridge Regression,3,annual_precip_in,1.1842378929335002e-15
+C,daily,Spatial,Both,Ridge Regression,3,cropped_pct,0.0
+C,daily,Spatial,Both,Ridge Regression,3,manured_pct,0.0
+C,daily,Spatial,Both,Random Forest,3,som_mean,0.0
+C,daily,Spatial,Both,Random Forest,3,annual_precip_in,-0.20437683988552222
+C,daily,Spatial,Both,Random Forest,3,cropped_pct,0.0
+C,daily,Spatial,Both,Random Forest,3,manured_pct,-2.9605947323337506e-16
+C,daily,Spatial,Both,XGBoost,3,som_mean,0.0
+C,daily,Spatial,Both,XGBoost,3,annual_precip_in,0.2874180933070119
+C,daily,Spatial,Both,XGBoost,3,cropped_pct,0.0
+C,daily,Spatial,Both,XGBoost,3,manured_pct,0.0
+C,daily,Temporal,Cropped area,Ridge Regression,0,som_mean,0.10828220799227584
+C,daily,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.03364652742699074
+C,daily,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.027694714535989522
+C,daily,Temporal,Cropped area,Random Forest,0,som_mean,0.06614451456398444
+C,daily,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.08289929424550586
+C,daily,Temporal,Cropped area,Random Forest,0,cropped_pct,0.03691865496728782
+C,daily,Temporal,Cropped area,XGBoost,0,som_mean,0.3020935618932767
+C,daily,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.4218143626370046
+C,daily,Temporal,Cropped area,XGBoost,0,cropped_pct,0.0772360346547396
+C,daily,Temporal,Manured area,Ridge Regression,0,som_mean,-0.07787071053533474
+C,daily,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.03182706965150602
+C,daily,Temporal,Manured area,Ridge Regression,0,manured_pct,0.22547230658956044
+C,daily,Temporal,Manured area,Random Forest,0,som_mean,-0.05032991044369043
+C,daily,Temporal,Manured area,Random Forest,0,annual_precip_in,0.07894543823113025
+C,daily,Temporal,Manured area,Random Forest,0,manured_pct,0.41856848229724647
+C,daily,Temporal,Manured area,XGBoost,0,som_mean,0.07862130189270082
+C,daily,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.4195112321015193
+C,daily,Temporal,Manured area,XGBoost,0,manured_pct,0.6291103640541875
+C,daily,Temporal,Both,Ridge Regression,0,som_mean,-0.11854864529795812
+C,daily,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.027579242894465377
+C,daily,Temporal,Both,Ridge Regression,0,cropped_pct,0.09002015382394557
+C,daily,Temporal,Both,Ridge Regression,0,manured_pct,0.29172508857089
+C,daily,Temporal,Both,Random Forest,0,som_mean,-0.03958997148753992
+C,daily,Temporal,Both,Random Forest,0,annual_precip_in,0.06914769288890958
+C,daily,Temporal,Both,Random Forest,0,cropped_pct,-0.012995223266208574
+C,daily,Temporal,Both,Random Forest,0,manured_pct,0.42135268944231097
+C,daily,Temporal,Both,XGBoost,0,som_mean,0.05624536862122861
+C,daily,Temporal,Both,XGBoost,0,annual_precip_in,-0.39077963074059835
+C,daily,Temporal,Both,XGBoost,0,cropped_pct,0.014716898273953541
+C,daily,Temporal,Both,XGBoost,0,manured_pct,0.6740328690759313
+C,daily,Temporal,Cropped area,Ridge Regression,1,som_mean,0.08793857779864538
+C,daily,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.00427312254399137
+C,daily,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.014645488881124121
+C,daily,Temporal,Cropped area,Random Forest,1,som_mean,0.03348654624782584
+C,daily,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.04131569105615348
+C,daily,Temporal,Cropped area,Random Forest,1,cropped_pct,0.09907848148822233
+C,daily,Temporal,Cropped area,XGBoost,1,som_mean,0.2706889340647199
+C,daily,Temporal,Cropped area,XGBoost,1,annual_precip_in,-0.039168671869396064
+C,daily,Temporal,Cropped area,XGBoost,1,cropped_pct,0.07343587419265951
+C,daily,Temporal,Manured area,Ridge Regression,1,som_mean,0.0023586370554600222
+C,daily,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.0046218253292787575
+C,daily,Temporal,Manured area,Ridge Regression,1,manured_pct,0.13401292995266076
+C,daily,Temporal,Manured area,Random Forest,1,som_mean,-0.05193163161937283
+C,daily,Temporal,Manured area,Random Forest,1,annual_precip_in,-0.021301828005541406
+C,daily,Temporal,Manured area,Random Forest,1,manured_pct,0.8875781915041167
+C,daily,Temporal,Manured area,XGBoost,1,som_mean,-0.018710256116249695
+C,daily,Temporal,Manured area,XGBoost,1,annual_precip_in,-0.07614301074584369
+C,daily,Temporal,Manured area,XGBoost,1,manured_pct,0.3811001532142673
+C,daily,Temporal,Both,Ridge Regression,1,som_mean,0.023393381814905762
+C,daily,Temporal,Both,Ridge Regression,1,annual_precip_in,0.02452354804100872
+C,daily,Temporal,Both,Ridge Regression,1,cropped_pct,0.08272444028235719
+C,daily,Temporal,Both,Ridge Regression,1,manured_pct,0.25998991758420525
+C,daily,Temporal,Both,Random Forest,1,som_mean,-0.03815167076081997
+C,daily,Temporal,Both,Random Forest,1,annual_precip_in,-0.009518229423668867
+C,daily,Temporal,Both,Random Forest,1,cropped_pct,-0.0623786290350831
+C,daily,Temporal,Both,Random Forest,1,manured_pct,0.4758569885985418
+C,daily,Temporal,Both,XGBoost,1,som_mean,-0.0220771021615002
+C,daily,Temporal,Both,XGBoost,1,annual_precip_in,-0.046175983760622895
+C,daily,Temporal,Both,XGBoost,1,cropped_pct,0.010450536709696165
+C,daily,Temporal,Both,XGBoost,1,manured_pct,0.3687626937874488
+A,weekly,Spatial,Cropped area,Ridge Regression,0,som_mean,0.027946101112560573
+A,weekly,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.028365431664170604
+A,weekly,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.16998620915457222
+A,weekly,Spatial,Cropped area,Random Forest,0,som_mean,0.0
+A,weekly,Spatial,Cropped area,Random Forest,0,annual_precip_in,0.09377114134872751
+A,weekly,Spatial,Cropped area,Random Forest,0,cropped_pct,0.28761154229299696
+A,weekly,Spatial,Cropped area,XGBoost,0,som_mean,-0.01761090654543788
+A,weekly,Spatial,Cropped area,XGBoost,0,annual_precip_in,0.09274075682076284
+A,weekly,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+A,weekly,Spatial,Manured area,Ridge Regression,0,som_mean,0.0016694993259109836
+A,weekly,Spatial,Manured area,Ridge Regression,0,annual_precip_in,-0.0036987843905203674
+A,weekly,Spatial,Manured area,Ridge Regression,0,manured_pct,0.1220798623672222
+A,weekly,Spatial,Manured area,Random Forest,0,som_mean,1.4802973661668753e-16
+A,weekly,Spatial,Manured area,Random Forest,0,annual_precip_in,0.020618193612780427
+A,weekly,Spatial,Manured area,Random Forest,0,manured_pct,-0.05049682448081816
+A,weekly,Spatial,Manured area,XGBoost,0,som_mean,-0.09370500098985568
+A,weekly,Spatial,Manured area,XGBoost,0,annual_precip_in,0.054091337317502784
+A,weekly,Spatial,Manured area,XGBoost,0,manured_pct,-0.0014786767883621839
+A,weekly,Spatial,Both,Ridge Regression,0,som_mean,-0.002321094845973685
+A,weekly,Spatial,Both,Ridge Regression,0,annual_precip_in,0.01158829995695084
+A,weekly,Spatial,Both,Ridge Regression,0,cropped_pct,0.12546450544986834
+A,weekly,Spatial,Both,Ridge Regression,0,manured_pct,0.16685368421410582
+A,weekly,Spatial,Both,Random Forest,0,som_mean,-4.440892098500626e-16
+A,weekly,Spatial,Both,Random Forest,0,annual_precip_in,0.06690053973504151
+A,weekly,Spatial,Both,Random Forest,0,cropped_pct,0.14160920407813352
+A,weekly,Spatial,Both,Random Forest,0,manured_pct,-0.014921245749397313
+A,weekly,Spatial,Both,XGBoost,0,som_mean,-0.028178947750551114
+A,weekly,Spatial,Both,XGBoost,0,annual_precip_in,0.04081974540000225
+A,weekly,Spatial,Both,XGBoost,0,cropped_pct,0.0
+A,weekly,Spatial,Both,XGBoost,0,manured_pct,0.007058327992757037
+A,weekly,Spatial,Cropped area,Ridge Regression,1,som_mean,0.003976555476276141
+A,weekly,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,0.12216488073095262
+A,weekly,Spatial,Cropped area,Ridge Regression,1,cropped_pct,-0.0002109715698845882
+A,weekly,Spatial,Cropped area,Random Forest,1,som_mean,0.03237160222520874
+A,weekly,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.4051454790773425
+A,weekly,Spatial,Cropped area,Random Forest,1,cropped_pct,-0.0002471456125913522
+A,weekly,Spatial,Cropped area,XGBoost,1,som_mean,-0.02502688507495258
+A,weekly,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.2727931634326996
+A,weekly,Spatial,Cropped area,XGBoost,1,cropped_pct,-0.008593252499898027
+A,weekly,Spatial,Manured area,Ridge Regression,1,som_mean,-0.00526813490200162
+A,weekly,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.1550292819459488
+A,weekly,Spatial,Manured area,Ridge Regression,1,manured_pct,0.003376348164974896
+A,weekly,Spatial,Manured area,Random Forest,1,som_mean,0.009046230932130861
+A,weekly,Spatial,Manured area,Random Forest,1,annual_precip_in,0.27982225885632256
+A,weekly,Spatial,Manured area,Random Forest,1,manured_pct,0.01703070963123432
+A,weekly,Spatial,Manured area,XGBoost,1,som_mean,-0.02747891138317815
+A,weekly,Spatial,Manured area,XGBoost,1,annual_precip_in,0.294132874570087
+A,weekly,Spatial,Manured area,XGBoost,1,manured_pct,0.02559233309144678
+A,weekly,Spatial,Both,Ridge Regression,1,som_mean,-0.03156526491532737
+A,weekly,Spatial,Both,Ridge Regression,1,annual_precip_in,0.17296921633940002
+A,weekly,Spatial,Both,Ridge Regression,1,cropped_pct,0.027251397344185396
+A,weekly,Spatial,Both,Ridge Regression,1,manured_pct,0.027081139328478592
+A,weekly,Spatial,Both,Random Forest,1,som_mean,0.0030798484523537617
+A,weekly,Spatial,Both,Random Forest,1,annual_precip_in,0.4087038620977019
+A,weekly,Spatial,Both,Random Forest,1,cropped_pct,-0.0005117103335471699
+A,weekly,Spatial,Both,Random Forest,1,manured_pct,0.007343570139597855
+A,weekly,Spatial,Both,XGBoost,1,som_mean,-0.02146996634194605
+A,weekly,Spatial,Both,XGBoost,1,annual_precip_in,0.3209369586308812
+A,weekly,Spatial,Both,XGBoost,1,cropped_pct,-0.0061665749549866256
+A,weekly,Spatial,Both,XGBoost,1,manured_pct,0.061218477684608974
+A,weekly,Spatial,Cropped area,Ridge Regression,2,som_mean,0.05838413491879516
+A,weekly,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.1092973359122184
+A,weekly,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.06599683213629426
+A,weekly,Spatial,Cropped area,Random Forest,2,som_mean,-1.1842378929335002e-15
+A,weekly,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.7693210546578678
+A,weekly,Spatial,Cropped area,Random Forest,2,cropped_pct,-0.014508179295555182
+A,weekly,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+A,weekly,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.45215673526059774
+A,weekly,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+A,weekly,Spatial,Manured area,Ridge Regression,2,som_mean,0.03383764675194634
+A,weekly,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.1023777696671259
+A,weekly,Spatial,Manured area,Ridge Regression,2,manured_pct,0.24221870151591673
+A,weekly,Spatial,Manured area,Random Forest,2,som_mean,0.0
+A,weekly,Spatial,Manured area,Random Forest,2,annual_precip_in,0.9232718652987083
+A,weekly,Spatial,Manured area,Random Forest,2,manured_pct,0.2088292436601716
+A,weekly,Spatial,Manured area,XGBoost,2,som_mean,0.0
+A,weekly,Spatial,Manured area,XGBoost,2,annual_precip_in,0.7921994059368181
+A,weekly,Spatial,Manured area,XGBoost,2,manured_pct,0.14854133628401037
+A,weekly,Spatial,Both,Ridge Regression,2,som_mean,0.003508310002987791
+A,weekly,Spatial,Both,Ridge Regression,2,annual_precip_in,0.11459968954788262
+A,weekly,Spatial,Both,Ridge Regression,2,cropped_pct,0.06519407347835078
+A,weekly,Spatial,Both,Ridge Regression,2,manured_pct,0.284719212344803
+A,weekly,Spatial,Both,Random Forest,2,som_mean,-2.9605947323337506e-16
+A,weekly,Spatial,Both,Random Forest,2,annual_precip_in,0.913981180115326
+A,weekly,Spatial,Both,Random Forest,2,cropped_pct,0.0016059850402410092
+A,weekly,Spatial,Both,Random Forest,2,manured_pct,0.2033600099289027
+A,weekly,Spatial,Both,XGBoost,2,som_mean,0.0
+A,weekly,Spatial,Both,XGBoost,2,annual_precip_in,0.7057124800308885
+A,weekly,Spatial,Both,XGBoost,2,cropped_pct,0.0
+A,weekly,Spatial,Both,XGBoost,2,manured_pct,0.11716486138224107
+A,weekly,Spatial,Cropped area,Ridge Regression,3,som_mean,0.017378407949399044
+A,weekly,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.22684298396969696
+A,weekly,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.04328460863276762
+A,weekly,Spatial,Cropped area,Random Forest,3,som_mean,-0.01059201468969014
+A,weekly,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.47110143398787346
+A,weekly,Spatial,Cropped area,Random Forest,3,cropped_pct,-0.025843493276784518
+A,weekly,Spatial,Cropped area,XGBoost,3,som_mean,0.000941110967190332
+A,weekly,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.42259211706596655
+A,weekly,Spatial,Cropped area,XGBoost,3,cropped_pct,0.00999755453245695
+A,weekly,Spatial,Manured area,Ridge Regression,3,som_mean,-0.006567433644454408
+A,weekly,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.18118284798967257
+A,weekly,Spatial,Manured area,Ridge Regression,3,manured_pct,0.06186269708292954
+A,weekly,Spatial,Manured area,Random Forest,3,som_mean,-0.04242976256866641
+A,weekly,Spatial,Manured area,Random Forest,3,annual_precip_in,0.5277344326400079
+A,weekly,Spatial,Manured area,Random Forest,3,manured_pct,-0.005521864600531945
+A,weekly,Spatial,Manured area,XGBoost,3,som_mean,-0.01534553351273719
+A,weekly,Spatial,Manured area,XGBoost,3,annual_precip_in,0.4161278409147721
+A,weekly,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+A,weekly,Spatial,Both,Ridge Regression,3,som_mean,0.0020923737693490096
+A,weekly,Spatial,Both,Ridge Regression,3,annual_precip_in,0.21446556827327493
+A,weekly,Spatial,Both,Ridge Regression,3,cropped_pct,0.08171638474043001
+A,weekly,Spatial,Both,Ridge Regression,3,manured_pct,0.058601203130283754
+A,weekly,Spatial,Both,Random Forest,3,som_mean,-0.030554762027012423
+A,weekly,Spatial,Both,Random Forest,3,annual_precip_in,0.5475238982327633
+A,weekly,Spatial,Both,Random Forest,3,cropped_pct,-0.03448686501496242
+A,weekly,Spatial,Both,Random Forest,3,manured_pct,0.01423330323841713
+A,weekly,Spatial,Both,XGBoost,3,som_mean,-0.004506835937500231
+A,weekly,Spatial,Both,XGBoost,3,annual_precip_in,0.42618899545654587
+A,weekly,Spatial,Both,XGBoost,3,cropped_pct,-0.011358981234211493
+A,weekly,Spatial,Both,XGBoost,3,manured_pct,0.0
+A,weekly,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+A,weekly,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.1624944955797775
+A,weekly,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+A,weekly,Spatial,Cropped area,Random Forest,4,som_mean,0.0
+A,weekly,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.7697666409605909
+A,weekly,Spatial,Cropped area,Random Forest,4,cropped_pct,0.0
+A,weekly,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+A,weekly,Spatial,Cropped area,XGBoost,4,annual_precip_in,0.23999798636236447
+A,weekly,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+A,weekly,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+A,weekly,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.3106301353535869
+A,weekly,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+A,weekly,Spatial,Manured area,Random Forest,4,som_mean,0.0
+A,weekly,Spatial,Manured area,Random Forest,4,annual_precip_in,0.920248847797914
+A,weekly,Spatial,Manured area,Random Forest,4,manured_pct,0.0
+A,weekly,Spatial,Manured area,XGBoost,4,som_mean,0.0
+A,weekly,Spatial,Manured area,XGBoost,4,annual_precip_in,0.4998743446032819
+A,weekly,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+A,weekly,Spatial,Both,Ridge Regression,4,som_mean,0.0
+A,weekly,Spatial,Both,Ridge Regression,4,annual_precip_in,0.010857211125535985
+A,weekly,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+A,weekly,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+A,weekly,Spatial,Both,Random Forest,4,som_mean,0.0
+A,weekly,Spatial,Both,Random Forest,4,annual_precip_in,0.9050311118461719
+A,weekly,Spatial,Both,Random Forest,4,cropped_pct,0.0
+A,weekly,Spatial,Both,Random Forest,4,manured_pct,0.0
+A,weekly,Spatial,Both,XGBoost,4,som_mean,0.0
+A,weekly,Spatial,Both,XGBoost,4,annual_precip_in,0.6023916676964819
+A,weekly,Spatial,Both,XGBoost,4,cropped_pct,0.0
+A,weekly,Spatial,Both,XGBoost,4,manured_pct,0.0
+A,weekly,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+A,weekly,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,-0.030376161277839486
+A,weekly,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+A,weekly,Spatial,Cropped area,Random Forest,5,som_mean,2.9605947323337506e-16
+A,weekly,Spatial,Cropped area,Random Forest,5,annual_precip_in,0.2697373024228457
+A,weekly,Spatial,Cropped area,Random Forest,5,cropped_pct,4.440892098500626e-16
+A,weekly,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+A,weekly,Spatial,Cropped area,XGBoost,5,annual_precip_in,0.16001169114037564
+A,weekly,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+A,weekly,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+A,weekly,Spatial,Manured area,Ridge Regression,5,annual_precip_in,-0.035930729817825746
+A,weekly,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+A,weekly,Spatial,Manured area,Random Forest,5,som_mean,-5.921189464667501e-16
+A,weekly,Spatial,Manured area,Random Forest,5,annual_precip_in,0.24037315840387663
+A,weekly,Spatial,Manured area,Random Forest,5,manured_pct,-7.401486830834377e-16
+A,weekly,Spatial,Manured area,XGBoost,5,som_mean,0.0
+A,weekly,Spatial,Manured area,XGBoost,5,annual_precip_in,0.17215309875253282
+A,weekly,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+A,weekly,Spatial,Both,Ridge Regression,5,som_mean,0.0
+A,weekly,Spatial,Both,Ridge Regression,5,annual_precip_in,0.07373144466792558
+A,weekly,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+A,weekly,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+A,weekly,Spatial,Both,Random Forest,5,som_mean,2.9605947323337506e-16
+A,weekly,Spatial,Both,Random Forest,5,annual_precip_in,0.26021437466966163
+A,weekly,Spatial,Both,Random Forest,5,cropped_pct,1.4802973661668753e-16
+A,weekly,Spatial,Both,Random Forest,5,manured_pct,0.0
+A,weekly,Spatial,Both,XGBoost,5,som_mean,0.0
+A,weekly,Spatial,Both,XGBoost,5,annual_precip_in,0.16570788513650805
+A,weekly,Spatial,Both,XGBoost,5,cropped_pct,0.0
+A,weekly,Spatial,Both,XGBoost,5,manured_pct,0.0
+A,weekly,Temporal,Cropped area,Ridge Regression,0,som_mean,0.07525367091441115
+A,weekly,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.015409688602463648
+A,weekly,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.036247204812514276
+A,weekly,Temporal,Cropped area,Random Forest,0,som_mean,0.1986785202146404
+A,weekly,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.23016464682937995
+A,weekly,Temporal,Cropped area,Random Forest,0,cropped_pct,0.3428773900190105
+A,weekly,Temporal,Cropped area,XGBoost,0,som_mean,0.25926512514502154
+A,weekly,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.22610983533822923
+A,weekly,Temporal,Cropped area,XGBoost,0,cropped_pct,0.10146163341274612
+A,weekly,Temporal,Manured area,Ridge Regression,0,som_mean,0.012713582983256977
+A,weekly,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.005029148384510407
+A,weekly,Temporal,Manured area,Ridge Regression,0,manured_pct,0.24133695294969382
+A,weekly,Temporal,Manured area,Random Forest,0,som_mean,-0.024496024532061494
+A,weekly,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.21729946022939917
+A,weekly,Temporal,Manured area,Random Forest,0,manured_pct,0.39909741770474333
+A,weekly,Temporal,Manured area,XGBoost,0,som_mean,0.09135895207283647
+A,weekly,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.1910556136849794
+A,weekly,Temporal,Manured area,XGBoost,0,manured_pct,0.3131158674756671
+A,weekly,Temporal,Both,Ridge Regression,0,som_mean,-0.022270833516682725
+A,weekly,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.002772494073254824
+A,weekly,Temporal,Both,Ridge Regression,0,cropped_pct,0.06266480092941329
+A,weekly,Temporal,Both,Ridge Regression,0,manured_pct,0.32628621915643247
+A,weekly,Temporal,Both,Random Forest,0,som_mean,-0.019043447518675666
+A,weekly,Temporal,Both,Random Forest,0,annual_precip_in,-0.2038751021879334
+A,weekly,Temporal,Both,Random Forest,0,cropped_pct,0.0033966009812713693
+A,weekly,Temporal,Both,Random Forest,0,manured_pct,0.45432708306009584
+A,weekly,Temporal,Both,XGBoost,0,som_mean,0.033371289515531956
+A,weekly,Temporal,Both,XGBoost,0,annual_precip_in,-0.2108688314891897
+A,weekly,Temporal,Both,XGBoost,0,cropped_pct,0.05070286952398698
+A,weekly,Temporal,Both,XGBoost,0,manured_pct,0.35751407944871677
+A,weekly,Temporal,Cropped area,Ridge Regression,1,som_mean,0.08993248248433128
+A,weekly,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.029733916279830314
+A,weekly,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.05900257505660619
+A,weekly,Temporal,Cropped area,Random Forest,1,som_mean,0.5377144025303603
+A,weekly,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.05053302366510248
+A,weekly,Temporal,Cropped area,Random Forest,1,cropped_pct,0.0005486824399492107
+A,weekly,Temporal,Cropped area,XGBoost,1,som_mean,0.33803851010511793
+A,weekly,Temporal,Cropped area,XGBoost,1,annual_precip_in,0.17570382411364158
+A,weekly,Temporal,Cropped area,XGBoost,1,cropped_pct,-0.009691337501355571
+A,weekly,Temporal,Manured area,Ridge Regression,1,som_mean,-0.0017930465226981458
+A,weekly,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.02179400897118781
+A,weekly,Temporal,Manured area,Ridge Regression,1,manured_pct,0.20543839579461962
+A,weekly,Temporal,Manured area,Random Forest,1,som_mean,0.033239021937958135
+A,weekly,Temporal,Manured area,Random Forest,1,annual_precip_in,-0.0982821298578543
+A,weekly,Temporal,Manured area,Random Forest,1,manured_pct,0.5866911038425916
+A,weekly,Temporal,Manured area,XGBoost,1,som_mean,0.03202323356162173
+A,weekly,Temporal,Manured area,XGBoost,1,annual_precip_in,0.04017278842427041
+A,weekly,Temporal,Manured area,XGBoost,1,manured_pct,0.407260865332844
+A,weekly,Temporal,Both,Ridge Regression,1,som_mean,0.01589112234350735
+A,weekly,Temporal,Both,Ridge Regression,1,annual_precip_in,0.04114829198750088
+A,weekly,Temporal,Both,Ridge Regression,1,cropped_pct,0.12334739644087749
+A,weekly,Temporal,Both,Ridge Regression,1,manured_pct,0.40189941265110773
+A,weekly,Temporal,Both,Random Forest,1,som_mean,-0.004630912254298014
+A,weekly,Temporal,Both,Random Forest,1,annual_precip_in,-0.043534681317241475
+A,weekly,Temporal,Both,Random Forest,1,cropped_pct,-0.006795129112992478
+A,weekly,Temporal,Both,Random Forest,1,manured_pct,0.781423989620548
+A,weekly,Temporal,Both,XGBoost,1,som_mean,0.017386585581241547
+A,weekly,Temporal,Both,XGBoost,1,annual_precip_in,0.16138883278068553
+A,weekly,Temporal,Both,XGBoost,1,cropped_pct,0.008827360071261245
+A,weekly,Temporal,Both,XGBoost,1,manured_pct,0.5175079518577114
+B,weekly,Spatial,Cropped area,Ridge Regression,0,som_mean,-0.005962395716142765
+B,weekly,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.07495540073399838
+B,weekly,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.022223858161572945
+B,weekly,Spatial,Cropped area,Random Forest,0,som_mean,1.4802973661668753e-16
+B,weekly,Spatial,Cropped area,Random Forest,0,annual_precip_in,-0.12743166351553828
+B,weekly,Spatial,Cropped area,Random Forest,0,cropped_pct,0.08256412019720812
+B,weekly,Spatial,Cropped area,XGBoost,0,som_mean,0.006322398690133291
+B,weekly,Spatial,Cropped area,XGBoost,0,annual_precip_in,-0.003346288312099747
+B,weekly,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+B,weekly,Spatial,Manured area,Ridge Regression,0,som_mean,-0.004322794794704284
+B,weekly,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.08380543444783524
+B,weekly,Spatial,Manured area,Ridge Regression,0,manured_pct,-0.10052687837778085
+B,weekly,Spatial,Manured area,Random Forest,0,som_mean,-2.9605947323337506e-16
+B,weekly,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.25928885373579896
+B,weekly,Spatial,Manured area,Random Forest,0,manured_pct,-0.08470699225010685
+B,weekly,Spatial,Manured area,XGBoost,0,som_mean,-0.09194346214526956
+B,weekly,Spatial,Manured area,XGBoost,0,annual_precip_in,-0.1979863218159815
+B,weekly,Spatial,Manured area,XGBoost,0,manured_pct,0.0030955797495004767
+B,weekly,Spatial,Both,Ridge Regression,0,som_mean,0.0021776825610505903
+B,weekly,Spatial,Both,Ridge Regression,0,annual_precip_in,0.07239011438580804
+B,weekly,Spatial,Both,Ridge Regression,0,cropped_pct,0.04648599801915291
+B,weekly,Spatial,Both,Ridge Regression,0,manured_pct,-0.06710014121066739
+B,weekly,Spatial,Both,Random Forest,0,som_mean,1.4802973661668753e-16
+B,weekly,Spatial,Both,Random Forest,0,annual_precip_in,-0.14059956561006315
+B,weekly,Spatial,Both,Random Forest,0,cropped_pct,0.08686091616165618
+B,weekly,Spatial,Both,Random Forest,0,manured_pct,-0.03419248874225481
+B,weekly,Spatial,Both,XGBoost,0,som_mean,-0.05100707916902595
+B,weekly,Spatial,Both,XGBoost,0,annual_precip_in,-0.0605496378609837
+B,weekly,Spatial,Both,XGBoost,0,cropped_pct,0.0
+B,weekly,Spatial,Both,XGBoost,0,manured_pct,0.0
+B,weekly,Spatial,Cropped area,Ridge Regression,1,som_mean,0.003021019656144208
+B,weekly,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,0.1269994024422013
+B,weekly,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.005497257409810441
+B,weekly,Spatial,Cropped area,Random Forest,1,som_mean,0.0988966409292904
+B,weekly,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.6118360193020197
+B,weekly,Spatial,Cropped area,Random Forest,1,cropped_pct,-0.003336374421662717
+B,weekly,Spatial,Cropped area,XGBoost,1,som_mean,-0.0009576781517797173
+B,weekly,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.40857243603294674
+B,weekly,Spatial,Cropped area,XGBoost,1,cropped_pct,-0.0026793753974455234
+B,weekly,Spatial,Manured area,Ridge Regression,1,som_mean,-0.003054930966736258
+B,weekly,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.22287931136932673
+B,weekly,Spatial,Manured area,Ridge Regression,1,manured_pct,-0.0717129675409951
+B,weekly,Spatial,Manured area,Random Forest,1,som_mean,0.04571583704849225
+B,weekly,Spatial,Manured area,Random Forest,1,annual_precip_in,0.5233666192099343
+B,weekly,Spatial,Manured area,Random Forest,1,manured_pct,-0.0010444566920329024
+B,weekly,Spatial,Manured area,XGBoost,1,som_mean,-0.018323430647694334
+B,weekly,Spatial,Manured area,XGBoost,1,annual_precip_in,0.29466516696888734
+B,weekly,Spatial,Manured area,XGBoost,1,manured_pct,-0.01997003098422449
+B,weekly,Spatial,Both,Ridge Regression,1,som_mean,-0.012880344095220467
+B,weekly,Spatial,Both,Ridge Regression,1,annual_precip_in,0.2480615472988886
+B,weekly,Spatial,Both,Ridge Regression,1,cropped_pct,0.034226687802437684
+B,weekly,Spatial,Both,Ridge Regression,1,manured_pct,-0.06743979430683285
+B,weekly,Spatial,Both,Random Forest,1,som_mean,0.022377190517765506
+B,weekly,Spatial,Both,Random Forest,1,annual_precip_in,0.5274845878861503
+B,weekly,Spatial,Both,Random Forest,1,cropped_pct,-0.0017154028388245794
+B,weekly,Spatial,Both,Random Forest,1,manured_pct,0.000688397192533626
+B,weekly,Spatial,Both,XGBoost,1,som_mean,-0.013175931507514024
+B,weekly,Spatial,Both,XGBoost,1,annual_precip_in,0.31034429308316297
+B,weekly,Spatial,Both,XGBoost,1,cropped_pct,0.015264890778569296
+B,weekly,Spatial,Both,XGBoost,1,manured_pct,-0.013261442122819508
+B,weekly,Spatial,Cropped area,Ridge Regression,2,som_mean,0.04232277055636846
+B,weekly,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.12690390609863625
+B,weekly,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.02872756285375407
+B,weekly,Spatial,Cropped area,Random Forest,2,som_mean,2.9605947323337506e-16
+B,weekly,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.6658925471955355
+B,weekly,Spatial,Cropped area,Random Forest,2,cropped_pct,-0.0158367468796774
+B,weekly,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+B,weekly,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.5426684461191512
+B,weekly,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+B,weekly,Spatial,Manured area,Ridge Regression,2,som_mean,0.017641080453869584
+B,weekly,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.12199396209371338
+B,weekly,Spatial,Manured area,Ridge Regression,2,manured_pct,0.16917847934297323
+B,weekly,Spatial,Manured area,Random Forest,2,som_mean,-4.440892098500626e-16
+B,weekly,Spatial,Manured area,Random Forest,2,annual_precip_in,0.8523295395956191
+B,weekly,Spatial,Manured area,Random Forest,2,manured_pct,0.17180830632263078
+B,weekly,Spatial,Manured area,XGBoost,2,som_mean,0.0
+B,weekly,Spatial,Manured area,XGBoost,2,annual_precip_in,0.7179767905980822
+B,weekly,Spatial,Manured area,XGBoost,2,manured_pct,0.12567023546630654
+B,weekly,Spatial,Both,Ridge Regression,2,som_mean,0.0038002388496340225
+B,weekly,Spatial,Both,Ridge Regression,2,annual_precip_in,0.11421465154024905
+B,weekly,Spatial,Both,Ridge Regression,2,cropped_pct,0.03391203604925641
+B,weekly,Spatial,Both,Ridge Regression,2,manured_pct,0.18951306728979386
+B,weekly,Spatial,Both,Random Forest,2,som_mean,2.9605947323337506e-16
+B,weekly,Spatial,Both,Random Forest,2,annual_precip_in,0.8152857093264428
+B,weekly,Spatial,Both,Random Forest,2,cropped_pct,0.0018071754118100063
+B,weekly,Spatial,Both,Random Forest,2,manured_pct,0.155645204506218
+B,weekly,Spatial,Both,XGBoost,2,som_mean,0.0
+B,weekly,Spatial,Both,XGBoost,2,annual_precip_in,0.6436864195019503
+B,weekly,Spatial,Both,XGBoost,2,cropped_pct,0.0
+B,weekly,Spatial,Both,XGBoost,2,manured_pct,0.10705834366619094
+B,weekly,Spatial,Cropped area,Ridge Regression,3,som_mean,0.016719808538093368
+B,weekly,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.26980547148822626
+B,weekly,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.019879125265410025
+B,weekly,Spatial,Cropped area,Random Forest,3,som_mean,-0.05261656147426604
+B,weekly,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.436870386978085
+B,weekly,Spatial,Cropped area,Random Forest,3,cropped_pct,-0.06164905638399176
+B,weekly,Spatial,Cropped area,XGBoost,3,som_mean,0.00416606164633689
+B,weekly,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.4920054019365752
+B,weekly,Spatial,Cropped area,XGBoost,3,cropped_pct,0.012935304009253615
+B,weekly,Spatial,Manured area,Ridge Regression,3,som_mean,-0.029871727552906197
+B,weekly,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.25505242034293474
+B,weekly,Spatial,Manured area,Ridge Regression,3,manured_pct,0.10510394468749418
+B,weekly,Spatial,Manured area,Random Forest,3,som_mean,-0.061029264466825474
+B,weekly,Spatial,Manured area,Random Forest,3,annual_precip_in,0.553945085277777
+B,weekly,Spatial,Manured area,Random Forest,3,manured_pct,0.001183832776287641
+B,weekly,Spatial,Manured area,XGBoost,3,som_mean,-0.025622469234261185
+B,weekly,Spatial,Manured area,XGBoost,3,annual_precip_in,0.539378579215771
+B,weekly,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+B,weekly,Spatial,Both,Ridge Regression,3,som_mean,-0.012980902470861366
+B,weekly,Spatial,Both,Ridge Regression,3,annual_precip_in,0.2623707979454564
+B,weekly,Spatial,Both,Ridge Regression,3,cropped_pct,0.05298290393149907
+B,weekly,Spatial,Both,Ridge Regression,3,manured_pct,0.0915943816873573
+B,weekly,Spatial,Both,Random Forest,3,som_mean,-0.050253941634839094
+B,weekly,Spatial,Both,Random Forest,3,annual_precip_in,0.5478402517528558
+B,weekly,Spatial,Both,Random Forest,3,cropped_pct,-0.019280567899324936
+B,weekly,Spatial,Both,Random Forest,3,manured_pct,-0.00010989654804186937
+B,weekly,Spatial,Both,XGBoost,3,som_mean,-0.006875441491030809
+B,weekly,Spatial,Both,XGBoost,3,annual_precip_in,0.5556204247082422
+B,weekly,Spatial,Both,XGBoost,3,cropped_pct,-0.009940454348002318
+B,weekly,Spatial,Both,XGBoost,3,manured_pct,0.0
+B,weekly,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+B,weekly,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.4330765132398269
+B,weekly,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+B,weekly,Spatial,Cropped area,Random Forest,4,som_mean,-5.921189464667501e-16
+B,weekly,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.903578702057778
+B,weekly,Spatial,Cropped area,Random Forest,4,cropped_pct,-5.921189464667501e-16
+B,weekly,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+B,weekly,Spatial,Cropped area,XGBoost,4,annual_precip_in,-0.0014678499236041216
+B,weekly,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+B,weekly,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+B,weekly,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.434682424572177
+B,weekly,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+B,weekly,Spatial,Manured area,Random Forest,4,som_mean,0.0
+B,weekly,Spatial,Manured area,Random Forest,4,annual_precip_in,1.0041148659627703
+B,weekly,Spatial,Manured area,Random Forest,4,manured_pct,-2.9605947323337506e-16
+B,weekly,Spatial,Manured area,XGBoost,4,som_mean,0.0
+B,weekly,Spatial,Manured area,XGBoost,4,annual_precip_in,0.7527605673832759
+B,weekly,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+B,weekly,Spatial,Both,Ridge Regression,4,som_mean,0.0
+B,weekly,Spatial,Both,Ridge Regression,4,annual_precip_in,0.020438988933312825
+B,weekly,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+B,weekly,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+B,weekly,Spatial,Both,Random Forest,4,som_mean,5.181040781584064e-16
+B,weekly,Spatial,Both,Random Forest,4,annual_precip_in,0.9305454622076059
+B,weekly,Spatial,Both,Random Forest,4,cropped_pct,5.181040781584064e-16
+B,weekly,Spatial,Both,Random Forest,4,manured_pct,0.0
+B,weekly,Spatial,Both,XGBoost,4,som_mean,0.0
+B,weekly,Spatial,Both,XGBoost,4,annual_precip_in,0.6955920792947826
+B,weekly,Spatial,Both,XGBoost,4,cropped_pct,0.0
+B,weekly,Spatial,Both,XGBoost,4,manured_pct,0.0
+B,weekly,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+B,weekly,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,-0.09155538395068123
+B,weekly,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+B,weekly,Spatial,Cropped area,Random Forest,5,som_mean,0.0
+B,weekly,Spatial,Cropped area,Random Forest,5,annual_precip_in,-0.10672136157434024
+B,weekly,Spatial,Cropped area,Random Forest,5,cropped_pct,0.0
+B,weekly,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+B,weekly,Spatial,Cropped area,XGBoost,5,annual_precip_in,-0.026414433723357906
+B,weekly,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+B,weekly,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+B,weekly,Spatial,Manured area,Ridge Regression,5,annual_precip_in,-0.07535917853959233
+B,weekly,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+B,weekly,Spatial,Manured area,Random Forest,5,som_mean,0.0
+B,weekly,Spatial,Manured area,Random Forest,5,annual_precip_in,-0.11508612878283946
+B,weekly,Spatial,Manured area,Random Forest,5,manured_pct,0.0
+B,weekly,Spatial,Manured area,XGBoost,5,som_mean,0.0
+B,weekly,Spatial,Manured area,XGBoost,5,annual_precip_in,-0.029701618693866855
+B,weekly,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+B,weekly,Spatial,Both,Ridge Regression,5,som_mean,0.0
+B,weekly,Spatial,Both,Ridge Regression,5,annual_precip_in,0.03562339886122349
+B,weekly,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+B,weekly,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+B,weekly,Spatial,Both,Random Forest,5,som_mean,0.0
+B,weekly,Spatial,Both,Random Forest,5,annual_precip_in,-0.11277977025463078
+B,weekly,Spatial,Both,Random Forest,5,cropped_pct,0.0
+B,weekly,Spatial,Both,Random Forest,5,manured_pct,0.0
+B,weekly,Spatial,Both,XGBoost,5,som_mean,0.0
+B,weekly,Spatial,Both,XGBoost,5,annual_precip_in,-0.023982958463877473
+B,weekly,Spatial,Both,XGBoost,5,cropped_pct,0.0
+B,weekly,Spatial,Both,XGBoost,5,manured_pct,0.0
+B,weekly,Temporal,Cropped area,Ridge Regression,0,som_mean,0.10746709368868146
+B,weekly,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.031000585151236198
+B,weekly,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.031806521915271446
+B,weekly,Temporal,Cropped area,Random Forest,0,som_mean,0.16648320640370753
+B,weekly,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.41227192668917834
+B,weekly,Temporal,Cropped area,Random Forest,0,cropped_pct,0.24527312764831777
+B,weekly,Temporal,Cropped area,XGBoost,0,som_mean,0.19341501007471873
+B,weekly,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.3087970683011128
+B,weekly,Temporal,Cropped area,XGBoost,0,cropped_pct,0.2199586375082173
+B,weekly,Temporal,Manured area,Ridge Regression,0,som_mean,-0.023323135758972196
+B,weekly,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.0167718989883238
+B,weekly,Temporal,Manured area,Ridge Regression,0,manured_pct,0.26832063140608664
+B,weekly,Temporal,Manured area,Random Forest,0,som_mean,-0.04969317912158466
+B,weekly,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.27900265534969826
+B,weekly,Temporal,Manured area,Random Forest,0,manured_pct,0.43931155169971287
+B,weekly,Temporal,Manured area,XGBoost,0,som_mean,0.00286732899056652
+B,weekly,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.2591444271356857
+B,weekly,Temporal,Manured area,XGBoost,0,manured_pct,0.3976608546964944
+B,weekly,Temporal,Both,Ridge Regression,0,som_mean,-0.07482396277879892
+B,weekly,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.014612380660363892
+B,weekly,Temporal,Both,Ridge Regression,0,cropped_pct,0.06566849755398045
+B,weekly,Temporal,Both,Ridge Regression,0,manured_pct,0.34982409820409543
+B,weekly,Temporal,Both,Random Forest,0,som_mean,-0.0453859590729877
+B,weekly,Temporal,Both,Random Forest,0,annual_precip_in,-0.3289531692863055
+B,weekly,Temporal,Both,Random Forest,0,cropped_pct,0.009425578643481517
+B,weekly,Temporal,Both,Random Forest,0,manured_pct,0.46211812364295124
+B,weekly,Temporal,Both,XGBoost,0,som_mean,0.0019742089646156793
+B,weekly,Temporal,Both,XGBoost,0,annual_precip_in,-0.29045722937898805
+B,weekly,Temporal,Both,XGBoost,0,cropped_pct,0.012737338133031942
+B,weekly,Temporal,Both,XGBoost,0,manured_pct,0.39449582001488626
+B,weekly,Temporal,Cropped area,Ridge Regression,1,som_mean,0.1347398122099294
+B,weekly,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.009657107296535608
+B,weekly,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.018551385999758956
+B,weekly,Temporal,Cropped area,Random Forest,1,som_mean,0.8126357213525601
+B,weekly,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.09221988444645095
+B,weekly,Temporal,Cropped area,Random Forest,1,cropped_pct,-0.03503381781317172
+B,weekly,Temporal,Cropped area,XGBoost,1,som_mean,0.3314232655917822
+B,weekly,Temporal,Cropped area,XGBoost,1,annual_precip_in,0.030662088043360274
+B,weekly,Temporal,Cropped area,XGBoost,1,cropped_pct,0.05576301398286132
+B,weekly,Temporal,Manured area,Ridge Regression,1,som_mean,0.00015348539028980923
+B,weekly,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.01027173786833598
+B,weekly,Temporal,Manured area,Ridge Regression,1,manured_pct,0.20536770089458636
+B,weekly,Temporal,Manured area,Random Forest,1,som_mean,-0.005458001953439891
+B,weekly,Temporal,Manured area,Random Forest,1,annual_precip_in,0.0855742113170493
+B,weekly,Temporal,Manured area,Random Forest,1,manured_pct,0.9368937010106109
+B,weekly,Temporal,Manured area,XGBoost,1,som_mean,-0.0337971055471075
+B,weekly,Temporal,Manured area,XGBoost,1,annual_precip_in,-0.005443704902343842
+B,weekly,Temporal,Manured area,XGBoost,1,manured_pct,0.5506108339950049
+B,weekly,Temporal,Both,Ridge Regression,1,som_mean,0.00018928081417538914
+B,weekly,Temporal,Both,Ridge Regression,1,annual_precip_in,0.035612568565917435
+B,weekly,Temporal,Both,Ridge Regression,1,cropped_pct,0.045147474717756264
+B,weekly,Temporal,Both,Ridge Regression,1,manured_pct,0.368632984419186
+B,weekly,Temporal,Both,Random Forest,1,som_mean,-0.004572480842770954
+B,weekly,Temporal,Both,Random Forest,1,annual_precip_in,0.08561478620684844
+B,weekly,Temporal,Both,Random Forest,1,cropped_pct,-0.014850700089681071
+B,weekly,Temporal,Both,Random Forest,1,manured_pct,0.9641423232684465
+B,weekly,Temporal,Both,XGBoost,1,som_mean,-0.04839830621632357
+B,weekly,Temporal,Both,XGBoost,1,annual_precip_in,0.048511975097885074
+B,weekly,Temporal,Both,XGBoost,1,cropped_pct,0.028205086423379083
+B,weekly,Temporal,Both,XGBoost,1,manured_pct,0.5778489604136555
+C,weekly,Spatial,Cropped area,Ridge Regression,0,som_mean,0.0
+C,weekly,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.10973058614221125
+C,weekly,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.0
+C,weekly,Spatial,Cropped area,Random Forest,0,som_mean,-4.440892098500626e-16
+C,weekly,Spatial,Cropped area,Random Forest,0,annual_precip_in,0.4662345840626509
+C,weekly,Spatial,Cropped area,Random Forest,0,cropped_pct,-2.9605947323337506e-16
+C,weekly,Spatial,Cropped area,XGBoost,0,som_mean,0.0
+C,weekly,Spatial,Cropped area,XGBoost,0,annual_precip_in,0.4845237331203265
+C,weekly,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+C,weekly,Spatial,Manured area,Ridge Regression,0,som_mean,0.0
+C,weekly,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.3126504244248019
+C,weekly,Spatial,Manured area,Ridge Regression,0,manured_pct,0.0
+C,weekly,Spatial,Manured area,Random Forest,0,som_mean,-1.4802973661668753e-16
+C,weekly,Spatial,Manured area,Random Forest,0,annual_precip_in,0.5958295273392661
+C,weekly,Spatial,Manured area,Random Forest,0,manured_pct,-2.9605947323337506e-16
+C,weekly,Spatial,Manured area,XGBoost,0,som_mean,0.0
+C,weekly,Spatial,Manured area,XGBoost,0,annual_precip_in,0.5485098098058748
+C,weekly,Spatial,Manured area,XGBoost,0,manured_pct,0.0
+C,weekly,Spatial,Both,Ridge Regression,0,som_mean,0.0
+C,weekly,Spatial,Both,Ridge Regression,0,annual_precip_in,-5.921189464667501e-16
+C,weekly,Spatial,Both,Ridge Regression,0,cropped_pct,0.0
+C,weekly,Spatial,Both,Ridge Regression,0,manured_pct,0.0
+C,weekly,Spatial,Both,Random Forest,0,som_mean,7.401486830834377e-16
+C,weekly,Spatial,Both,Random Forest,0,annual_precip_in,0.6154596762626835
+C,weekly,Spatial,Both,Random Forest,0,cropped_pct,1.4802973661668753e-16
+C,weekly,Spatial,Both,Random Forest,0,manured_pct,0.0
+C,weekly,Spatial,Both,XGBoost,0,som_mean,0.0
+C,weekly,Spatial,Both,XGBoost,0,annual_precip_in,0.4943212011900961
+C,weekly,Spatial,Both,XGBoost,0,cropped_pct,0.0
+C,weekly,Spatial,Both,XGBoost,0,manured_pct,0.0
+C,weekly,Spatial,Cropped area,Ridge Regression,1,som_mean,0.0
+C,weekly,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,-0.09545987093749127
+C,weekly,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.0
+C,weekly,Spatial,Cropped area,Random Forest,1,som_mean,0.0
+C,weekly,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.9894048170153246
+C,weekly,Spatial,Cropped area,Random Forest,1,cropped_pct,0.0
+C,weekly,Spatial,Cropped area,XGBoost,1,som_mean,0.0
+C,weekly,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.8600108200896677
+C,weekly,Spatial,Cropped area,XGBoost,1,cropped_pct,0.0
+C,weekly,Spatial,Manured area,Ridge Regression,1,som_mean,0.0
+C,weekly,Spatial,Manured area,Ridge Regression,1,annual_precip_in,-0.10241998859112773
+C,weekly,Spatial,Manured area,Ridge Regression,1,manured_pct,0.0
+C,weekly,Spatial,Manured area,Random Forest,1,som_mean,-1.4802973661668753e-16
+C,weekly,Spatial,Manured area,Random Forest,1,annual_precip_in,0.8667808218065093
+C,weekly,Spatial,Manured area,Random Forest,1,manured_pct,0.0
+C,weekly,Spatial,Manured area,XGBoost,1,som_mean,0.0
+C,weekly,Spatial,Manured area,XGBoost,1,annual_precip_in,0.7370025595917472
+C,weekly,Spatial,Manured area,XGBoost,1,manured_pct,0.0
+C,weekly,Spatial,Both,Ridge Regression,1,som_mean,0.0
+C,weekly,Spatial,Both,Ridge Regression,1,annual_precip_in,-0.10390226140470323
+C,weekly,Spatial,Both,Ridge Regression,1,cropped_pct,0.0
+C,weekly,Spatial,Both,Ridge Regression,1,manured_pct,0.0
+C,weekly,Spatial,Both,Random Forest,1,som_mean,0.0
+C,weekly,Spatial,Both,Random Forest,1,annual_precip_in,0.8035733875918215
+C,weekly,Spatial,Both,Random Forest,1,cropped_pct,0.0
+C,weekly,Spatial,Both,Random Forest,1,manured_pct,0.0
+C,weekly,Spatial,Both,XGBoost,1,som_mean,0.0
+C,weekly,Spatial,Both,XGBoost,1,annual_precip_in,0.7926790126869543
+C,weekly,Spatial,Both,XGBoost,1,cropped_pct,0.0
+C,weekly,Spatial,Both,XGBoost,1,manured_pct,0.0
+C,weekly,Spatial,Cropped area,Ridge Regression,2,som_mean,-0.006629868052833239
+C,weekly,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.26608535946533224
+C,weekly,Spatial,Cropped area,Ridge Regression,2,cropped_pct,-0.053925830675263985
+C,weekly,Spatial,Cropped area,Random Forest,2,som_mean,-0.053189279216876294
+C,weekly,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.4321688651530347
+C,weekly,Spatial,Cropped area,Random Forest,2,cropped_pct,-0.0055461210340583085
+C,weekly,Spatial,Cropped area,XGBoost,2,som_mean,0.086621356703341
+C,weekly,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.4237013578264328
+C,weekly,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+C,weekly,Spatial,Manured area,Ridge Regression,2,som_mean,0.031111561249077546
+C,weekly,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.25072823943497635
+C,weekly,Spatial,Manured area,Ridge Regression,2,manured_pct,-0.0143366962694819
+C,weekly,Spatial,Manured area,Random Forest,2,som_mean,-0.01414533961285791
+C,weekly,Spatial,Manured area,Random Forest,2,annual_precip_in,0.4569298436354979
+C,weekly,Spatial,Manured area,Random Forest,2,manured_pct,0.0
+C,weekly,Spatial,Manured area,XGBoost,2,som_mean,0.08561276486675477
+C,weekly,Spatial,Manured area,XGBoost,2,annual_precip_in,0.42296581201757516
+C,weekly,Spatial,Manured area,XGBoost,2,manured_pct,0.0
+C,weekly,Spatial,Both,Ridge Regression,2,som_mean,0.004179439883126523
+C,weekly,Spatial,Both,Ridge Regression,2,annual_precip_in,0.26417281074829385
+C,weekly,Spatial,Both,Ridge Regression,2,cropped_pct,-0.04110500363568045
+C,weekly,Spatial,Both,Ridge Regression,2,manured_pct,-0.005144729932401078
+C,weekly,Spatial,Both,Random Forest,2,som_mean,-0.016978367953642454
+C,weekly,Spatial,Both,Random Forest,2,annual_precip_in,0.4505283472583013
+C,weekly,Spatial,Both,Random Forest,2,cropped_pct,0.0018645274320204426
+C,weekly,Spatial,Both,Random Forest,2,manured_pct,2.9605947323337506e-16
+C,weekly,Spatial,Both,XGBoost,2,som_mean,0.086621356703341
+C,weekly,Spatial,Both,XGBoost,2,annual_precip_in,0.4237013578264328
+C,weekly,Spatial,Both,XGBoost,2,cropped_pct,0.0
+C,weekly,Spatial,Both,XGBoost,2,manured_pct,0.0
+C,weekly,Spatial,Cropped area,Ridge Regression,3,som_mean,0.0
+C,weekly,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,-2.3684757858670005e-15
+C,weekly,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.0
+C,weekly,Spatial,Cropped area,Random Forest,3,som_mean,8.881784197001252e-16
+C,weekly,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.20763727690517486
+C,weekly,Spatial,Cropped area,Random Forest,3,cropped_pct,8.881784197001252e-16
+C,weekly,Spatial,Cropped area,XGBoost,3,som_mean,0.0
+C,weekly,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.1466206656547837
+C,weekly,Spatial,Cropped area,XGBoost,3,cropped_pct,0.0
+C,weekly,Spatial,Manured area,Ridge Regression,3,som_mean,0.0
+C,weekly,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.34533426755532687
+C,weekly,Spatial,Manured area,Ridge Regression,3,manured_pct,0.0
+C,weekly,Spatial,Manured area,Random Forest,3,som_mean,4.440892098500626e-16
+C,weekly,Spatial,Manured area,Random Forest,3,annual_precip_in,-0.016913159183307602
+C,weekly,Spatial,Manured area,Random Forest,3,manured_pct,4.440892098500626e-16
+C,weekly,Spatial,Manured area,XGBoost,3,som_mean,0.0
+C,weekly,Spatial,Manured area,XGBoost,3,annual_precip_in,0.2184806755252738
+C,weekly,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+C,weekly,Spatial,Both,Ridge Regression,3,som_mean,0.0
+C,weekly,Spatial,Both,Ridge Regression,3,annual_precip_in,0.0
+C,weekly,Spatial,Both,Ridge Regression,3,cropped_pct,0.0
+C,weekly,Spatial,Both,Ridge Regression,3,manured_pct,0.0
+C,weekly,Spatial,Both,Random Forest,3,som_mean,1.4802973661668753e-16
+C,weekly,Spatial,Both,Random Forest,3,annual_precip_in,-0.023441798548788473
+C,weekly,Spatial,Both,Random Forest,3,cropped_pct,-1.4802973661668753e-16
+C,weekly,Spatial,Both,Random Forest,3,manured_pct,0.0
+C,weekly,Spatial,Both,XGBoost,3,som_mean,0.0
+C,weekly,Spatial,Both,XGBoost,3,annual_precip_in,0.2184806755252738
+C,weekly,Spatial,Both,XGBoost,3,cropped_pct,0.0
+C,weekly,Spatial,Both,XGBoost,3,manured_pct,0.0
+C,weekly,Temporal,Cropped area,Ridge Regression,0,som_mean,0.06004450027198279
+C,weekly,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.026784860034277713
+C,weekly,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.007946822731078088
+C,weekly,Temporal,Cropped area,Random Forest,0,som_mean,0.07545779951100418
+C,weekly,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.004135680530560275
+C,weekly,Temporal,Cropped area,Random Forest,0,cropped_pct,-0.0075111602654261604
+C,weekly,Temporal,Cropped area,XGBoost,0,som_mean,0.14345461979940222
+C,weekly,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.4077948821652428
+C,weekly,Temporal,Cropped area,XGBoost,0,cropped_pct,0.10086865988011577
+C,weekly,Temporal,Manured area,Ridge Regression,0,som_mean,-0.037293415201471745
+C,weekly,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.0284555886673461
+C,weekly,Temporal,Manured area,Ridge Regression,0,manured_pct,0.18951206165389145
+C,weekly,Temporal,Manured area,Random Forest,0,som_mean,-0.022881826551673257
+C,weekly,Temporal,Manured area,Random Forest,0,annual_precip_in,0.07478400612674345
+C,weekly,Temporal,Manured area,Random Forest,0,manured_pct,0.39530416872797386
+C,weekly,Temporal,Manured area,XGBoost,0,som_mean,0.07039651123765249
+C,weekly,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.3521096323179753
+C,weekly,Temporal,Manured area,XGBoost,0,manured_pct,0.526850213352359
+C,weekly,Temporal,Both,Ridge Regression,0,som_mean,-0.05837776974019704
+C,weekly,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.024036015317583963
+C,weekly,Temporal,Both,Ridge Regression,0,cropped_pct,0.03383470186327623
+C,weekly,Temporal,Both,Ridge Regression,0,manured_pct,0.26546270344245776
+C,weekly,Temporal,Both,Random Forest,0,som_mean,-0.00907715122565674
+C,weekly,Temporal,Both,Random Forest,0,annual_precip_in,0.06388331669981717
+C,weekly,Temporal,Both,Random Forest,0,cropped_pct,0.004679622637047427
+C,weekly,Temporal,Both,Random Forest,0,manured_pct,0.401351523066392
+C,weekly,Temporal,Both,XGBoost,0,som_mean,0.034445612622440315
+C,weekly,Temporal,Both,XGBoost,0,annual_precip_in,-0.3163784068175601
+C,weekly,Temporal,Both,XGBoost,0,cropped_pct,0.014421255665123608
+C,weekly,Temporal,Both,XGBoost,0,manured_pct,0.6282486038008136
+C,weekly,Temporal,Cropped area,Ridge Regression,1,som_mean,0.09281044980043147
+C,weekly,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,-0.0001826408212658078
+C,weekly,Temporal,Cropped area,Ridge Regression,1,cropped_pct,-0.002765089971700293
+C,weekly,Temporal,Cropped area,Random Forest,1,som_mean,0.04396047050141819
+C,weekly,Temporal,Cropped area,Random Forest,1,annual_precip_in,-0.10794353827289067
+C,weekly,Temporal,Cropped area,Random Forest,1,cropped_pct,0.045886715568273985
+C,weekly,Temporal,Cropped area,XGBoost,1,som_mean,0.2475174240416882
+C,weekly,Temporal,Cropped area,XGBoost,1,annual_precip_in,-0.07593522617516586
+C,weekly,Temporal,Cropped area,XGBoost,1,cropped_pct,0.07170305894790745
+C,weekly,Temporal,Manured area,Ridge Regression,1,som_mean,0.0031154490197310794
+C,weekly,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.0069250645664706845
+C,weekly,Temporal,Manured area,Ridge Regression,1,manured_pct,0.2453239886769801
+C,weekly,Temporal,Manured area,Random Forest,1,som_mean,-0.08562130448022165
+C,weekly,Temporal,Manured area,Random Forest,1,annual_precip_in,-0.12292529355324507
+C,weekly,Temporal,Manured area,Random Forest,1,manured_pct,0.7553056369058351
+C,weekly,Temporal,Manured area,XGBoost,1,som_mean,-0.023033978742818057
+C,weekly,Temporal,Manured area,XGBoost,1,annual_precip_in,-0.15171776618030522
+C,weekly,Temporal,Manured area,XGBoost,1,manured_pct,0.40225213423030476
+C,weekly,Temporal,Both,Ridge Regression,1,som_mean,0.005606144704244216
+C,weekly,Temporal,Both,Ridge Regression,1,annual_precip_in,0.02795966900394505
+C,weekly,Temporal,Both,Ridge Regression,1,cropped_pct,0.03786160124895247
+C,weekly,Temporal,Both,Ridge Regression,1,manured_pct,0.3881387694274772
+C,weekly,Temporal,Both,Random Forest,1,som_mean,-0.0335057895667091
+C,weekly,Temporal,Both,Random Forest,1,annual_precip_in,-0.07154356777755606
+C,weekly,Temporal,Both,Random Forest,1,cropped_pct,-0.04971829518102178
+C,weekly,Temporal,Both,Random Forest,1,manured_pct,0.6125008183215984
+C,weekly,Temporal,Both,XGBoost,1,som_mean,-0.021217224546188056
+C,weekly,Temporal,Both,XGBoost,1,annual_precip_in,-0.14572116421762335
+C,weekly,Temporal,Both,XGBoost,1,cropped_pct,0.00536301647892401
+C,weekly,Temporal,Both,XGBoost,1,manured_pct,0.38532989334953555
+A,monthly,Spatial,Cropped area,Ridge Regression,0,som_mean,0.021483317290333332
+A,monthly,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.03336058185489558
+A,monthly,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.1209509735628879
+A,monthly,Spatial,Cropped area,Random Forest,0,som_mean,0.0
+A,monthly,Spatial,Cropped area,Random Forest,0,annual_precip_in,0.12242385906626119
+A,monthly,Spatial,Cropped area,Random Forest,0,cropped_pct,0.20643402090981589
+A,monthly,Spatial,Cropped area,XGBoost,0,som_mean,-0.01908132201744091
+A,monthly,Spatial,Cropped area,XGBoost,0,annual_precip_in,0.0800840703700616
+A,monthly,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+A,monthly,Spatial,Manured area,Ridge Regression,0,som_mean,0.001078530088465109
+A,monthly,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.04145930400651195
+A,monthly,Spatial,Manured area,Ridge Regression,0,manured_pct,0.0942293705720898
+A,monthly,Spatial,Manured area,Random Forest,0,som_mean,0.0
+A,monthly,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.03298014766834371
+A,monthly,Spatial,Manured area,Random Forest,0,manured_pct,-0.0413947346726952
+A,monthly,Spatial,Manured area,XGBoost,0,som_mean,-0.06288419923555273
+A,monthly,Spatial,Manured area,XGBoost,0,annual_precip_in,-0.04015656219504068
+A,monthly,Spatial,Manured area,XGBoost,0,manured_pct,-0.0036252542065290014
+A,monthly,Spatial,Both,Ridge Regression,0,som_mean,-0.0005026476117378683
+A,monthly,Spatial,Both,Ridge Regression,0,annual_precip_in,0.0498754172376897
+A,monthly,Spatial,Both,Ridge Regression,0,cropped_pct,0.087946482201116
+A,monthly,Spatial,Both,Ridge Regression,0,manured_pct,0.13279605538758243
+A,monthly,Spatial,Both,Random Forest,0,som_mean,-2.9605947323337506e-16
+A,monthly,Spatial,Both,Random Forest,0,annual_precip_in,0.025223296842253884
+A,monthly,Spatial,Both,Random Forest,0,cropped_pct,0.07825331251132879
+A,monthly,Spatial,Both,Random Forest,0,manured_pct,0.0045908165262106655
+A,monthly,Spatial,Both,XGBoost,0,som_mean,0.0056379599600477155
+A,monthly,Spatial,Both,XGBoost,0,annual_precip_in,0.012593515955277764
+A,monthly,Spatial,Both,XGBoost,0,cropped_pct,0.0
+A,monthly,Spatial,Both,XGBoost,0,manured_pct,-0.0006748030644766109
+A,monthly,Spatial,Cropped area,Ridge Regression,1,som_mean,0.008062314068568574
+A,monthly,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,0.09603043552105965
+A,monthly,Spatial,Cropped area,Ridge Regression,1,cropped_pct,-2.6538677757296607e-05
+A,monthly,Spatial,Cropped area,Random Forest,1,som_mean,0.08127219094042533
+A,monthly,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.48105238578361026
+A,monthly,Spatial,Cropped area,Random Forest,1,cropped_pct,-0.001445129686276007
+A,monthly,Spatial,Cropped area,XGBoost,1,som_mean,0.004357091094071268
+A,monthly,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.3087627989925732
+A,monthly,Spatial,Cropped area,XGBoost,1,cropped_pct,-0.012435897595464743
+A,monthly,Spatial,Manured area,Ridge Regression,1,som_mean,-0.000940736102275963
+A,monthly,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.20152511455356725
+A,monthly,Spatial,Manured area,Ridge Regression,1,manured_pct,0.0035819174720690405
+A,monthly,Spatial,Manured area,Random Forest,1,som_mean,0.0045280741763572925
+A,monthly,Spatial,Manured area,Random Forest,1,annual_precip_in,0.26807199710344837
+A,monthly,Spatial,Manured area,Random Forest,1,manured_pct,-0.019779707314687034
+A,monthly,Spatial,Manured area,XGBoost,1,som_mean,-0.012815833184535977
+A,monthly,Spatial,Manured area,XGBoost,1,annual_precip_in,0.32513318489198334
+A,monthly,Spatial,Manured area,XGBoost,1,manured_pct,0.037174773307503774
+A,monthly,Spatial,Both,Ridge Regression,1,som_mean,-0.009336022888137693
+A,monthly,Spatial,Both,Ridge Regression,1,annual_precip_in,0.21727322892666848
+A,monthly,Spatial,Both,Ridge Regression,1,cropped_pct,0.0312812156701631
+A,monthly,Spatial,Both,Ridge Regression,1,manured_pct,0.025549354491228193
+A,monthly,Spatial,Both,Random Forest,1,som_mean,0.012523447795985762
+A,monthly,Spatial,Both,Random Forest,1,annual_precip_in,0.409609739136571
+A,monthly,Spatial,Both,Random Forest,1,cropped_pct,0.00023929688990017203
+A,monthly,Spatial,Both,Random Forest,1,manured_pct,0.0011270197395904329
+A,monthly,Spatial,Both,XGBoost,1,som_mean,-0.004527489424999587
+A,monthly,Spatial,Both,XGBoost,1,annual_precip_in,0.3508360539894495
+A,monthly,Spatial,Both,XGBoost,1,cropped_pct,-0.001199498688433535
+A,monthly,Spatial,Both,XGBoost,1,manured_pct,0.11341395662928229
+A,monthly,Spatial,Cropped area,Ridge Regression,2,som_mean,0.07820001543823658
+A,monthly,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.023964120919571563
+A,monthly,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.08052701854726833
+A,monthly,Spatial,Cropped area,Random Forest,2,som_mean,0.0
+A,monthly,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.7890939586870432
+A,monthly,Spatial,Cropped area,Random Forest,2,cropped_pct,-0.006553764752604903
+A,monthly,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+A,monthly,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.3980254812955586
+A,monthly,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+A,monthly,Spatial,Manured area,Ridge Regression,2,som_mean,0.044310629981473205
+A,monthly,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.021596845153185978
+A,monthly,Spatial,Manured area,Ridge Regression,2,manured_pct,0.28193241656733176
+A,monthly,Spatial,Manured area,Random Forest,2,som_mean,-4.440892098500626e-16
+A,monthly,Spatial,Manured area,Random Forest,2,annual_precip_in,0.9512951431366531
+A,monthly,Spatial,Manured area,Random Forest,2,manured_pct,0.1742473065239277
+A,monthly,Spatial,Manured area,XGBoost,2,som_mean,0.0
+A,monthly,Spatial,Manured area,XGBoost,2,annual_precip_in,0.7180846983571962
+A,monthly,Spatial,Manured area,XGBoost,2,manured_pct,0.1010058287497236
+A,monthly,Spatial,Both,Ridge Regression,2,som_mean,0.008001918665375326
+A,monthly,Spatial,Both,Ridge Regression,2,annual_precip_in,0.020666903118229978
+A,monthly,Spatial,Both,Ridge Regression,2,cropped_pct,0.06062748590219158
+A,monthly,Spatial,Both,Ridge Regression,2,manured_pct,0.3074815068248589
+A,monthly,Spatial,Both,Random Forest,2,som_mean,0.0
+A,monthly,Spatial,Both,Random Forest,2,annual_precip_in,0.9192854453954342
+A,monthly,Spatial,Both,Random Forest,2,cropped_pct,0.0009271225099274361
+A,monthly,Spatial,Both,Random Forest,2,manured_pct,0.1492374047363462
+A,monthly,Spatial,Both,XGBoost,2,som_mean,0.0
+A,monthly,Spatial,Both,XGBoost,2,annual_precip_in,0.5541029771877054
+A,monthly,Spatial,Both,XGBoost,2,cropped_pct,0.0
+A,monthly,Spatial,Both,XGBoost,2,manured_pct,0.10488747321766805
+A,monthly,Spatial,Cropped area,Ridge Regression,3,som_mean,0.03490862346793403
+A,monthly,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.19666423498586175
+A,monthly,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.06845540506513596
+A,monthly,Spatial,Cropped area,Random Forest,3,som_mean,-0.023200968707856557
+A,monthly,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.4345200446367457
+A,monthly,Spatial,Cropped area,Random Forest,3,cropped_pct,-0.004098347193312997
+A,monthly,Spatial,Cropped area,XGBoost,3,som_mean,-0.0006083924649125846
+A,monthly,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.37871279751308967
+A,monthly,Spatial,Cropped area,XGBoost,3,cropped_pct,0.014048241305668618
+A,monthly,Spatial,Manured area,Ridge Regression,3,som_mean,6.8217779138161445e-06
+A,monthly,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.13851129393443365
+A,monthly,Spatial,Manured area,Ridge Regression,3,manured_pct,0.06553433463955145
+A,monthly,Spatial,Manured area,Random Forest,3,som_mean,-0.04010933599449936
+A,monthly,Spatial,Manured area,Random Forest,3,annual_precip_in,0.52920260503004
+A,monthly,Spatial,Manured area,Random Forest,3,manured_pct,-0.007741935700806242
+A,monthly,Spatial,Manured area,XGBoost,3,som_mean,-0.0044501146092145545
+A,monthly,Spatial,Manured area,XGBoost,3,annual_precip_in,0.4221117986041354
+A,monthly,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+A,monthly,Spatial,Both,Ridge Regression,3,som_mean,-0.029665367778465068
+A,monthly,Spatial,Both,Ridge Regression,3,annual_precip_in,0.16252309589209726
+A,monthly,Spatial,Both,Ridge Regression,3,cropped_pct,0.09155141372615712
+A,monthly,Spatial,Both,Ridge Regression,3,manured_pct,0.06432880888918158
+A,monthly,Spatial,Both,Random Forest,3,som_mean,-0.03745177785473149
+A,monthly,Spatial,Both,Random Forest,3,annual_precip_in,0.5175158973051514
+A,monthly,Spatial,Both,Random Forest,3,cropped_pct,-0.0012372506774485832
+A,monthly,Spatial,Both,Random Forest,3,manured_pct,-0.004412444380775297
+A,monthly,Spatial,Both,XGBoost,3,som_mean,-0.006164845778171557
+A,monthly,Spatial,Both,XGBoost,3,annual_precip_in,0.434905759694201
+A,monthly,Spatial,Both,XGBoost,3,cropped_pct,-0.0065056682627404605
+A,monthly,Spatial,Both,XGBoost,3,manured_pct,0.0
+A,monthly,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+A,monthly,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.055557564368340064
+A,monthly,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+A,monthly,Spatial,Cropped area,Random Forest,4,som_mean,0.0
+A,monthly,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.49578125216101493
+A,monthly,Spatial,Cropped area,Random Forest,4,cropped_pct,0.0
+A,monthly,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+A,monthly,Spatial,Cropped area,XGBoost,4,annual_precip_in,0.21752675823663678
+A,monthly,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+A,monthly,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+A,monthly,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.26332919937538835
+A,monthly,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+A,monthly,Spatial,Manured area,Random Forest,4,som_mean,7.401486830834377e-17
+A,monthly,Spatial,Manured area,Random Forest,4,annual_precip_in,0.7235168888310257
+A,monthly,Spatial,Manured area,Random Forest,4,manured_pct,0.0
+A,monthly,Spatial,Manured area,XGBoost,4,som_mean,0.0
+A,monthly,Spatial,Manured area,XGBoost,4,annual_precip_in,0.26518993387297646
+A,monthly,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+A,monthly,Spatial,Both,Ridge Regression,4,som_mean,0.0
+A,monthly,Spatial,Both,Ridge Regression,4,annual_precip_in,-1.1842378929335002e-15
+A,monthly,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+A,monthly,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+A,monthly,Spatial,Both,Random Forest,4,som_mean,7.401486830834377e-17
+A,monthly,Spatial,Both,Random Forest,4,annual_precip_in,0.704612865479699
+A,monthly,Spatial,Both,Random Forest,4,cropped_pct,7.401486830834377e-17
+A,monthly,Spatial,Both,Random Forest,4,manured_pct,1.4802973661668753e-16
+A,monthly,Spatial,Both,XGBoost,4,som_mean,0.0
+A,monthly,Spatial,Both,XGBoost,4,annual_precip_in,0.3888223718436267
+A,monthly,Spatial,Both,XGBoost,4,cropped_pct,0.0
+A,monthly,Spatial,Both,XGBoost,4,manured_pct,0.0
+A,monthly,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+A,monthly,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,0.049716085121635466
+A,monthly,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+A,monthly,Spatial,Cropped area,Random Forest,5,som_mean,4.440892098500626e-16
+A,monthly,Spatial,Cropped area,Random Forest,5,annual_precip_in,0.3647471928283735
+A,monthly,Spatial,Cropped area,Random Forest,5,cropped_pct,1.4802973661668753e-16
+A,monthly,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+A,monthly,Spatial,Cropped area,XGBoost,5,annual_precip_in,0.19965597424052448
+A,monthly,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+A,monthly,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+A,monthly,Spatial,Manured area,Ridge Regression,5,annual_precip_in,0.0595681713682931
+A,monthly,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+A,monthly,Spatial,Manured area,Random Forest,5,som_mean,0.0
+A,monthly,Spatial,Manured area,Random Forest,5,annual_precip_in,0.2617127645264947
+A,monthly,Spatial,Manured area,Random Forest,5,manured_pct,0.0
+A,monthly,Spatial,Manured area,XGBoost,5,som_mean,0.0
+A,monthly,Spatial,Manured area,XGBoost,5,annual_precip_in,0.1577659753743048
+A,monthly,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+A,monthly,Spatial,Both,Ridge Regression,5,som_mean,0.0
+A,monthly,Spatial,Both,Ridge Regression,5,annual_precip_in,0.13503336442613945
+A,monthly,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+A,monthly,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+A,monthly,Spatial,Both,Random Forest,5,som_mean,-1.4802973661668753e-16
+A,monthly,Spatial,Both,Random Forest,5,annual_precip_in,0.3404332153101235
+A,monthly,Spatial,Both,Random Forest,5,cropped_pct,-4.440892098500626e-16
+A,monthly,Spatial,Both,Random Forest,5,manured_pct,-4.440892098500626e-16
+A,monthly,Spatial,Both,XGBoost,5,som_mean,0.0
+A,monthly,Spatial,Both,XGBoost,5,annual_precip_in,0.200003582055853
+A,monthly,Spatial,Both,XGBoost,5,cropped_pct,0.0
+A,monthly,Spatial,Both,XGBoost,5,manured_pct,0.0
+A,monthly,Temporal,Cropped area,Ridge Regression,0,som_mean,0.04026967735950452
+A,monthly,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.021876891258196213
+A,monthly,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.005599415454307237
+A,monthly,Temporal,Cropped area,Random Forest,0,som_mean,0.14968081057856578
+A,monthly,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.2747244148805583
+A,monthly,Temporal,Cropped area,Random Forest,0,cropped_pct,0.24115761158693397
+A,monthly,Temporal,Cropped area,XGBoost,0,som_mean,0.2335293535513235
+A,monthly,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.2179955154245213
+A,monthly,Temporal,Cropped area,XGBoost,0,cropped_pct,0.07336511974473847
+A,monthly,Temporal,Manured area,Ridge Regression,0,som_mean,0.008934149810840175
+A,monthly,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.006402895604863031
+A,monthly,Temporal,Manured area,Ridge Regression,0,manured_pct,0.13788730680198094
+A,monthly,Temporal,Manured area,Random Forest,0,som_mean,-0.023553641927015256
+A,monthly,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.16837900962639907
+A,monthly,Temporal,Manured area,Random Forest,0,manured_pct,0.4210529984384778
+A,monthly,Temporal,Manured area,XGBoost,0,som_mean,0.049410253008507134
+A,monthly,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.1730744335029429
+A,monthly,Temporal,Manured area,XGBoost,0,manured_pct,0.31592805721441586
+A,monthly,Temporal,Both,Ridge Regression,0,som_mean,-0.004986838853573872
+A,monthly,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.008932529020048227
+A,monthly,Temporal,Both,Ridge Regression,0,cropped_pct,0.012372990203511236
+A,monthly,Temporal,Both,Ridge Regression,0,manured_pct,0.18234019470863258
+A,monthly,Temporal,Both,Random Forest,0,som_mean,-0.014181307055786204
+A,monthly,Temporal,Both,Random Forest,0,annual_precip_in,-0.18909415655764553
+A,monthly,Temporal,Both,Random Forest,0,cropped_pct,-0.005297106325216738
+A,monthly,Temporal,Both,Random Forest,0,manured_pct,0.4107894441187039
+A,monthly,Temporal,Both,XGBoost,0,som_mean,0.01995215167443032
+A,monthly,Temporal,Both,XGBoost,0,annual_precip_in,-0.18258201020935783
+A,monthly,Temporal,Both,XGBoost,0,cropped_pct,0.015030288498682745
+A,monthly,Temporal,Both,XGBoost,0,manured_pct,0.344662903445682
+A,monthly,Temporal,Cropped area,Ridge Regression,1,som_mean,0.12060595150789188
+A,monthly,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.028400798164014123
+A,monthly,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.09589419723427743
+A,monthly,Temporal,Cropped area,Random Forest,1,som_mean,0.4996157609486291
+A,monthly,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.03772617960621716
+A,monthly,Temporal,Cropped area,Random Forest,1,cropped_pct,0.0439929651050357
+A,monthly,Temporal,Cropped area,XGBoost,1,som_mean,0.4398063799323239
+A,monthly,Temporal,Cropped area,XGBoost,1,annual_precip_in,0.19127763369179288
+A,monthly,Temporal,Cropped area,XGBoost,1,cropped_pct,-0.00953494598774037
+A,monthly,Temporal,Manured area,Ridge Regression,1,som_mean,0.01193006545507247
+A,monthly,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.01197506711384492
+A,monthly,Temporal,Manured area,Ridge Regression,1,manured_pct,0.20924037602231196
+A,monthly,Temporal,Manured area,Random Forest,1,som_mean,0.043844745102986714
+A,monthly,Temporal,Manured area,Random Forest,1,annual_precip_in,0.0176037152578646
+A,monthly,Temporal,Manured area,Random Forest,1,manured_pct,0.6851505321773957
+A,monthly,Temporal,Manured area,XGBoost,1,som_mean,-0.00939482626299141
+A,monthly,Temporal,Manured area,XGBoost,1,annual_precip_in,0.04096038438968167
+A,monthly,Temporal,Manured area,XGBoost,1,manured_pct,0.46767564748484053
+A,monthly,Temporal,Both,Ridge Regression,1,som_mean,0.003048893700036359
+A,monthly,Temporal,Both,Ridge Regression,1,annual_precip_in,0.026074907546629777
+A,monthly,Temporal,Both,Ridge Regression,1,cropped_pct,0.14306971438173757
+A,monthly,Temporal,Both,Ridge Regression,1,manured_pct,0.3948576386143247
+A,monthly,Temporal,Both,Random Forest,1,som_mean,-0.028516697865461776
+A,monthly,Temporal,Both,Random Forest,1,annual_precip_in,0.003343397561735776
+A,monthly,Temporal,Both,Random Forest,1,cropped_pct,-0.009756670522346115
+A,monthly,Temporal,Both,Random Forest,1,manured_pct,0.6677623325379506
+A,monthly,Temporal,Both,XGBoost,1,som_mean,-0.009305520898718425
+A,monthly,Temporal,Both,XGBoost,1,annual_precip_in,0.1312403238303026
+A,monthly,Temporal,Both,XGBoost,1,cropped_pct,-0.014445544024290472
+A,monthly,Temporal,Both,XGBoost,1,manured_pct,0.5685492574944134
+B,monthly,Spatial,Cropped area,Ridge Regression,0,som_mean,-0.003612878596840859
+B,monthly,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.09807003956131617
+B,monthly,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.017417489950300197
+B,monthly,Spatial,Cropped area,Random Forest,0,som_mean,4.440892098500626e-16
+B,monthly,Spatial,Cropped area,Random Forest,0,annual_precip_in,-0.08740181097945528
+B,monthly,Spatial,Cropped area,Random Forest,0,cropped_pct,-0.0024647613523690972
+B,monthly,Spatial,Cropped area,XGBoost,0,som_mean,-0.00243060172550269
+B,monthly,Spatial,Cropped area,XGBoost,0,annual_precip_in,-0.008878328691211893
+B,monthly,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+B,monthly,Spatial,Manured area,Ridge Regression,0,som_mean,-0.005096766453283792
+B,monthly,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.16327179677345707
+B,monthly,Spatial,Manured area,Ridge Regression,0,manured_pct,-0.09188244968487587
+B,monthly,Spatial,Manured area,Random Forest,0,som_mean,0.0
+B,monthly,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.2663486885470814
+B,monthly,Spatial,Manured area,Random Forest,0,manured_pct,-0.04730186305399986
+B,monthly,Spatial,Manured area,XGBoost,0,som_mean,-0.05013429929339693
+B,monthly,Spatial,Manured area,XGBoost,0,annual_precip_in,-0.10410824318262331
+B,monthly,Spatial,Manured area,XGBoost,0,manured_pct,0.0
+B,monthly,Spatial,Both,Ridge Regression,0,som_mean,0.0007702741238785707
+B,monthly,Spatial,Both,Ridge Regression,0,annual_precip_in,0.17841254911217153
+B,monthly,Spatial,Both,Ridge Regression,0,cropped_pct,0.03175036525086986
+B,monthly,Spatial,Both,Ridge Regression,0,manured_pct,-0.055370675747070365
+B,monthly,Spatial,Both,Random Forest,0,som_mean,0.0
+B,monthly,Spatial,Both,Random Forest,0,annual_precip_in,-0.13465600579177636
+B,monthly,Spatial,Both,Random Forest,0,cropped_pct,0.003746685005642606
+B,monthly,Spatial,Both,Random Forest,0,manured_pct,-0.03853781212679349
+B,monthly,Spatial,Both,XGBoost,0,som_mean,-0.025833029595632606
+B,monthly,Spatial,Both,XGBoost,0,annual_precip_in,-0.016871682035519402
+B,monthly,Spatial,Both,XGBoost,0,cropped_pct,0.0
+B,monthly,Spatial,Both,XGBoost,0,manured_pct,0.0
+B,monthly,Spatial,Cropped area,Ridge Regression,1,som_mean,0.007775518859947687
+B,monthly,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,0.08439688937324015
+B,monthly,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.006476995279254716
+B,monthly,Spatial,Cropped area,Random Forest,1,som_mean,0.06865691786304466
+B,monthly,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.5220195180007433
+B,monthly,Spatial,Cropped area,Random Forest,1,cropped_pct,-0.0011279097213862481
+B,monthly,Spatial,Cropped area,XGBoost,1,som_mean,0.003375240618904337
+B,monthly,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.31805917372005865
+B,monthly,Spatial,Cropped area,XGBoost,1,cropped_pct,-0.007199269410671653
+B,monthly,Spatial,Manured area,Ridge Regression,1,som_mean,-0.000683670509346109
+B,monthly,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.19475939457889302
+B,monthly,Spatial,Manured area,Ridge Regression,1,manured_pct,-0.055043554547589725
+B,monthly,Spatial,Manured area,Random Forest,1,som_mean,0.022874285719887144
+B,monthly,Spatial,Manured area,Random Forest,1,annual_precip_in,0.4147165064253997
+B,monthly,Spatial,Manured area,Random Forest,1,manured_pct,-0.004700448949094493
+B,monthly,Spatial,Manured area,XGBoost,1,som_mean,-0.02284897015341573
+B,monthly,Spatial,Manured area,XGBoost,1,annual_precip_in,0.2831312603543177
+B,monthly,Spatial,Manured area,XGBoost,1,manured_pct,0.08449625451905189
+B,monthly,Spatial,Both,Ridge Regression,1,som_mean,0.001032452188348465
+B,monthly,Spatial,Both,Ridge Regression,1,annual_precip_in,0.2183024192179257
+B,monthly,Spatial,Both,Ridge Regression,1,cropped_pct,0.032480897412555
+B,monthly,Spatial,Both,Ridge Regression,1,manured_pct,-0.042473749503905665
+B,monthly,Spatial,Both,Random Forest,1,som_mean,0.011636883872602125
+B,monthly,Spatial,Both,Random Forest,1,annual_precip_in,0.4239324951052447
+B,monthly,Spatial,Both,Random Forest,1,cropped_pct,-0.0006199886618693343
+B,monthly,Spatial,Both,Random Forest,1,manured_pct,-0.0016129974847024127
+B,monthly,Spatial,Both,XGBoost,1,som_mean,-0.02215592703138336
+B,monthly,Spatial,Both,XGBoost,1,annual_precip_in,0.30380843496805915
+B,monthly,Spatial,Both,XGBoost,1,cropped_pct,0.000169816154312367
+B,monthly,Spatial,Both,XGBoost,1,manured_pct,0.08466083717681509
+B,monthly,Spatial,Cropped area,Ridge Regression,2,som_mean,0.048371473960745114
+B,monthly,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.168560662518761
+B,monthly,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.030584105619525143
+B,monthly,Spatial,Cropped area,Random Forest,2,som_mean,-8.881784197001252e-16
+B,monthly,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.4674455368690511
+B,monthly,Spatial,Cropped area,Random Forest,2,cropped_pct,-0.007666125234211248
+B,monthly,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+B,monthly,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.5311273745938193
+B,monthly,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+B,monthly,Spatial,Manured area,Ridge Regression,2,som_mean,0.019522733469874282
+B,monthly,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.162564149960552
+B,monthly,Spatial,Manured area,Ridge Regression,2,manured_pct,0.18077257139884795
+B,monthly,Spatial,Manured area,Random Forest,2,som_mean,0.0
+B,monthly,Spatial,Manured area,Random Forest,2,annual_precip_in,0.6642633708772
+B,monthly,Spatial,Manured area,Random Forest,2,manured_pct,0.12329897294724528
+B,monthly,Spatial,Manured area,XGBoost,2,som_mean,0.0
+B,monthly,Spatial,Manured area,XGBoost,2,annual_precip_in,0.5933811190950334
+B,monthly,Spatial,Manured area,XGBoost,2,manured_pct,0.07750753877308947
+B,monthly,Spatial,Both,Ridge Regression,2,som_mean,0.003066106980219511
+B,monthly,Spatial,Both,Ridge Regression,2,annual_precip_in,0.1407049291884078
+B,monthly,Spatial,Both,Ridge Regression,2,cropped_pct,0.021591242905961334
+B,monthly,Spatial,Both,Ridge Regression,2,manured_pct,0.18562372030456883
+B,monthly,Spatial,Both,Random Forest,2,som_mean,0.0
+B,monthly,Spatial,Both,Random Forest,2,annual_precip_in,0.6460435375462982
+B,monthly,Spatial,Both,Random Forest,2,cropped_pct,0.0002842530868791826
+B,monthly,Spatial,Both,Random Forest,2,manured_pct,0.10685653220559432
+B,monthly,Spatial,Both,XGBoost,2,som_mean,0.0
+B,monthly,Spatial,Both,XGBoost,2,annual_precip_in,0.5515453693373171
+B,monthly,Spatial,Both,XGBoost,2,cropped_pct,0.0
+B,monthly,Spatial,Both,XGBoost,2,manured_pct,0.07539108543800932
+B,monthly,Spatial,Cropped area,Ridge Regression,3,som_mean,0.037081023452264716
+B,monthly,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.2271322685304494
+B,monthly,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.033339105611605614
+B,monthly,Spatial,Cropped area,Random Forest,3,som_mean,-0.00606570977901096
+B,monthly,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.4421564794708228
+B,monthly,Spatial,Cropped area,Random Forest,3,cropped_pct,-0.013617155952247995
+B,monthly,Spatial,Cropped area,XGBoost,3,som_mean,-0.003030727969275393
+B,monthly,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.396020558505428
+B,monthly,Spatial,Cropped area,XGBoost,3,cropped_pct,-0.0024813347845430065
+B,monthly,Spatial,Manured area,Ridge Regression,3,som_mean,-0.03561467178852803
+B,monthly,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.18225192465332865
+B,monthly,Spatial,Manured area,Ridge Regression,3,manured_pct,0.10888717049916903
+B,monthly,Spatial,Manured area,Random Forest,3,som_mean,-0.018522036440365913
+B,monthly,Spatial,Manured area,Random Forest,3,annual_precip_in,0.5078562556259604
+B,monthly,Spatial,Manured area,Random Forest,3,manured_pct,0.0028862706270875726
+B,monthly,Spatial,Manured area,XGBoost,3,som_mean,-0.02508885875676266
+B,monthly,Spatial,Manured area,XGBoost,3,annual_precip_in,0.4502793831667171
+B,monthly,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+B,monthly,Spatial,Both,Ridge Regression,3,som_mean,-0.03590365323963048
+B,monthly,Spatial,Both,Ridge Regression,3,annual_precip_in,0.18934577957229978
+B,monthly,Spatial,Both,Ridge Regression,3,cropped_pct,0.05617776131478284
+B,monthly,Spatial,Both,Ridge Regression,3,manured_pct,0.09985944923236027
+B,monthly,Spatial,Both,Random Forest,3,som_mean,-0.01583050732809606
+B,monthly,Spatial,Both,Random Forest,3,annual_precip_in,0.4969705349944998
+B,monthly,Spatial,Both,Random Forest,3,cropped_pct,-0.020893536283958774
+B,monthly,Spatial,Both,Random Forest,3,manured_pct,0.0013968183067749607
+B,monthly,Spatial,Both,XGBoost,3,som_mean,-0.004464567836788873
+B,monthly,Spatial,Both,XGBoost,3,annual_precip_in,0.4810291743102688
+B,monthly,Spatial,Both,XGBoost,3,cropped_pct,-0.018559959064641845
+B,monthly,Spatial,Both,XGBoost,3,manured_pct,0.0
+B,monthly,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+B,monthly,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.4464597071800336
+B,monthly,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+B,monthly,Spatial,Cropped area,Random Forest,4,som_mean,-1.4802973661668753e-16
+B,monthly,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.3577113989902602
+B,monthly,Spatial,Cropped area,Random Forest,4,cropped_pct,1.4802973661668753e-16
+B,monthly,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+B,monthly,Spatial,Cropped area,XGBoost,4,annual_precip_in,-0.04098845023451799
+B,monthly,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+B,monthly,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+B,monthly,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.41167205565379666
+B,monthly,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+B,monthly,Spatial,Manured area,Random Forest,4,som_mean,0.0
+B,monthly,Spatial,Manured area,Random Forest,4,annual_precip_in,0.8834179503909798
+B,monthly,Spatial,Manured area,Random Forest,4,manured_pct,1.4802973661668753e-16
+B,monthly,Spatial,Manured area,XGBoost,4,som_mean,0.0
+B,monthly,Spatial,Manured area,XGBoost,4,annual_precip_in,0.8230149188797998
+B,monthly,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+B,monthly,Spatial,Both,Ridge Regression,4,som_mean,0.0
+B,monthly,Spatial,Both,Ridge Regression,4,annual_precip_in,0.06009535660263943
+B,monthly,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+B,monthly,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+B,monthly,Spatial,Both,Random Forest,4,som_mean,0.0
+B,monthly,Spatial,Both,Random Forest,4,annual_precip_in,0.7677081813550236
+B,monthly,Spatial,Both,Random Forest,4,cropped_pct,2.9605947323337506e-16
+B,monthly,Spatial,Both,Random Forest,4,manured_pct,1.4802973661668753e-16
+B,monthly,Spatial,Both,XGBoost,4,som_mean,0.0
+B,monthly,Spatial,Both,XGBoost,4,annual_precip_in,0.8408511712730622
+B,monthly,Spatial,Both,XGBoost,4,cropped_pct,0.0
+B,monthly,Spatial,Both,XGBoost,4,manured_pct,0.0
+B,monthly,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+B,monthly,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,-0.12312694050372253
+B,monthly,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+B,monthly,Spatial,Cropped area,Random Forest,5,som_mean,-7.401486830834377e-16
+B,monthly,Spatial,Cropped area,Random Forest,5,annual_precip_in,-0.12802624080151137
+B,monthly,Spatial,Cropped area,Random Forest,5,cropped_pct,-5.921189464667501e-16
+B,monthly,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+B,monthly,Spatial,Cropped area,XGBoost,5,annual_precip_in,-0.04992266722165203
+B,monthly,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+B,monthly,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+B,monthly,Spatial,Manured area,Ridge Regression,5,annual_precip_in,-0.07661419744422145
+B,monthly,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+B,monthly,Spatial,Manured area,Random Forest,5,som_mean,0.0
+B,monthly,Spatial,Manured area,Random Forest,5,annual_precip_in,-0.09321078676482204
+B,monthly,Spatial,Manured area,Random Forest,5,manured_pct,0.0
+B,monthly,Spatial,Manured area,XGBoost,5,som_mean,0.0
+B,monthly,Spatial,Manured area,XGBoost,5,annual_precip_in,-0.029277672833840345
+B,monthly,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+B,monthly,Spatial,Both,Ridge Regression,5,som_mean,0.0
+B,monthly,Spatial,Both,Ridge Regression,5,annual_precip_in,0.06852516097095822
+B,monthly,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+B,monthly,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+B,monthly,Spatial,Both,Random Forest,5,som_mean,-1.4802973661668753e-16
+B,monthly,Spatial,Both,Random Forest,5,annual_precip_in,-0.10596934523019612
+B,monthly,Spatial,Both,Random Forest,5,cropped_pct,8.881784197001252e-16
+B,monthly,Spatial,Both,Random Forest,5,manured_pct,2.9605947323337506e-16
+B,monthly,Spatial,Both,XGBoost,5,som_mean,0.0
+B,monthly,Spatial,Both,XGBoost,5,annual_precip_in,-0.02473200069283532
+B,monthly,Spatial,Both,XGBoost,5,cropped_pct,0.0
+B,monthly,Spatial,Both,XGBoost,5,manured_pct,0.0
+B,monthly,Temporal,Cropped area,Ridge Regression,0,som_mean,0.21157273813675884
+B,monthly,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.07047622171298684
+B,monthly,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.044892037414475006
+B,monthly,Temporal,Cropped area,Random Forest,0,som_mean,0.3509788438194749
+B,monthly,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.42782430180647363
+B,monthly,Temporal,Cropped area,Random Forest,0,cropped_pct,0.1774959086161839
+B,monthly,Temporal,Cropped area,XGBoost,0,som_mean,0.20834376227290038
+B,monthly,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.3250623056261768
+B,monthly,Temporal,Cropped area,XGBoost,0,cropped_pct,0.28301014952273046
+B,monthly,Temporal,Manured area,Ridge Regression,0,som_mean,-0.02885308863761112
+B,monthly,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.03894036928485001
+B,monthly,Temporal,Manured area,Ridge Regression,0,manured_pct,0.4436707431644222
+B,monthly,Temporal,Manured area,Random Forest,0,som_mean,-0.04445396592005313
+B,monthly,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.3621688912158745
+B,monthly,Temporal,Manured area,Random Forest,0,manured_pct,0.7804429166198433
+B,monthly,Temporal,Manured area,XGBoost,0,som_mean,-0.017378339329522596
+B,monthly,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.38918058982815396
+B,monthly,Temporal,Manured area,XGBoost,0,manured_pct,0.5703710151667293
+B,monthly,Temporal,Both,Ridge Regression,0,som_mean,-0.12501193924365772
+B,monthly,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.04031609250420439
+B,monthly,Temporal,Both,Ridge Regression,0,cropped_pct,0.03776253999941126
+B,monthly,Temporal,Both,Ridge Regression,0,manured_pct,0.507799121593114
+B,monthly,Temporal,Both,Random Forest,0,som_mean,-0.02900457047020814
+B,monthly,Temporal,Both,Random Forest,0,annual_precip_in,-0.38491254275825887
+B,monthly,Temporal,Both,Random Forest,0,cropped_pct,0.0052948733343415695
+B,monthly,Temporal,Both,Random Forest,0,manured_pct,0.7713822162127398
+B,monthly,Temporal,Both,XGBoost,0,som_mean,-0.02871606820473242
+B,monthly,Temporal,Both,XGBoost,0,annual_precip_in,-0.41352273977199056
+B,monthly,Temporal,Both,XGBoost,0,cropped_pct,0.00013269168450798693
+B,monthly,Temporal,Both,XGBoost,0,manured_pct,0.6029612640774665
+B,monthly,Temporal,Cropped area,Ridge Regression,1,som_mean,0.16235157296576222
+B,monthly,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.00037520987800802413
+B,monthly,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.022092644813572093
+B,monthly,Temporal,Cropped area,Random Forest,1,som_mean,0.6444429801818049
+B,monthly,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.09324314191222127
+B,monthly,Temporal,Cropped area,Random Forest,1,cropped_pct,0.044609096905075564
+B,monthly,Temporal,Cropped area,XGBoost,1,som_mean,0.35313160907135516
+B,monthly,Temporal,Cropped area,XGBoost,1,annual_precip_in,-0.0003521980264689084
+B,monthly,Temporal,Cropped area,XGBoost,1,cropped_pct,0.039477242826918335
+B,monthly,Temporal,Manured area,Ridge Regression,1,som_mean,-0.0001685697010040954
+B,monthly,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.0010708192219922215
+B,monthly,Temporal,Manured area,Ridge Regression,1,manured_pct,0.24935967028319203
+B,monthly,Temporal,Manured area,Random Forest,1,som_mean,0.01833652767487341
+B,monthly,Temporal,Manured area,Random Forest,1,annual_precip_in,0.06999563932316288
+B,monthly,Temporal,Manured area,Random Forest,1,manured_pct,0.9274210664261392
+B,monthly,Temporal,Manured area,XGBoost,1,som_mean,0.005136456666795593
+B,monthly,Temporal,Manured area,XGBoost,1,annual_precip_in,0.07710554718533717
+B,monthly,Temporal,Manured area,XGBoost,1,manured_pct,0.6119940394731952
+B,monthly,Temporal,Both,Ridge Regression,1,som_mean,-0.001055603748578419
+B,monthly,Temporal,Both,Ridge Regression,1,annual_precip_in,0.031055570425259898
+B,monthly,Temporal,Both,Ridge Regression,1,cropped_pct,0.03193640131214052
+B,monthly,Temporal,Both,Ridge Regression,1,manured_pct,0.43805189749674023
+B,monthly,Temporal,Both,Random Forest,1,som_mean,0.006663423867513618
+B,monthly,Temporal,Both,Random Forest,1,annual_precip_in,0.07756959343503637
+B,monthly,Temporal,Both,Random Forest,1,cropped_pct,0.0279325801904086
+B,monthly,Temporal,Both,Random Forest,1,manured_pct,0.8853955072150593
+B,monthly,Temporal,Both,XGBoost,1,som_mean,-0.04578831114927473
+B,monthly,Temporal,Both,XGBoost,1,annual_precip_in,0.08767962907992628
+B,monthly,Temporal,Both,XGBoost,1,cropped_pct,0.021328575081295636
+B,monthly,Temporal,Both,XGBoost,1,manured_pct,0.6251161541244875
+C,monthly,Spatial,Cropped area,Ridge Regression,0,som_mean,0.0
+C,monthly,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.0419005533897184
+C,monthly,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.0
+C,monthly,Spatial,Cropped area,Random Forest,0,som_mean,1.4802973661668753e-16
+C,monthly,Spatial,Cropped area,Random Forest,0,annual_precip_in,0.4559401895749275
+C,monthly,Spatial,Cropped area,Random Forest,0,cropped_pct,0.0
+C,monthly,Spatial,Cropped area,XGBoost,0,som_mean,0.0
+C,monthly,Spatial,Cropped area,XGBoost,0,annual_precip_in,0.4340301769711936
+C,monthly,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+C,monthly,Spatial,Manured area,Ridge Regression,0,som_mean,0.0
+C,monthly,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.26749879631632156
+C,monthly,Spatial,Manured area,Ridge Regression,0,manured_pct,0.0
+C,monthly,Spatial,Manured area,Random Forest,0,som_mean,4.440892098500626e-16
+C,monthly,Spatial,Manured area,Random Forest,0,annual_precip_in,0.5032746629881051
+C,monthly,Spatial,Manured area,Random Forest,0,manured_pct,-1.4802973661668753e-16
+C,monthly,Spatial,Manured area,XGBoost,0,som_mean,0.0
+C,monthly,Spatial,Manured area,XGBoost,0,annual_precip_in,0.47458104405774143
+C,monthly,Spatial,Manured area,XGBoost,0,manured_pct,0.0
+C,monthly,Spatial,Both,Ridge Regression,0,som_mean,0.0
+C,monthly,Spatial,Both,Ridge Regression,0,annual_precip_in,0.0015700154829788222
+C,monthly,Spatial,Both,Ridge Regression,0,cropped_pct,0.0
+C,monthly,Spatial,Both,Ridge Regression,0,manured_pct,0.0
+C,monthly,Spatial,Both,Random Forest,0,som_mean,-1.4802973661668753e-16
+C,monthly,Spatial,Both,Random Forest,0,annual_precip_in,0.4655952303921042
+C,monthly,Spatial,Both,Random Forest,0,cropped_pct,-2.9605947323337506e-16
+C,monthly,Spatial,Both,Random Forest,0,manured_pct,-2.9605947323337506e-16
+C,monthly,Spatial,Both,XGBoost,0,som_mean,0.0
+C,monthly,Spatial,Both,XGBoost,0,annual_precip_in,0.4392605002684064
+C,monthly,Spatial,Both,XGBoost,0,cropped_pct,0.0
+C,monthly,Spatial,Both,XGBoost,0,manured_pct,0.0
+C,monthly,Spatial,Cropped area,Ridge Regression,1,som_mean,0.0
+C,monthly,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,-0.0668639744898248
+C,monthly,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.0
+C,monthly,Spatial,Cropped area,Random Forest,1,som_mean,0.0
+C,monthly,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.8161966343367378
+C,monthly,Spatial,Cropped area,Random Forest,1,cropped_pct,0.0
+C,monthly,Spatial,Cropped area,XGBoost,1,som_mean,0.0
+C,monthly,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.652613555426475
+C,monthly,Spatial,Cropped area,XGBoost,1,cropped_pct,0.0
+C,monthly,Spatial,Manured area,Ridge Regression,1,som_mean,0.0
+C,monthly,Spatial,Manured area,Ridge Regression,1,annual_precip_in,-0.08779947773163481
+C,monthly,Spatial,Manured area,Ridge Regression,1,manured_pct,0.0
+C,monthly,Spatial,Manured area,Random Forest,1,som_mean,-2.9605947323337506e-16
+C,monthly,Spatial,Manured area,Random Forest,1,annual_precip_in,0.7077375760778941
+C,monthly,Spatial,Manured area,Random Forest,1,manured_pct,-2.9605947323337506e-16
+C,monthly,Spatial,Manured area,XGBoost,1,som_mean,0.0
+C,monthly,Spatial,Manured area,XGBoost,1,annual_precip_in,0.7074947699890991
+C,monthly,Spatial,Manured area,XGBoost,1,manured_pct,0.0
+C,monthly,Spatial,Both,Ridge Regression,1,som_mean,0.0
+C,monthly,Spatial,Both,Ridge Regression,1,annual_precip_in,-0.0810138724948386
+C,monthly,Spatial,Both,Ridge Regression,1,cropped_pct,0.0
+C,monthly,Spatial,Both,Ridge Regression,1,manured_pct,0.0
+C,monthly,Spatial,Both,Random Forest,1,som_mean,1.4802973661668753e-16
+C,monthly,Spatial,Both,Random Forest,1,annual_precip_in,0.7322828114227629
+C,monthly,Spatial,Both,Random Forest,1,cropped_pct,2.9605947323337506e-16
+C,monthly,Spatial,Both,Random Forest,1,manured_pct,1.4802973661668753e-16
+C,monthly,Spatial,Both,XGBoost,1,som_mean,0.0
+C,monthly,Spatial,Both,XGBoost,1,annual_precip_in,0.6433058684783761
+C,monthly,Spatial,Both,XGBoost,1,cropped_pct,0.0
+C,monthly,Spatial,Both,XGBoost,1,manured_pct,0.0
+C,monthly,Spatial,Cropped area,Ridge Regression,2,som_mean,-0.006211255428123952
+C,monthly,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.1181962553956355
+C,monthly,Spatial,Cropped area,Ridge Regression,2,cropped_pct,-0.057728332705782336
+C,monthly,Spatial,Cropped area,Random Forest,2,som_mean,-0.02002801307354159
+C,monthly,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.370233393183294
+C,monthly,Spatial,Cropped area,Random Forest,2,cropped_pct,0.0030324943832257625
+C,monthly,Spatial,Cropped area,XGBoost,2,som_mean,0.05144084419323184
+C,monthly,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.3056727032683317
+C,monthly,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+C,monthly,Spatial,Manured area,Ridge Regression,2,som_mean,0.04866459698611333
+C,monthly,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.1277624436640159
+C,monthly,Spatial,Manured area,Ridge Regression,2,manured_pct,-0.020663143795921417
+C,monthly,Spatial,Manured area,Random Forest,2,som_mean,-0.019008598245573882
+C,monthly,Spatial,Manured area,Random Forest,2,annual_precip_in,0.3820029874677037
+C,monthly,Spatial,Manured area,Random Forest,2,manured_pct,-2.9605947323337506e-16
+C,monthly,Spatial,Manured area,XGBoost,2,som_mean,0.051340903130052094
+C,monthly,Spatial,Manured area,XGBoost,2,annual_precip_in,0.30574273754393966
+C,monthly,Spatial,Manured area,XGBoost,2,manured_pct,0.0
+C,monthly,Spatial,Both,Ridge Regression,2,som_mean,0.005835059313575049
+C,monthly,Spatial,Both,Ridge Regression,2,annual_precip_in,0.12174371891324043
+C,monthly,Spatial,Both,Ridge Regression,2,cropped_pct,-0.045046186574312884
+C,monthly,Spatial,Both,Ridge Regression,2,manured_pct,-0.005206549157822741
+C,monthly,Spatial,Both,Random Forest,2,som_mean,-0.009967620505403415
+C,monthly,Spatial,Both,Random Forest,2,annual_precip_in,0.3870793987904209
+C,monthly,Spatial,Both,Random Forest,2,cropped_pct,0.006166526839578523
+C,monthly,Spatial,Both,Random Forest,2,manured_pct,0.0
+C,monthly,Spatial,Both,XGBoost,2,som_mean,0.05144084419323184
+C,monthly,Spatial,Both,XGBoost,2,annual_precip_in,0.3056727032683317
+C,monthly,Spatial,Both,XGBoost,2,cropped_pct,0.0
+C,monthly,Spatial,Both,XGBoost,2,manured_pct,0.0
+C,monthly,Spatial,Cropped area,Ridge Regression,3,som_mean,0.0
+C,monthly,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,2.3684757858670005e-15
+C,monthly,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.0
+C,monthly,Spatial,Cropped area,Random Forest,3,som_mean,2.9605947323337506e-16
+C,monthly,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.1735546521710165
+C,monthly,Spatial,Cropped area,Random Forest,3,cropped_pct,1.4802973661668753e-16
+C,monthly,Spatial,Cropped area,XGBoost,3,som_mean,0.0
+C,monthly,Spatial,Cropped area,XGBoost,3,annual_precip_in,-0.07354670728434683
+C,monthly,Spatial,Cropped area,XGBoost,3,cropped_pct,0.0
+C,monthly,Spatial,Manured area,Ridge Regression,3,som_mean,0.0
+C,monthly,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.2925137310659552
+C,monthly,Spatial,Manured area,Ridge Regression,3,manured_pct,0.0
+C,monthly,Spatial,Manured area,Random Forest,3,som_mean,-5.921189464667501e-16
+C,monthly,Spatial,Manured area,Random Forest,3,annual_precip_in,0.20552773117211443
+C,monthly,Spatial,Manured area,Random Forest,3,manured_pct,0.0
+C,monthly,Spatial,Manured area,XGBoost,3,som_mean,0.0
+C,monthly,Spatial,Manured area,XGBoost,3,annual_precip_in,0.07287078882443954
+C,monthly,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+C,monthly,Spatial,Both,Ridge Regression,3,som_mean,0.0
+C,monthly,Spatial,Both,Ridge Regression,3,annual_precip_in,-1.1842378929335002e-15
+C,monthly,Spatial,Both,Ridge Regression,3,cropped_pct,0.0
+C,monthly,Spatial,Both,Ridge Regression,3,manured_pct,0.0
+C,monthly,Spatial,Both,Random Forest,3,som_mean,1.4802973661668753e-16
+C,monthly,Spatial,Both,Random Forest,3,annual_precip_in,0.23061736423426935
+C,monthly,Spatial,Both,Random Forest,3,cropped_pct,4.440892098500626e-16
+C,monthly,Spatial,Both,Random Forest,3,manured_pct,1.4802973661668753e-16
+C,monthly,Spatial,Both,XGBoost,3,som_mean,0.0
+C,monthly,Spatial,Both,XGBoost,3,annual_precip_in,0.07287078882443954
+C,monthly,Spatial,Both,XGBoost,3,cropped_pct,0.0
+C,monthly,Spatial,Both,XGBoost,3,manured_pct,0.0
+C,monthly,Temporal,Cropped area,Ridge Regression,0,som_mean,0.10222221348159859
+C,monthly,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-0.01893159472183914
+C,monthly,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.0016692087654307148
+C,monthly,Temporal,Cropped area,Random Forest,0,som_mean,0.06646279672777282
+C,monthly,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.09724644806722556
+C,monthly,Temporal,Cropped area,Random Forest,0,cropped_pct,-0.01229773410483137
+C,monthly,Temporal,Cropped area,XGBoost,0,som_mean,0.18151644263912647
+C,monthly,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.5237425484064419
+C,monthly,Temporal,Cropped area,XGBoost,0,cropped_pct,0.06707297301599595
+C,monthly,Temporal,Manured area,Ridge Regression,0,som_mean,-0.056651493069663474
+C,monthly,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-0.019929363512616465
+C,monthly,Temporal,Manured area,Ridge Regression,0,manured_pct,0.16618367811517043
+C,monthly,Temporal,Manured area,Random Forest,0,som_mean,-0.02287414701900185
+C,monthly,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.06943763271003967
+C,monthly,Temporal,Manured area,Random Forest,0,manured_pct,0.2594660638114812
+C,monthly,Temporal,Manured area,XGBoost,0,som_mean,0.003159001635755961
+C,monthly,Temporal,Manured area,XGBoost,0,annual_precip_in,-0.4848117096623386
+C,monthly,Temporal,Manured area,XGBoost,0,manured_pct,0.4869076045642009
+C,monthly,Temporal,Both,Ridge Regression,0,som_mean,-0.08669914761218618
+C,monthly,Temporal,Both,Ridge Regression,0,annual_precip_in,-0.019014893420815266
+C,monthly,Temporal,Both,Ridge Regression,0,cropped_pct,0.00900294187575934
+C,monthly,Temporal,Both,Ridge Regression,0,manured_pct,0.2355994851690951
+C,monthly,Temporal,Both,Random Forest,0,som_mean,-0.015370119145903102
+C,monthly,Temporal,Both,Random Forest,0,annual_precip_in,-0.07645908541953321
+C,monthly,Temporal,Both,Random Forest,0,cropped_pct,-0.007587448902930838
+C,monthly,Temporal,Both,Random Forest,0,manured_pct,0.2732902056707589
+C,monthly,Temporal,Both,XGBoost,0,som_mean,0.018510387437867593
+C,monthly,Temporal,Both,XGBoost,0,annual_precip_in,-0.44736783845083156
+C,monthly,Temporal,Both,XGBoost,0,cropped_pct,0.011153837991138893
+C,monthly,Temporal,Both,XGBoost,0,manured_pct,0.5224397921418739
+C,monthly,Temporal,Cropped area,Ridge Regression,1,som_mean,0.13734330894272592
+C,monthly,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.02182901744051291
+C,monthly,Temporal,Cropped area,Ridge Regression,1,cropped_pct,-0.012278723660518112
+C,monthly,Temporal,Cropped area,Random Forest,1,som_mean,0.08491453263551178
+C,monthly,Temporal,Cropped area,Random Forest,1,annual_precip_in,-0.3951733572347805
+C,monthly,Temporal,Cropped area,Random Forest,1,cropped_pct,-0.031017754789066654
+C,monthly,Temporal,Cropped area,XGBoost,1,som_mean,0.3284140153014115
+C,monthly,Temporal,Cropped area,XGBoost,1,annual_precip_in,-0.1271092424116631
+C,monthly,Temporal,Cropped area,XGBoost,1,cropped_pct,0.0675884983526968
+C,monthly,Temporal,Manured area,Ridge Regression,1,som_mean,-0.002369619070511734
+C,monthly,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.0213654646007216
+C,monthly,Temporal,Manured area,Ridge Regression,1,manured_pct,0.2124083182544183
+C,monthly,Temporal,Manured area,Random Forest,1,som_mean,-0.028893173700064907
+C,monthly,Temporal,Manured area,Random Forest,1,annual_precip_in,-0.11444905613898741
+C,monthly,Temporal,Manured area,Random Forest,1,manured_pct,0.6019927056373074
+C,monthly,Temporal,Manured area,XGBoost,1,som_mean,0.0018925831056585036
+C,monthly,Temporal,Manured area,XGBoost,1,annual_precip_in,-0.18819903018764736
+C,monthly,Temporal,Manured area,XGBoost,1,manured_pct,0.4109307562204685
+C,monthly,Temporal,Both,Ridge Regression,1,som_mean,-0.013654608326062986
+C,monthly,Temporal,Both,Ridge Regression,1,annual_precip_in,0.04395948780924256
+C,monthly,Temporal,Both,Ridge Regression,1,cropped_pct,0.05425801506456048
+C,monthly,Temporal,Both,Ridge Regression,1,manured_pct,0.3315330832878584
+C,monthly,Temporal,Both,Random Forest,1,som_mean,-0.015536564325933385
+C,monthly,Temporal,Both,Random Forest,1,annual_precip_in,-0.08650482361116059
+C,monthly,Temporal,Both,Random Forest,1,cropped_pct,-0.014917738526140756
+C,monthly,Temporal,Both,Random Forest,1,manured_pct,0.5636175651278902
+C,monthly,Temporal,Both,XGBoost,1,som_mean,0.0017076636373489034
+C,monthly,Temporal,Both,XGBoost,1,annual_precip_in,-0.16814212903295264
+C,monthly,Temporal,Both,XGBoost,1,cropped_pct,0.002339739017385748
+C,monthly,Temporal,Both,XGBoost,1,manured_pct,0.4138548806202893
+A,season_year,Spatial,Cropped area,Ridge Regression,0,som_mean,0.028021588826118087
+A,season_year,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,-0.09624886154857111
+A,season_year,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.14418298873037724
+A,season_year,Spatial,Cropped area,Random Forest,0,som_mean,0.0
+A,season_year,Spatial,Cropped area,Random Forest,0,annual_precip_in,-0.061629930009604816
+A,season_year,Spatial,Cropped area,Random Forest,0,cropped_pct,0.0028927151296676
+A,season_year,Spatial,Cropped area,XGBoost,0,som_mean,-0.05345410631414035
+A,season_year,Spatial,Cropped area,XGBoost,0,annual_precip_in,0.1207580203593784
+A,season_year,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+A,season_year,Spatial,Manured area,Ridge Regression,0,som_mean,0.0024249225358361493
+A,season_year,Spatial,Manured area,Ridge Regression,0,annual_precip_in,-0.16082445092089306
+A,season_year,Spatial,Manured area,Ridge Regression,0,manured_pct,0.10096920885276599
+A,season_year,Spatial,Manured area,Random Forest,0,som_mean,0.0
+A,season_year,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.02075988713617664
+A,season_year,Spatial,Manured area,Random Forest,0,manured_pct,0.00467736670414709
+A,season_year,Spatial,Manured area,XGBoost,0,som_mean,-0.07506656646728486
+A,season_year,Spatial,Manured area,XGBoost,0,annual_precip_in,-0.08828289359570096
+A,season_year,Spatial,Manured area,XGBoost,0,manured_pct,0.0
+A,season_year,Spatial,Both,Ridge Regression,0,som_mean,0.0023566706829104924
+A,season_year,Spatial,Both,Ridge Regression,0,annual_precip_in,-0.20784794579748503
+A,season_year,Spatial,Both,Ridge Regression,0,cropped_pct,0.1005216392309179
+A,season_year,Spatial,Both,Ridge Regression,0,manured_pct,0.0898899685878131
+A,season_year,Spatial,Both,Random Forest,0,som_mean,-1.4802973661668753e-16
+A,season_year,Spatial,Both,Random Forest,0,annual_precip_in,-0.022194410245211554
+A,season_year,Spatial,Both,Random Forest,0,cropped_pct,-1.4802973661668753e-16
+A,season_year,Spatial,Both,Random Forest,0,manured_pct,0.005867143534109627
+A,season_year,Spatial,Both,XGBoost,0,som_mean,-0.06332356887951225
+A,season_year,Spatial,Both,XGBoost,0,annual_precip_in,0.08642176859818444
+A,season_year,Spatial,Both,XGBoost,0,cropped_pct,0.0
+A,season_year,Spatial,Both,XGBoost,0,manured_pct,-0.003633591166713727
+A,season_year,Spatial,Cropped area,Ridge Regression,1,som_mean,0.0720605444076663
+A,season_year,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,-0.0007897166346020335
+A,season_year,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.0051515516149098035
+A,season_year,Spatial,Cropped area,Random Forest,1,som_mean,0.0852670681363817
+A,season_year,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.05803198069597467
+A,season_year,Spatial,Cropped area,Random Forest,1,cropped_pct,-2.9605947323337506e-16
+A,season_year,Spatial,Cropped area,XGBoost,1,som_mean,0.19728286640607876
+A,season_year,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.14203716515653678
+A,season_year,Spatial,Cropped area,XGBoost,1,cropped_pct,-0.006054613325330897
+A,season_year,Spatial,Manured area,Ridge Regression,1,som_mean,-0.00048397171861277083
+A,season_year,Spatial,Manured area,Ridge Regression,1,annual_precip_in,-0.016344428334477506
+A,season_year,Spatial,Manured area,Ridge Regression,1,manured_pct,0.033156387742049764
+A,season_year,Spatial,Manured area,Random Forest,1,som_mean,0.00308451177132237
+A,season_year,Spatial,Manured area,Random Forest,1,annual_precip_in,0.18056610227649297
+A,season_year,Spatial,Manured area,Random Forest,1,manured_pct,-0.020364812279831668
+A,season_year,Spatial,Manured area,XGBoost,1,som_mean,0.13002156922860628
+A,season_year,Spatial,Manured area,XGBoost,1,annual_precip_in,0.17404951905810714
+A,season_year,Spatial,Manured area,XGBoost,1,manured_pct,0.00047902707700372044
+A,season_year,Spatial,Both,Ridge Regression,1,som_mean,-0.004614947213628169
+A,season_year,Spatial,Both,Ridge Regression,1,annual_precip_in,-0.00013649728585574117
+A,season_year,Spatial,Both,Ridge Regression,1,cropped_pct,0.01959744399612018
+A,season_year,Spatial,Both,Ridge Regression,1,manured_pct,0.07116378878864833
+A,season_year,Spatial,Both,Random Forest,1,som_mean,0.005935585065945344
+A,season_year,Spatial,Both,Random Forest,1,annual_precip_in,0.17298019287626065
+A,season_year,Spatial,Both,Random Forest,1,cropped_pct,-7.401486830834377e-17
+A,season_year,Spatial,Both,Random Forest,1,manured_pct,-0.03090965502427297
+A,season_year,Spatial,Both,XGBoost,1,som_mean,0.14557515659010303
+A,season_year,Spatial,Both,XGBoost,1,annual_precip_in,0.16306066777292264
+A,season_year,Spatial,Both,XGBoost,1,cropped_pct,-0.019759917408972576
+A,season_year,Spatial,Both,XGBoost,1,manured_pct,0.01104260668342505
+A,season_year,Spatial,Cropped area,Ridge Regression,2,som_mean,0.1723165104291325
+A,season_year,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.110076827905161
+A,season_year,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.13169916498946913
+A,season_year,Spatial,Cropped area,Random Forest,2,som_mean,0.0
+A,season_year,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.11034521905661077
+A,season_year,Spatial,Cropped area,Random Forest,2,cropped_pct,0.0
+A,season_year,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+A,season_year,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.5001014902568555
+A,season_year,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+A,season_year,Spatial,Manured area,Ridge Regression,2,som_mean,0.12000104659649091
+A,season_year,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.09506038482881311
+A,season_year,Spatial,Manured area,Ridge Regression,2,manured_pct,0.5483236767694472
+A,season_year,Spatial,Manured area,Random Forest,2,som_mean,2.9605947323337506e-16
+A,season_year,Spatial,Manured area,Random Forest,2,annual_precip_in,0.2576962616532259
+A,season_year,Spatial,Manured area,Random Forest,2,manured_pct,0.11633180549509954
+A,season_year,Spatial,Manured area,XGBoost,2,som_mean,0.0
+A,season_year,Spatial,Manured area,XGBoost,2,annual_precip_in,0.5285426544855069
+A,season_year,Spatial,Manured area,XGBoost,2,manured_pct,0.0035124619801839194
+A,season_year,Spatial,Both,Ridge Regression,2,som_mean,-0.007472345746889264
+A,season_year,Spatial,Both,Ridge Regression,2,annual_precip_in,0.05864172985615864
+A,season_year,Spatial,Both,Ridge Regression,2,cropped_pct,-0.007472345746889264
+A,season_year,Spatial,Both,Ridge Regression,2,manured_pct,0.449074847518464
+A,season_year,Spatial,Both,Random Forest,2,som_mean,-1.4802973661668753e-16
+A,season_year,Spatial,Both,Random Forest,2,annual_precip_in,0.2672412601457535
+A,season_year,Spatial,Both,Random Forest,2,cropped_pct,0.0
+A,season_year,Spatial,Both,Random Forest,2,manured_pct,0.11512438353738445
+A,season_year,Spatial,Both,XGBoost,2,som_mean,0.0
+A,season_year,Spatial,Both,XGBoost,2,annual_precip_in,0.38725119826771204
+A,season_year,Spatial,Both,XGBoost,2,cropped_pct,0.0
+A,season_year,Spatial,Both,XGBoost,2,manured_pct,-0.025084363089667328
+A,season_year,Spatial,Cropped area,Ridge Regression,3,som_mean,0.09027948030517259
+A,season_year,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.08696787422158907
+A,season_year,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.08245967767356858
+A,season_year,Spatial,Cropped area,Random Forest,3,som_mean,0.036353877287199854
+A,season_year,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.36532544599254546
+A,season_year,Spatial,Cropped area,Random Forest,3,cropped_pct,0.04945196770591501
+A,season_year,Spatial,Cropped area,XGBoost,3,som_mean,0.10544573003913744
+A,season_year,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.3497782990751264
+A,season_year,Spatial,Cropped area,XGBoost,3,cropped_pct,0.007857385963856137
+A,season_year,Spatial,Manured area,Ridge Regression,3,som_mean,0.05500109020778939
+A,season_year,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.026112905547016545
+A,season_year,Spatial,Manured area,Ridge Regression,3,manured_pct,0.09369649182967921
+A,season_year,Spatial,Manured area,Random Forest,3,som_mean,0.05278094097671445
+A,season_year,Spatial,Manured area,Random Forest,3,annual_precip_in,0.299222604323921
+A,season_year,Spatial,Manured area,Random Forest,3,manured_pct,1.4802973661668753e-16
+A,season_year,Spatial,Manured area,XGBoost,3,som_mean,0.0462404490887575
+A,season_year,Spatial,Manured area,XGBoost,3,annual_precip_in,0.5788134662892187
+A,season_year,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+A,season_year,Spatial,Both,Ridge Regression,3,som_mean,-0.005019960518781286
+A,season_year,Spatial,Both,Ridge Regression,3,annual_precip_in,0.049782842839570275
+A,season_year,Spatial,Both,Ridge Regression,3,cropped_pct,0.11886172340355294
+A,season_year,Spatial,Both,Ridge Regression,3,manured_pct,0.08556730478077117
+A,season_year,Spatial,Both,Random Forest,3,som_mean,0.022986723617857734
+A,season_year,Spatial,Both,Random Forest,3,annual_precip_in,0.3051600077547058
+A,season_year,Spatial,Both,Random Forest,3,cropped_pct,0.038761965241325136
+A,season_year,Spatial,Both,Random Forest,3,manured_pct,0.0
+A,season_year,Spatial,Both,XGBoost,3,som_mean,0.0639480314035669
+A,season_year,Spatial,Both,XGBoost,3,annual_precip_in,0.5478773086993153
+A,season_year,Spatial,Both,XGBoost,3,cropped_pct,0.00675932168960595
+A,season_year,Spatial,Both,XGBoost,3,manured_pct,0.0
+A,season_year,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+A,season_year,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.0238120336380776
+A,season_year,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+A,season_year,Spatial,Cropped area,Random Forest,4,som_mean,1.4802973661668753e-16
+A,season_year,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.004935870326455705
+A,season_year,Spatial,Cropped area,Random Forest,4,cropped_pct,1.4802973661668753e-16
+A,season_year,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+A,season_year,Spatial,Cropped area,XGBoost,4,annual_precip_in,0.16875109606832236
+A,season_year,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+A,season_year,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+A,season_year,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.015639241384048486
+A,season_year,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+A,season_year,Spatial,Manured area,Random Forest,4,som_mean,-4.440892098500626e-16
+A,season_year,Spatial,Manured area,Random Forest,4,annual_precip_in,-0.01636633364358427
+A,season_year,Spatial,Manured area,Random Forest,4,manured_pct,-1.4802973661668753e-16
+A,season_year,Spatial,Manured area,XGBoost,4,som_mean,0.0
+A,season_year,Spatial,Manured area,XGBoost,4,annual_precip_in,0.2073304574023982
+A,season_year,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+A,season_year,Spatial,Both,Ridge Regression,4,som_mean,0.0
+A,season_year,Spatial,Both,Ridge Regression,4,annual_precip_in,-8.881784197001252e-16
+A,season_year,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+A,season_year,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+A,season_year,Spatial,Both,Random Forest,4,som_mean,5.921189464667501e-16
+A,season_year,Spatial,Both,Random Forest,4,annual_precip_in,-0.016760957186371977
+A,season_year,Spatial,Both,Random Forest,4,cropped_pct,5.921189464667501e-16
+A,season_year,Spatial,Both,Random Forest,4,manured_pct,5.921189464667501e-16
+A,season_year,Spatial,Both,XGBoost,4,som_mean,0.0
+A,season_year,Spatial,Both,XGBoost,4,annual_precip_in,0.219570579866881
+A,season_year,Spatial,Both,XGBoost,4,cropped_pct,0.0
+A,season_year,Spatial,Both,XGBoost,4,manured_pct,0.0
+A,season_year,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+A,season_year,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,-0.05326949348844664
+A,season_year,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+A,season_year,Spatial,Cropped area,Random Forest,5,som_mean,1.4802973661668753e-16
+A,season_year,Spatial,Cropped area,Random Forest,5,annual_precip_in,0.11553400472032704
+A,season_year,Spatial,Cropped area,Random Forest,5,cropped_pct,-7.401486830834377e-17
+A,season_year,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+A,season_year,Spatial,Cropped area,XGBoost,5,annual_precip_in,0.21953899999754345
+A,season_year,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+A,season_year,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+A,season_year,Spatial,Manured area,Ridge Regression,5,annual_precip_in,-0.11676309910625719
+A,season_year,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+A,season_year,Spatial,Manured area,Random Forest,5,som_mean,0.0
+A,season_year,Spatial,Manured area,Random Forest,5,annual_precip_in,0.11459710524405702
+A,season_year,Spatial,Manured area,Random Forest,5,manured_pct,7.401486830834377e-17
+A,season_year,Spatial,Manured area,XGBoost,5,som_mean,0.0
+A,season_year,Spatial,Manured area,XGBoost,5,annual_precip_in,0.3166090974921418
+A,season_year,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+A,season_year,Spatial,Both,Ridge Regression,5,som_mean,0.0
+A,season_year,Spatial,Both,Ridge Regression,5,annual_precip_in,-0.12147564912620279
+A,season_year,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+A,season_year,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+A,season_year,Spatial,Both,Random Forest,5,som_mean,1.4802973661668753e-16
+A,season_year,Spatial,Both,Random Forest,5,annual_precip_in,0.11998109627342039
+A,season_year,Spatial,Both,Random Forest,5,cropped_pct,0.0
+A,season_year,Spatial,Both,Random Forest,5,manured_pct,0.0
+A,season_year,Spatial,Both,XGBoost,5,som_mean,0.0
+A,season_year,Spatial,Both,XGBoost,5,annual_precip_in,0.13644786609674306
+A,season_year,Spatial,Both,XGBoost,5,cropped_pct,0.0
+A,season_year,Spatial,Both,XGBoost,5,manured_pct,0.0
+A,season_year,Temporal,Cropped area,Ridge Regression,0,som_mean,0.2233343080345067
+A,season_year,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-1.4802973661668753e-16
+A,season_year,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.015890787142410396
+A,season_year,Temporal,Cropped area,Random Forest,0,som_mean,0.3764796661230088
+A,season_year,Temporal,Cropped area,Random Forest,0,annual_precip_in,0.014132936132629522
+A,season_year,Temporal,Cropped area,Random Forest,0,cropped_pct,-0.04805639686530553
+A,season_year,Temporal,Cropped area,XGBoost,0,som_mean,1.040181009415805
+A,season_year,Temporal,Cropped area,XGBoost,0,annual_precip_in,0.08987983814447142
+A,season_year,Temporal,Cropped area,XGBoost,0,cropped_pct,-0.011049155032995936
+A,season_year,Temporal,Manured area,Ridge Regression,0,som_mean,-2.9605947323337506e-16
+A,season_year,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-1.4802973661668753e-16
+A,season_year,Temporal,Manured area,Ridge Regression,0,manured_pct,0.04901791762788813
+A,season_year,Temporal,Manured area,Random Forest,0,som_mean,-0.009280297882554725
+A,season_year,Temporal,Manured area,Random Forest,0,annual_precip_in,0.060654630324739056
+A,season_year,Temporal,Manured area,Random Forest,0,manured_pct,0.218286611904812
+A,season_year,Temporal,Manured area,XGBoost,0,som_mean,0.2306496449425386
+A,season_year,Temporal,Manured area,XGBoost,0,annual_precip_in,0.2940495883580942
+A,season_year,Temporal,Manured area,XGBoost,0,manured_pct,1.036530752281388
+A,season_year,Temporal,Both,Ridge Regression,0,som_mean,5.921189464667501e-16
+A,season_year,Temporal,Both,Ridge Regression,0,annual_precip_in,4.440892098500626e-16
+A,season_year,Temporal,Both,Ridge Regression,0,cropped_pct,7.401486830834377e-16
+A,season_year,Temporal,Both,Ridge Regression,0,manured_pct,0.36964146361684297
+A,season_year,Temporal,Both,Random Forest,0,som_mean,0.018348198598529653
+A,season_year,Temporal,Both,Random Forest,0,annual_precip_in,0.08313010074140618
+A,season_year,Temporal,Both,Random Forest,0,cropped_pct,-0.025499846636895047
+A,season_year,Temporal,Both,Random Forest,0,manured_pct,0.2751432538296861
+A,season_year,Temporal,Both,XGBoost,0,som_mean,-0.013278679448209077
+A,season_year,Temporal,Both,XGBoost,0,annual_precip_in,0.22115784727015209
+A,season_year,Temporal,Both,XGBoost,0,cropped_pct,-0.0412266037680884
+A,season_year,Temporal,Both,XGBoost,0,manured_pct,1.157678066920866
+A,season_year,Temporal,Cropped area,Ridge Regression,1,som_mean,0.3522731168035896
+A,season_year,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,4.440892098500626e-16
+A,season_year,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.05258809174336573
+A,season_year,Temporal,Cropped area,Random Forest,1,som_mean,0.9178916868051038
+A,season_year,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.06097140783169926
+A,season_year,Temporal,Cropped area,Random Forest,1,cropped_pct,0.028696984676130688
+A,season_year,Temporal,Cropped area,XGBoost,1,som_mean,1.532703304652365
+A,season_year,Temporal,Cropped area,XGBoost,1,annual_precip_in,0.09505725485480154
+A,season_year,Temporal,Cropped area,XGBoost,1,cropped_pct,0.02754983035000887
+A,season_year,Temporal,Manured area,Ridge Regression,1,som_mean,0.016452152860908953
+A,season_year,Temporal,Manured area,Ridge Regression,1,annual_precip_in,-1.4802973661668753e-16
+A,season_year,Temporal,Manured area,Ridge Regression,1,manured_pct,0.1940635847721084
+A,season_year,Temporal,Manured area,Random Forest,1,som_mean,0.19585505521680435
+A,season_year,Temporal,Manured area,Random Forest,1,annual_precip_in,0.09283327457179398
+A,season_year,Temporal,Manured area,Random Forest,1,manured_pct,0.43514797817946715
+A,season_year,Temporal,Manured area,XGBoost,1,som_mean,0.20986034203255755
+A,season_year,Temporal,Manured area,XGBoost,1,annual_precip_in,-0.11086890103766212
+A,season_year,Temporal,Manured area,XGBoost,1,manured_pct,0.6729363610554446
+A,season_year,Temporal,Both,Ridge Regression,1,som_mean,-1.4802973661668753e-16
+A,season_year,Temporal,Both,Ridge Regression,1,annual_precip_in,-1.4802973661668753e-16
+A,season_year,Temporal,Both,Ridge Regression,1,cropped_pct,0.03702053006002511
+A,season_year,Temporal,Both,Ridge Regression,1,manured_pct,0.4333418101490829
+A,season_year,Temporal,Both,Random Forest,1,som_mean,0.1168180368750132
+A,season_year,Temporal,Both,Random Forest,1,annual_precip_in,0.04747524579964576
+A,season_year,Temporal,Both,Random Forest,1,cropped_pct,0.016571110940486983
+A,season_year,Temporal,Both,Random Forest,1,manured_pct,0.43834323066960423
+A,season_year,Temporal,Both,XGBoost,1,som_mean,0.4346587594724884
+A,season_year,Temporal,Both,XGBoost,1,annual_precip_in,-0.035347036697805555
+A,season_year,Temporal,Both,XGBoost,1,cropped_pct,-0.054098591660008265
+A,season_year,Temporal,Both,XGBoost,1,manured_pct,0.7861206996560953
+B,season_year,Spatial,Cropped area,Ridge Regression,0,som_mean,0.0
+B,season_year,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,0.03829781482079989
+B,season_year,Spatial,Cropped area,Ridge Regression,0,cropped_pct,2.9605947323337506e-16
+B,season_year,Spatial,Cropped area,Random Forest,0,som_mean,7.031412489292658e-16
+B,season_year,Spatial,Cropped area,Random Forest,0,annual_precip_in,-0.00840830872372711
+B,season_year,Spatial,Cropped area,Random Forest,0,cropped_pct,2.9605947323337506e-16
+B,season_year,Spatial,Cropped area,XGBoost,0,som_mean,0.0
+B,season_year,Spatial,Cropped area,XGBoost,0,annual_precip_in,-0.11812580689872476
+B,season_year,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+B,season_year,Spatial,Manured area,Ridge Regression,0,som_mean,-0.009114000540930034
+B,season_year,Spatial,Manured area,Ridge Regression,0,annual_precip_in,0.010408852401915247
+B,season_year,Spatial,Manured area,Ridge Regression,0,manured_pct,-0.07294309695358696
+B,season_year,Spatial,Manured area,Random Forest,0,som_mean,0.0
+B,season_year,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.0017893373523291494
+B,season_year,Spatial,Manured area,Random Forest,0,manured_pct,0.009679492798383094
+B,season_year,Spatial,Manured area,XGBoost,0,som_mean,0.0
+B,season_year,Spatial,Manured area,XGBoost,0,annual_precip_in,-0.011207537900850642
+B,season_year,Spatial,Manured area,XGBoost,0,manured_pct,0.0
+B,season_year,Spatial,Both,Ridge Regression,0,som_mean,2.220446049250313e-16
+B,season_year,Spatial,Both,Ridge Regression,0,annual_precip_in,0.06272976590195938
+B,season_year,Spatial,Both,Ridge Regression,0,cropped_pct,0.011441240848032367
+B,season_year,Spatial,Both,Ridge Regression,0,manured_pct,2.220446049250313e-16
+B,season_year,Spatial,Both,Random Forest,0,som_mean,3.7007434154171886e-16
+B,season_year,Spatial,Both,Random Forest,0,annual_precip_in,-0.012588256442222723
+B,season_year,Spatial,Both,Random Forest,0,cropped_pct,3.3306690738754696e-16
+B,season_year,Spatial,Both,Random Forest,0,manured_pct,-0.006629932952966803
+B,season_year,Spatial,Both,XGBoost,0,som_mean,0.0
+B,season_year,Spatial,Both,XGBoost,0,annual_precip_in,0.017325192043332382
+B,season_year,Spatial,Both,XGBoost,0,cropped_pct,0.0
+B,season_year,Spatial,Both,XGBoost,0,manured_pct,0.0
+B,season_year,Spatial,Cropped area,Ridge Regression,1,som_mean,0.0533698642800254
+B,season_year,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,0.04196825366212368
+B,season_year,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.011134640402430396
+B,season_year,Spatial,Cropped area,Random Forest,1,som_mean,0.03814869801946016
+B,season_year,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.24172023927913577
+B,season_year,Spatial,Cropped area,Random Forest,1,cropped_pct,5.181040781584064e-16
+B,season_year,Spatial,Cropped area,XGBoost,1,som_mean,0.101749467251348
+B,season_year,Spatial,Cropped area,XGBoost,1,annual_precip_in,0.36288618877484874
+B,season_year,Spatial,Cropped area,XGBoost,1,cropped_pct,-0.018396442586725497
+B,season_year,Spatial,Manured area,Ridge Regression,1,som_mean,0.044080512181672006
+B,season_year,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.03260231226658009
+B,season_year,Spatial,Manured area,Ridge Regression,1,manured_pct,-0.13567539809964843
+B,season_year,Spatial,Manured area,Random Forest,1,som_mean,0.005229590282539294
+B,season_year,Spatial,Manured area,Random Forest,1,annual_precip_in,0.2773125178014784
+B,season_year,Spatial,Manured area,Random Forest,1,manured_pct,-0.00018362869143029315
+B,season_year,Spatial,Manured area,XGBoost,1,som_mean,0.10933761885671929
+B,season_year,Spatial,Manured area,XGBoost,1,annual_precip_in,0.5456377318295286
+B,season_year,Spatial,Manured area,XGBoost,1,manured_pct,0.014851717483682489
+B,season_year,Spatial,Both,Ridge Regression,1,som_mean,0.0009331346970680165
+B,season_year,Spatial,Both,Ridge Regression,1,annual_precip_in,0.00263093620748552
+B,season_year,Spatial,Both,Ridge Regression,1,cropped_pct,0.046766249821709925
+B,season_year,Spatial,Both,Ridge Regression,1,manured_pct,-0.17118226870985417
+B,season_year,Spatial,Both,Random Forest,1,som_mean,0.0002607135381650731
+B,season_year,Spatial,Both,Random Forest,1,annual_precip_in,0.2688231602309254
+B,season_year,Spatial,Both,Random Forest,1,cropped_pct,1.4802973661668753e-16
+B,season_year,Spatial,Both,Random Forest,1,manured_pct,5.181040781584064e-16
+B,season_year,Spatial,Both,XGBoost,1,som_mean,0.10793699640216266
+B,season_year,Spatial,Both,XGBoost,1,annual_precip_in,0.532651859329658
+B,season_year,Spatial,Both,XGBoost,1,cropped_pct,0.00255577491991447
+B,season_year,Spatial,Both,XGBoost,1,manured_pct,0.007414141536527789
+B,season_year,Spatial,Cropped area,Ridge Regression,2,som_mean,0.03886721711519107
+B,season_year,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.11360201792810705
+B,season_year,Spatial,Cropped area,Ridge Regression,2,cropped_pct,0.020852934790302886
+B,season_year,Spatial,Cropped area,Random Forest,2,som_mean,-1.1842378929335002e-15
+B,season_year,Spatial,Cropped area,Random Forest,2,annual_precip_in,0.09036089719150968
+B,season_year,Spatial,Cropped area,Random Forest,2,cropped_pct,-1.4802973661668755e-15
+B,season_year,Spatial,Cropped area,XGBoost,2,som_mean,0.0
+B,season_year,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.9661229127482334
+B,season_year,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+B,season_year,Spatial,Manured area,Ridge Regression,2,som_mean,0.018705818526383904
+B,season_year,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.12115080571459735
+B,season_year,Spatial,Manured area,Ridge Regression,2,manured_pct,0.11008050651911964
+B,season_year,Spatial,Manured area,Random Forest,2,som_mean,3.7007434154171886e-16
+B,season_year,Spatial,Manured area,Random Forest,2,annual_precip_in,0.40824987582759437
+B,season_year,Spatial,Manured area,Random Forest,2,manured_pct,0.037711984863132576
+B,season_year,Spatial,Manured area,XGBoost,2,som_mean,0.0
+B,season_year,Spatial,Manured area,XGBoost,2,annual_precip_in,0.8971967900923915
+B,season_year,Spatial,Manured area,XGBoost,2,manured_pct,0.0
+B,season_year,Spatial,Both,Ridge Regression,2,som_mean,-0.004645513133298825
+B,season_year,Spatial,Both,Ridge Regression,2,annual_precip_in,0.11873714021165031
+B,season_year,Spatial,Both,Ridge Regression,2,cropped_pct,0.010498487639172124
+B,season_year,Spatial,Both,Ridge Regression,2,manured_pct,0.1194276068210353
+B,season_year,Spatial,Both,Random Forest,2,som_mean,1.4802973661668753e-16
+B,season_year,Spatial,Both,Random Forest,2,annual_precip_in,0.3540912857719694
+B,season_year,Spatial,Both,Random Forest,2,cropped_pct,5.921189464667501e-16
+B,season_year,Spatial,Both,Random Forest,2,manured_pct,0.034073814492608046
+B,season_year,Spatial,Both,XGBoost,2,som_mean,0.0
+B,season_year,Spatial,Both,XGBoost,2,annual_precip_in,0.903436492642787
+B,season_year,Spatial,Both,XGBoost,2,cropped_pct,0.0
+B,season_year,Spatial,Both,XGBoost,2,manured_pct,0.0
+B,season_year,Spatial,Cropped area,Ridge Regression,3,som_mean,0.08618491303250453
+B,season_year,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,0.07424104213050657
+B,season_year,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.039149443150003606
+B,season_year,Spatial,Cropped area,Random Forest,3,som_mean,0.03118596656404608
+B,season_year,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.26163094374049534
+B,season_year,Spatial,Cropped area,Random Forest,3,cropped_pct,0.04070096062882408
+B,season_year,Spatial,Cropped area,XGBoost,3,som_mean,-0.002210969542682998
+B,season_year,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.43327356492625224
+B,season_year,Spatial,Cropped area,XGBoost,3,cropped_pct,0.029359997495789436
+B,season_year,Spatial,Manured area,Ridge Regression,3,som_mean,0.019958414761701498
+B,season_year,Spatial,Manured area,Ridge Regression,3,annual_precip_in,0.05021370581587048
+B,season_year,Spatial,Manured area,Ridge Regression,3,manured_pct,0.0795641776285881
+B,season_year,Spatial,Manured area,Random Forest,3,som_mean,0.07640284283686032
+B,season_year,Spatial,Manured area,Random Forest,3,annual_precip_in,0.31095219485925324
+B,season_year,Spatial,Manured area,Random Forest,3,manured_pct,2.9605947323337506e-16
+B,season_year,Spatial,Manured area,XGBoost,3,som_mean,0.06152185976102453
+B,season_year,Spatial,Manured area,XGBoost,3,annual_precip_in,0.46948843679918734
+B,season_year,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+B,season_year,Spatial,Both,Ridge Regression,3,som_mean,-0.005068319861485075
+B,season_year,Spatial,Both,Ridge Regression,3,annual_precip_in,0.057030480869763554
+B,season_year,Spatial,Both,Ridge Regression,3,cropped_pct,0.06059928658119714
+B,season_year,Spatial,Both,Ridge Regression,3,manured_pct,0.07465845069720893
+B,season_year,Spatial,Both,Random Forest,3,som_mean,0.029920235453855543
+B,season_year,Spatial,Both,Random Forest,3,annual_precip_in,0.25836236953796093
+B,season_year,Spatial,Both,Random Forest,3,cropped_pct,0.037047341402132616
+B,season_year,Spatial,Both,Random Forest,3,manured_pct,0.0
+B,season_year,Spatial,Both,XGBoost,3,som_mean,0.0012832356976047639
+B,season_year,Spatial,Both,XGBoost,3,annual_precip_in,0.41337204411517464
+B,season_year,Spatial,Both,XGBoost,3,cropped_pct,0.009801356667933211
+B,season_year,Spatial,Both,XGBoost,3,manured_pct,0.0
+B,season_year,Spatial,Cropped area,Ridge Regression,4,som_mean,0.0
+B,season_year,Spatial,Cropped area,Ridge Regression,4,annual_precip_in,0.09020029972022063
+B,season_year,Spatial,Cropped area,Ridge Regression,4,cropped_pct,0.0
+B,season_year,Spatial,Cropped area,Random Forest,4,som_mean,2.220446049250313e-16
+B,season_year,Spatial,Cropped area,Random Forest,4,annual_precip_in,0.3678170597714281
+B,season_year,Spatial,Cropped area,Random Forest,4,cropped_pct,0.0
+B,season_year,Spatial,Cropped area,XGBoost,4,som_mean,0.0
+B,season_year,Spatial,Cropped area,XGBoost,4,annual_precip_in,0.6753242263497713
+B,season_year,Spatial,Cropped area,XGBoost,4,cropped_pct,0.0
+B,season_year,Spatial,Manured area,Ridge Regression,4,som_mean,0.0
+B,season_year,Spatial,Manured area,Ridge Regression,4,annual_precip_in,0.09564221279444733
+B,season_year,Spatial,Manured area,Ridge Regression,4,manured_pct,0.0
+B,season_year,Spatial,Manured area,Random Forest,4,som_mean,4.440892098500626e-16
+B,season_year,Spatial,Manured area,Random Forest,4,annual_precip_in,0.5236037788858352
+B,season_year,Spatial,Manured area,Random Forest,4,manured_pct,2.9605947323337506e-16
+B,season_year,Spatial,Manured area,XGBoost,4,som_mean,0.0
+B,season_year,Spatial,Manured area,XGBoost,4,annual_precip_in,0.7528532710944543
+B,season_year,Spatial,Manured area,XGBoost,4,manured_pct,0.0
+B,season_year,Spatial,Both,Ridge Regression,4,som_mean,0.0
+B,season_year,Spatial,Both,Ridge Regression,4,annual_precip_in,0.07229750050832558
+B,season_year,Spatial,Both,Ridge Regression,4,cropped_pct,0.0
+B,season_year,Spatial,Both,Ridge Regression,4,manured_pct,0.0
+B,season_year,Spatial,Both,Random Forest,4,som_mean,-5.921189464667501e-16
+B,season_year,Spatial,Both,Random Forest,4,annual_precip_in,0.5441205231862657
+B,season_year,Spatial,Both,Random Forest,4,cropped_pct,-4.440892098500626e-16
+B,season_year,Spatial,Both,Random Forest,4,manured_pct,-5.181040781584064e-16
+B,season_year,Spatial,Both,XGBoost,4,som_mean,0.0
+B,season_year,Spatial,Both,XGBoost,4,annual_precip_in,0.77148337833831
+B,season_year,Spatial,Both,XGBoost,4,cropped_pct,0.0
+B,season_year,Spatial,Both,XGBoost,4,manured_pct,0.0
+B,season_year,Spatial,Cropped area,Ridge Regression,5,som_mean,0.0
+B,season_year,Spatial,Cropped area,Ridge Regression,5,annual_precip_in,0.15622991603486014
+B,season_year,Spatial,Cropped area,Ridge Regression,5,cropped_pct,0.0
+B,season_year,Spatial,Cropped area,Random Forest,5,som_mean,1.4802973661668753e-16
+B,season_year,Spatial,Cropped area,Random Forest,5,annual_precip_in,0.33642304545990437
+B,season_year,Spatial,Cropped area,Random Forest,5,cropped_pct,-1.4802973661668753e-16
+B,season_year,Spatial,Cropped area,XGBoost,5,som_mean,0.0
+B,season_year,Spatial,Cropped area,XGBoost,5,annual_precip_in,0.11899006385418771
+B,season_year,Spatial,Cropped area,XGBoost,5,cropped_pct,0.0
+B,season_year,Spatial,Manured area,Ridge Regression,5,som_mean,0.0
+B,season_year,Spatial,Manured area,Ridge Regression,5,annual_precip_in,0.030835205776204244
+B,season_year,Spatial,Manured area,Ridge Regression,5,manured_pct,0.0
+B,season_year,Spatial,Manured area,Random Forest,5,som_mean,0.0
+B,season_year,Spatial,Manured area,Random Forest,5,annual_precip_in,0.36185543085561483
+B,season_year,Spatial,Manured area,Random Forest,5,manured_pct,4.440892098500626e-16
+B,season_year,Spatial,Manured area,XGBoost,5,som_mean,0.0
+B,season_year,Spatial,Manured area,XGBoost,5,annual_precip_in,0.06773181775026534
+B,season_year,Spatial,Manured area,XGBoost,5,manured_pct,0.0
+B,season_year,Spatial,Both,Ridge Regression,5,som_mean,0.0
+B,season_year,Spatial,Both,Ridge Regression,5,annual_precip_in,-0.12004780191660232
+B,season_year,Spatial,Both,Ridge Regression,5,cropped_pct,0.0
+B,season_year,Spatial,Both,Ridge Regression,5,manured_pct,0.0
+B,season_year,Spatial,Both,Random Forest,5,som_mean,7.401486830834377e-17
+B,season_year,Spatial,Both,Random Forest,5,annual_precip_in,0.36575062009457454
+B,season_year,Spatial,Both,Random Forest,5,cropped_pct,2.220446049250313e-16
+B,season_year,Spatial,Both,Random Forest,5,manured_pct,-7.401486830834377e-17
+B,season_year,Spatial,Both,XGBoost,5,som_mean,0.0
+B,season_year,Spatial,Both,XGBoost,5,annual_precip_in,0.04988475659303878
+B,season_year,Spatial,Both,XGBoost,5,cropped_pct,0.0
+B,season_year,Spatial,Both,XGBoost,5,manured_pct,0.0
+B,season_year,Temporal,Cropped area,Ridge Regression,0,som_mean,0.41640745142501395
+B,season_year,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,2.9605947323337506e-16
+B,season_year,Temporal,Cropped area,Ridge Regression,0,cropped_pct,0.004897153215115413
+B,season_year,Temporal,Cropped area,Random Forest,0,som_mean,0.42782076360086513
+B,season_year,Temporal,Cropped area,Random Forest,0,annual_precip_in,0.027836798662574786
+B,season_year,Temporal,Cropped area,Random Forest,0,cropped_pct,0.03374656741869645
+B,season_year,Temporal,Cropped area,XGBoost,0,som_mean,0.9035814488557135
+B,season_year,Temporal,Cropped area,XGBoost,0,annual_precip_in,0.19206271869629266
+B,season_year,Temporal,Cropped area,XGBoost,0,cropped_pct,0.09345984446463973
+B,season_year,Temporal,Manured area,Ridge Regression,0,som_mean,1.4802973661668753e-16
+B,season_year,Temporal,Manured area,Ridge Regression,0,annual_precip_in,-1.4802973661668753e-16
+B,season_year,Temporal,Manured area,Ridge Regression,0,manured_pct,0.34224719511558915
+B,season_year,Temporal,Manured area,Random Forest,0,som_mean,0.05292508845519025
+B,season_year,Temporal,Manured area,Random Forest,0,annual_precip_in,0.06867836806264578
+B,season_year,Temporal,Manured area,Random Forest,0,manured_pct,0.48592805380104814
+B,season_year,Temporal,Manured area,XGBoost,0,som_mean,0.00534121195475253
+B,season_year,Temporal,Manured area,XGBoost,0,annual_precip_in,0.10395489876298458
+B,season_year,Temporal,Manured area,XGBoost,0,manured_pct,1.709382576434983
+B,season_year,Temporal,Both,Ridge Regression,0,som_mean,1.4802973661668753e-16
+B,season_year,Temporal,Both,Ridge Regression,0,annual_precip_in,1.4802973661668753e-16
+B,season_year,Temporal,Both,Ridge Regression,0,cropped_pct,0.0
+B,season_year,Temporal,Both,Ridge Regression,0,manured_pct,0.7030303996695362
+B,season_year,Temporal,Both,Random Forest,0,som_mean,0.03351984547819642
+B,season_year,Temporal,Both,Random Forest,0,annual_precip_in,0.052817457456312944
+B,season_year,Temporal,Both,Random Forest,0,cropped_pct,0.01814227100503274
+B,season_year,Temporal,Both,Random Forest,0,manured_pct,0.44329769770714894
+B,season_year,Temporal,Both,XGBoost,0,som_mean,-0.029681205749511646
+B,season_year,Temporal,Both,XGBoost,0,annual_precip_in,0.10572701564219796
+B,season_year,Temporal,Both,XGBoost,0,cropped_pct,0.06691542418781775
+B,season_year,Temporal,Both,XGBoost,0,manured_pct,1.7073868010002773
+B,season_year,Temporal,Cropped area,Ridge Regression,1,som_mean,0.1336744163401038
+B,season_year,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,-1.4802973661668753e-16
+B,season_year,Temporal,Cropped area,Ridge Regression,1,cropped_pct,-4.440892098500626e-16
+B,season_year,Temporal,Cropped area,Random Forest,1,som_mean,0.36092008479450305
+B,season_year,Temporal,Cropped area,Random Forest,1,annual_precip_in,0.09780950770262901
+B,season_year,Temporal,Cropped area,Random Forest,1,cropped_pct,0.004593979016708512
+B,season_year,Temporal,Cropped area,XGBoost,1,som_mean,1.2318651472484807
+B,season_year,Temporal,Cropped area,XGBoost,1,annual_precip_in,0.08009198835105624
+B,season_year,Temporal,Cropped area,XGBoost,1,cropped_pct,0.10963751872380585
+B,season_year,Temporal,Manured area,Ridge Regression,1,som_mean,0.020372584974313785
+B,season_year,Temporal,Manured area,Ridge Regression,1,annual_precip_in,1.4802973661668753e-16
+B,season_year,Temporal,Manured area,Ridge Regression,1,manured_pct,0.06680269287501162
+B,season_year,Temporal,Manured area,Random Forest,1,som_mean,0.06549422042195159
+B,season_year,Temporal,Manured area,Random Forest,1,annual_precip_in,0.13935502933620522
+B,season_year,Temporal,Manured area,Random Forest,1,manured_pct,0.41263798985161354
+B,season_year,Temporal,Manured area,XGBoost,1,som_mean,0.10882514223313762
+B,season_year,Temporal,Manured area,XGBoost,1,annual_precip_in,0.12275468836834962
+B,season_year,Temporal,Manured area,XGBoost,1,manured_pct,1.2386313524892272
+B,season_year,Temporal,Both,Ridge Regression,1,som_mean,-4.440892098500626e-16
+B,season_year,Temporal,Both,Ridge Regression,1,annual_precip_in,-2.9605947323337506e-16
+B,season_year,Temporal,Both,Ridge Regression,1,cropped_pct,0.06926897317875975
+B,season_year,Temporal,Both,Ridge Regression,1,manured_pct,0.3329263879277162
+B,season_year,Temporal,Both,Random Forest,1,som_mean,0.06094172088457639
+B,season_year,Temporal,Both,Random Forest,1,annual_precip_in,0.15109021630221284
+B,season_year,Temporal,Both,Random Forest,1,cropped_pct,0.013604644235425548
+B,season_year,Temporal,Both,Random Forest,1,manured_pct,0.43545784033788654
+B,season_year,Temporal,Both,XGBoost,1,som_mean,0.061950837620660004
+B,season_year,Temporal,Both,XGBoost,1,annual_precip_in,0.1112328721146875
+B,season_year,Temporal,Both,XGBoost,1,cropped_pct,0.02500712871551521
+B,season_year,Temporal,Both,XGBoost,1,manured_pct,1.3043343272855223
+C,season_year,Spatial,Cropped area,Ridge Regression,0,som_mean,0.0
+C,season_year,Spatial,Cropped area,Ridge Regression,0,annual_precip_in,-0.016498279501205266
+C,season_year,Spatial,Cropped area,Ridge Regression,0,cropped_pct,0.0
+C,season_year,Spatial,Cropped area,Random Forest,0,som_mean,0.0
+C,season_year,Spatial,Cropped area,Random Forest,0,annual_precip_in,-0.0030645096177509177
+C,season_year,Spatial,Cropped area,Random Forest,0,cropped_pct,0.0
+C,season_year,Spatial,Cropped area,XGBoost,0,som_mean,0.0
+C,season_year,Spatial,Cropped area,XGBoost,0,annual_precip_in,1.0524456225354963
+C,season_year,Spatial,Cropped area,XGBoost,0,cropped_pct,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,0,som_mean,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,0,annual_precip_in,-0.020678873431122218
+C,season_year,Spatial,Manured area,Ridge Regression,0,manured_pct,0.0
+C,season_year,Spatial,Manured area,Random Forest,0,som_mean,-7.401486830834377e-17
+C,season_year,Spatial,Manured area,Random Forest,0,annual_precip_in,-0.016243964177661274
+C,season_year,Spatial,Manured area,Random Forest,0,manured_pct,-1.4802973661668753e-16
+C,season_year,Spatial,Manured area,XGBoost,0,som_mean,0.0
+C,season_year,Spatial,Manured area,XGBoost,0,annual_precip_in,1.178942982038379
+C,season_year,Spatial,Manured area,XGBoost,0,manured_pct,0.0
+C,season_year,Spatial,Both,Ridge Regression,0,som_mean,0.0
+C,season_year,Spatial,Both,Ridge Regression,0,annual_precip_in,8.881784197001252e-16
+C,season_year,Spatial,Both,Ridge Regression,0,cropped_pct,0.0
+C,season_year,Spatial,Both,Ridge Regression,0,manured_pct,0.0
+C,season_year,Spatial,Both,Random Forest,0,som_mean,-1.4802973661668753e-16
+C,season_year,Spatial,Both,Random Forest,0,annual_precip_in,-0.026012594264473554
+C,season_year,Spatial,Both,Random Forest,0,cropped_pct,-2.9605947323337506e-16
+C,season_year,Spatial,Both,Random Forest,0,manured_pct,0.0
+C,season_year,Spatial,Both,XGBoost,0,som_mean,0.0
+C,season_year,Spatial,Both,XGBoost,0,annual_precip_in,1.1233610263557152
+C,season_year,Spatial,Both,XGBoost,0,cropped_pct,0.0
+C,season_year,Spatial,Both,XGBoost,0,manured_pct,0.0
+C,season_year,Spatial,Cropped area,Ridge Regression,1,som_mean,0.0
+C,season_year,Spatial,Cropped area,Ridge Regression,1,annual_precip_in,-1.4802973661668753e-16
+C,season_year,Spatial,Cropped area,Ridge Regression,1,cropped_pct,0.0
+C,season_year,Spatial,Cropped area,Random Forest,1,som_mean,5.921189464667501e-16
+C,season_year,Spatial,Cropped area,Random Forest,1,annual_precip_in,0.008064288698430863
+C,season_year,Spatial,Cropped area,Random Forest,1,cropped_pct,1.1842378929335002e-15
+C,season_year,Spatial,Cropped area,XGBoost,1,som_mean,0.0
+C,season_year,Spatial,Cropped area,XGBoost,1,annual_precip_in,1.1342345645732979
+C,season_year,Spatial,Cropped area,XGBoost,1,cropped_pct,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,1,som_mean,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,1,annual_precip_in,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,1,manured_pct,0.0
+C,season_year,Spatial,Manured area,Random Forest,1,som_mean,5.921189464667501e-16
+C,season_year,Spatial,Manured area,Random Forest,1,annual_precip_in,0.0014636915865923565
+C,season_year,Spatial,Manured area,Random Forest,1,manured_pct,8.881784197001252e-16
+C,season_year,Spatial,Manured area,XGBoost,1,som_mean,0.0
+C,season_year,Spatial,Manured area,XGBoost,1,annual_precip_in,1.0778370429776076
+C,season_year,Spatial,Manured area,XGBoost,1,manured_pct,0.0
+C,season_year,Spatial,Both,Ridge Regression,1,som_mean,0.0
+C,season_year,Spatial,Both,Ridge Regression,1,annual_precip_in,0.0
+C,season_year,Spatial,Both,Ridge Regression,1,cropped_pct,0.0
+C,season_year,Spatial,Both,Ridge Regression,1,manured_pct,0.0
+C,season_year,Spatial,Both,Random Forest,1,som_mean,-2.9605947323337506e-16
+C,season_year,Spatial,Both,Random Forest,1,annual_precip_in,-5.921189464667501e-16
+C,season_year,Spatial,Both,Random Forest,1,cropped_pct,-5.921189464667501e-16
+C,season_year,Spatial,Both,Random Forest,1,manured_pct,-2.9605947323337506e-16
+C,season_year,Spatial,Both,XGBoost,1,som_mean,0.0
+C,season_year,Spatial,Both,XGBoost,1,annual_precip_in,1.016656113198057
+C,season_year,Spatial,Both,XGBoost,1,cropped_pct,0.0
+C,season_year,Spatial,Both,XGBoost,1,manured_pct,0.0
+C,season_year,Spatial,Cropped area,Ridge Regression,2,som_mean,0.06272678233459124
+C,season_year,Spatial,Cropped area,Ridge Regression,2,annual_precip_in,0.011212071951776093
+C,season_year,Spatial,Cropped area,Ridge Regression,2,cropped_pct,-0.050481934872480316
+C,season_year,Spatial,Cropped area,Random Forest,2,som_mean,5.921189464667501e-16
+C,season_year,Spatial,Cropped area,Random Forest,2,annual_precip_in,5.921189464667501e-16
+C,season_year,Spatial,Cropped area,Random Forest,2,cropped_pct,5.921189464667501e-16
+C,season_year,Spatial,Cropped area,XGBoost,2,som_mean,-0.0005091838617666452
+C,season_year,Spatial,Cropped area,XGBoost,2,annual_precip_in,0.2288285218135592
+C,season_year,Spatial,Cropped area,XGBoost,2,cropped_pct,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,2,som_mean,0.06567975635608869
+C,season_year,Spatial,Manured area,Ridge Regression,2,annual_precip_in,0.023223196010380438
+C,season_year,Spatial,Manured area,Ridge Regression,2,manured_pct,-0.008017256057882763
+C,season_year,Spatial,Manured area,Random Forest,2,som_mean,0.0
+C,season_year,Spatial,Manured area,Random Forest,2,annual_precip_in,-2.9605947323337506e-16
+C,season_year,Spatial,Manured area,Random Forest,2,manured_pct,-2.9605947323337506e-16
+C,season_year,Spatial,Manured area,XGBoost,2,som_mean,-0.004862264338799882
+C,season_year,Spatial,Manured area,XGBoost,2,annual_precip_in,0.22766054609265426
+C,season_year,Spatial,Manured area,XGBoost,2,manured_pct,0.0
+C,season_year,Spatial,Both,Ridge Regression,2,som_mean,0.03873721497076558
+C,season_year,Spatial,Both,Ridge Regression,2,annual_precip_in,0.007503465930923585
+C,season_year,Spatial,Both,Ridge Regression,2,cropped_pct,-0.07728177964004186
+C,season_year,Spatial,Both,Ridge Regression,2,manured_pct,0.013089100962257424
+C,season_year,Spatial,Both,Random Forest,2,som_mean,-5.921189464667501e-16
+C,season_year,Spatial,Both,Random Forest,2,annual_precip_in,-2.9605947323337506e-16
+C,season_year,Spatial,Both,Random Forest,2,cropped_pct,0.0
+C,season_year,Spatial,Both,Random Forest,2,manured_pct,-5.921189464667501e-16
+C,season_year,Spatial,Both,XGBoost,2,som_mean,-0.0005091838617666452
+C,season_year,Spatial,Both,XGBoost,2,annual_precip_in,0.2288285218135592
+C,season_year,Spatial,Both,XGBoost,2,cropped_pct,0.0
+C,season_year,Spatial,Both,XGBoost,2,manured_pct,0.0
+C,season_year,Spatial,Cropped area,Ridge Regression,3,som_mean,0.0
+C,season_year,Spatial,Cropped area,Ridge Regression,3,annual_precip_in,-5.921189464667501e-16
+C,season_year,Spatial,Cropped area,Ridge Regression,3,cropped_pct,0.0
+C,season_year,Spatial,Cropped area,Random Forest,3,som_mean,0.0
+C,season_year,Spatial,Cropped area,Random Forest,3,annual_precip_in,0.02263988864313952
+C,season_year,Spatial,Cropped area,Random Forest,3,cropped_pct,2.9605947323337506e-16
+C,season_year,Spatial,Cropped area,XGBoost,3,som_mean,0.0
+C,season_year,Spatial,Cropped area,XGBoost,3,annual_precip_in,0.23396871866515725
+C,season_year,Spatial,Cropped area,XGBoost,3,cropped_pct,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,3,som_mean,0.0
+C,season_year,Spatial,Manured area,Ridge Regression,3,annual_precip_in,-0.0029404735833088815
+C,season_year,Spatial,Manured area,Ridge Regression,3,manured_pct,0.0
+C,season_year,Spatial,Manured area,Random Forest,3,som_mean,0.0
+C,season_year,Spatial,Manured area,Random Forest,3,annual_precip_in,0.01574072257241251
+C,season_year,Spatial,Manured area,Random Forest,3,manured_pct,3.7007434154171886e-16
+C,season_year,Spatial,Manured area,XGBoost,3,som_mean,0.0
+C,season_year,Spatial,Manured area,XGBoost,3,annual_precip_in,0.1914217873403913
+C,season_year,Spatial,Manured area,XGBoost,3,manured_pct,0.0
+C,season_year,Spatial,Both,Ridge Regression,3,som_mean,0.0
+C,season_year,Spatial,Both,Ridge Regression,3,annual_precip_in,-5.921189464667501e-16
+C,season_year,Spatial,Both,Ridge Regression,3,cropped_pct,0.0
+C,season_year,Spatial,Both,Ridge Regression,3,manured_pct,0.0
+C,season_year,Spatial,Both,Random Forest,3,som_mean,6.661338147750939e-16
+C,season_year,Spatial,Both,Random Forest,3,annual_precip_in,0.01500834197184638
+C,season_year,Spatial,Both,Random Forest,3,cropped_pct,2.9605947323337506e-16
+C,season_year,Spatial,Both,Random Forest,3,manured_pct,5.921189464667501e-16
+C,season_year,Spatial,Both,XGBoost,3,som_mean,0.0
+C,season_year,Spatial,Both,XGBoost,3,annual_precip_in,0.22378240920144044
+C,season_year,Spatial,Both,XGBoost,3,cropped_pct,0.0
+C,season_year,Spatial,Both,XGBoost,3,manured_pct,0.0
+C,season_year,Temporal,Cropped area,Ridge Regression,0,som_mean,0.3282303878786486
+C,season_year,Temporal,Cropped area,Ridge Regression,0,annual_precip_in,-2.9605947323337506e-16
+C,season_year,Temporal,Cropped area,Ridge Regression,0,cropped_pct,-5.921189464667501e-16
+C,season_year,Temporal,Cropped area,Random Forest,0,som_mean,0.09154562175571816
+C,season_year,Temporal,Cropped area,Random Forest,0,annual_precip_in,-0.012415602752299174
+C,season_year,Temporal,Cropped area,Random Forest,0,cropped_pct,-0.039167022015616094
+C,season_year,Temporal,Cropped area,XGBoost,0,som_mean,0.9921766627377774
+C,season_year,Temporal,Cropped area,XGBoost,0,annual_precip_in,-0.09908173935764471
+C,season_year,Temporal,Cropped area,XGBoost,0,cropped_pct,0.30417194820585786
+C,season_year,Temporal,Manured area,Ridge Regression,0,som_mean,-1.4802973661668753e-16
+C,season_year,Temporal,Manured area,Ridge Regression,0,annual_precip_in,0.0
+C,season_year,Temporal,Manured area,Ridge Regression,0,manured_pct,0.41073114475652206
+C,season_year,Temporal,Manured area,Random Forest,0,som_mean,0.04509917873218905
+C,season_year,Temporal,Manured area,Random Forest,0,annual_precip_in,-0.00680379959748123
+C,season_year,Temporal,Manured area,Random Forest,0,manured_pct,0.18410907053827433
+C,season_year,Temporal,Manured area,XGBoost,0,som_mean,0.04211525611681344
+C,season_year,Temporal,Manured area,XGBoost,0,annual_precip_in,0.11454999936225511
+C,season_year,Temporal,Manured area,XGBoost,0,manured_pct,1.3563673288535263
+C,season_year,Temporal,Both,Ridge Regression,0,som_mean,4.440892098500626e-16
+C,season_year,Temporal,Both,Ridge Regression,0,annual_precip_in,0.0
+C,season_year,Temporal,Both,Ridge Regression,0,cropped_pct,8.881784197001252e-16
+C,season_year,Temporal,Both,Ridge Regression,0,manured_pct,0.7149656680994653
+C,season_year,Temporal,Both,Random Forest,0,som_mean,0.038809191278343036
+C,season_year,Temporal,Both,Random Forest,0,annual_precip_in,-0.006803799597481082
+C,season_year,Temporal,Both,Random Forest,0,cropped_pct,-0.026025283120626536
+C,season_year,Temporal,Both,Random Forest,0,manured_pct,0.18242797094563631
+C,season_year,Temporal,Both,XGBoost,0,som_mean,0.06529088169083448
+C,season_year,Temporal,Both,XGBoost,0,annual_precip_in,0.14995727006625215
+C,season_year,Temporal,Both,XGBoost,0,cropped_pct,0.04992662157331207
+C,season_year,Temporal,Both,XGBoost,0,manured_pct,1.3986788610103347
+C,season_year,Temporal,Cropped area,Ridge Regression,1,som_mean,0.8256039574252106
+C,season_year,Temporal,Cropped area,Ridge Regression,1,annual_precip_in,0.0
+C,season_year,Temporal,Cropped area,Ridge Regression,1,cropped_pct,0.0
+C,season_year,Temporal,Cropped area,Random Forest,1,som_mean,0.5578501912803097
+C,season_year,Temporal,Cropped area,Random Forest,1,annual_precip_in,-0.08247329991341938
+C,season_year,Temporal,Cropped area,Random Forest,1,cropped_pct,0.02114591232840161
+C,season_year,Temporal,Cropped area,XGBoost,1,som_mean,0.8787468564116336
+C,season_year,Temporal,Cropped area,XGBoost,1,annual_precip_in,-0.4068679809570311
+C,season_year,Temporal,Cropped area,XGBoost,1,cropped_pct,0.07978729974655889
+C,season_year,Temporal,Manured area,Ridge Regression,1,som_mean,0.09162015156976915
+C,season_year,Temporal,Manured area,Ridge Regression,1,annual_precip_in,0.00730398183247886
+C,season_year,Temporal,Manured area,Ridge Regression,1,manured_pct,0.7078672729616314
+C,season_year,Temporal,Manured area,Random Forest,1,som_mean,0.1651364008751619
+C,season_year,Temporal,Manured area,Random Forest,1,annual_precip_in,-0.034514289208435724
+C,season_year,Temporal,Manured area,Random Forest,1,manured_pct,0.6525627545118943
+C,season_year,Temporal,Manured area,XGBoost,1,som_mean,0.3812734575672323
+C,season_year,Temporal,Manured area,XGBoost,1,annual_precip_in,-0.5437157948811849
+C,season_year,Temporal,Manured area,XGBoost,1,manured_pct,0.6378562759106726
+C,season_year,Temporal,Both,Ridge Regression,1,som_mean,4.440892098500626e-16
+C,season_year,Temporal,Both,Ridge Regression,1,annual_precip_in,0.0
+C,season_year,Temporal,Both,Ridge Regression,1,cropped_pct,0.17198125900843828
+C,season_year,Temporal,Both,Ridge Regression,1,manured_pct,0.9591088355766527
+C,season_year,Temporal,Both,Random Forest,1,som_mean,0.16050259347369641
+C,season_year,Temporal,Both,Random Forest,1,annual_precip_in,-0.037098321085564656
+C,season_year,Temporal,Both,Random Forest,1,cropped_pct,0.00987936918054159
+C,season_year,Temporal,Both,Random Forest,1,manured_pct,0.6629221618071367
+C,season_year,Temporal,Both,XGBoost,1,som_mean,0.4168283888445529
+C,season_year,Temporal,Both,XGBoost,1,annual_precip_in,-0.4932962061700417
+C,season_year,Temporal,Both,XGBoost,1,cropped_pct,0.028179259527297235
+C,season_year,Temporal,Both,XGBoost,1,manured_pct,0.4808548064458938

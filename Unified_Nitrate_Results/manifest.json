@@ -1,0 +1,39 @@
+{
+  "cohorts": {
+    "A": "Complete",
+    "B": "Matched",
+    "C": "Balanced"
+  },
+  "scales": [
+    "daily",
+    "weekly",
+    "monthly",
+    "season_year"
+  ],
+  "algorithms": [
+    "Ridge Regression",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "feature_sets": {
+    "Cropped area": [
+      "som_mean",
+      "annual_precip_in",
+      "cropped_pct"
+    ],
+    "Manured area": [
+      "som_mean",
+      "annual_precip_in",
+      "manured_pct"
+    ],
+    "Both": [
+      "som_mean",
+      "annual_precip_in",
+      "cropped_pct",
+      "manured_pct"
+    ]
+  },
+  "annual_rainfall_retrospective": true,
+  "seed": 42,
+  "evaluation_rows": 216
+}

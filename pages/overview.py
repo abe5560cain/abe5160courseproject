@@ -99,8 +99,8 @@ st.html(f"""
     <div class="research-hero-copy">
         <div class="course">ABE 5160 COURSE PROJECT</div>
         <h1 id="research-title">Understanding nitrate in Iowa streams</h1>
-        <p>Does adding annual rainfall alongside soil organic matter, cropped area
-        and manured area improve estimates of stream nitrate concentrations?</p>
+        <p>How much do cropped area and manured area improve estimates of stream nitrate
+        when annual rainfall and soil organic matter are included?</p>
     </div>
 </section>
 """)
@@ -109,14 +109,12 @@ with st.container(key="research_details"):
     st.write(
         "This project links USGS nitrate and discharge records to land use, soil organic matter, "
         "manure application and precipitation in the Iowa portions of upstream drainage areas. "
-        "The rainfall model uses upstream annual precipitation as a fourth predictor alongside "
-        "soil organic matter, percent cropped area and percent manured area. "
+        "The model comparison holds annual upstream rainfall and soil organic matter fixed while testing "
+        "cropped area, manured area, and both together. "
         "Models estimate flow-weighted nitrate concentrations at daily, weekly, monthly and seasonal timescales."
     )
     st.write(
         "Held-out basin groups and years test how well the models generalize. "
         "The annual rainfall analysis uses completed-year totals and describes retrospective performance."
     )
-    left, right = st.columns(2)
-    left.page_link("pages/nitrate_dashboard.py", label="Explore the nitrate dashboard")
-    right.page_link("pages/2_Precipitation_ML.py", label="Explore precipitation results")
+    st.page_link("pages/unified_nitrate.py", label="Explore nitrate modeling")
