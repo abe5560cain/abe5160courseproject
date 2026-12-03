@@ -22,7 +22,8 @@ def filter_table(frame):
 
 st.title("Nitrate Modeling")
 st.caption("Flow-weighted nitrate + nitrite concentration, in mg/L as nitrogen")
-required = ("metrics.csv", "comparisons.csv", "predictions_dashboard.csv.gz", "feature_importance.csv")
+required = ("metrics.csv", "comparisons.csv", "predictions_dashboard.csv.gz", "feature_importance.csv",
+            "benchmark_metrics.csv")
 if any(not (RESULTS / name).is_file() for name in required):
     st.error("Upload the Unified_Nitrate_Results folder from the notebook export.")
     st.stop()
@@ -43,16 +44,34 @@ st.caption("Completed-year rainfall provides retrospective context. The results 
 
 metrics = filter_table(read_table("metrics.csv"))
 comparisons = filter_table(read_table("comparisons.csv"))
+benchmark = filter_table(read_table("benchmark_metrics.csv")).iloc[0]
+metrics = metrics.assign(
+    **{"Mean-only RMSE": benchmark.RMSE, "RMSE reduction vs. mean-only": benchmark.RMSE - metrics.RMSE}
+)
 predictions_tab, details_tab = st.tabs(["Model comparison", "Prediction diagnostics"])
 
 with predictions_tab:
     st.subheader("Held-out error")
-    st.plotly_chart(
-        px.bar(metrics, x="model", y="RMSE", color="feature_set", barmode="group",
-               category_orders={"feature_set": CONFIGS}, color_discrete_map=COLORS,
-               labels={"model": "Algorithm", "feature_set": "Predictors", "RMSE": "RMSE (mg/L as N)"}),
-        width="stretch",
+    chart = px.bar(
+        metrics, x="model", y="RMSE", color="feature_set", barmode="group",
+        category_orders={"feature_set": CONFIGS}, color_discrete_map=COLORS,
+        labels={"model": "Algorithm", "feature_set": "Predictors", "RMSE": "RMSE (mg/L as N)"},
     )
+    chart.add_hline(y=benchmark.RMSE, line_dash="dash", line_color="#929BA5",
+                    annotation_text=f"Mean-only {benchmark.RMSE:.3f}", annotation_position="top left")
+    st.plotly_chart(chart, width="stretch")
+    st.caption(
+        "Bars below the dashed line beat the mean-only benchmark on the same holdouts. "
+        "Mean-only predicts each training fold’s average nitrate concentration."
+    )
+    st.subheader("Models compared with mean-only")
+    benchmark_comparison = metrics[
+        ["model", "feature_set", "RMSE", "Mean-only RMSE", "RMSE reduction vs. mean-only"]
+    ].rename(columns={"model": "Algorithm", "feature_set": "Predictors", "RMSE": "Model RMSE"})
+    st.caption("A positive reduction means the model beat mean-only.")
+    st.dataframe(benchmark_comparison.round(3), hide_index=True)
+    st.download_button("Download mean-only comparison", benchmark_comparison.to_csv(index=False),
+                       "nitrate_mean_only_comparisons.csv", "text/csv")
     st.subheader("What each land-use predictor adds")
     st.caption("Positive values mean adding the variable reduced RMSE on the same held-out observations.")
     st.dataframe(comparisons.drop(columns=["cohort", "scale", "validation"]).round(3), hide_index=True)
